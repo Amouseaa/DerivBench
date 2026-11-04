@@ -1,0 +1,75 @@
+[
+  {
+    "task_id": "eu_001",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=100, K=100, T=1.0, r=0.05, sigma=0.2. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {"S": 100, "K": 100, "T": 1.0, "r": 0.05, "sigma": 0.2, "option_type": "call"}
+  },
+  {
+    "task_id": "eu_002",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=100, K=105, T=0.5, r=0.03, sigma=0.25. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {"S": 100, "K": 105, "T": 0.5, "r": 0.03, "sigma": 0.25, "option_type": "call"}
+  },
+  {
+    "task_id": "eu_003",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European put option with S=95, K=100, T=0.25, r=0.04, sigma=0.3. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {"S": 95, "K": 100, "T": 0.25, "r": 0.04, "sigma": 0.3, "option_type": "put"}
+  },
+  {
+    "task_id": "eu_004",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=110, K=100, T=0.75, r=0.02, sigma=0.18. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {"S": 110, "K": 100, "T": 0.75, "r": 0.02, "sigma": 0.18, "option_type": "call"}
+  },
+  {
+    "task_id": "eu_005",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European put option with S=100, K=100, T=2.0, r=0.05, sigma=0.15. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {"S": 100, "K": 100, "T": 2.0, "r": 0.05, "sigma": 0.15, "option_type": "put"}
+  },
+  {
+    "task_id": "am_001",
+    "category": "american",
+    "prompt": "Compute the price of an AMERICAN put option with early-exercise rights using S=100, K=100, T=1.0, r=0.05, sigma=0.2. This option can be exercised at any time before expiry. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {"S": 100, "K": 100, "T": 1.0, "r": 0.05, "sigma": 0.2, "option_type": "put"}
+  },
+  {
+    "task_id": "am_002",
+    "category": "american",
+    "prompt": "Compute the price of an AMERICAN put option with early-exercise rights using S=100, K=105, T=0.5, r=0.03, sigma=0.25. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {"S": 100, "K": 105, "T": 0.5, "r": 0.03, "sigma": 0.25, "option_type": "put"}
+  },
+  {
+    "task_id": "hg_001",
+    "category": "hedging",
+    "prompt": "Compute the Black-Scholes delta of a European call option with S=100, K=100, T=0.5, r=0.05, sigma=0.2. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {"S": 100, "K": 100, "T": 0.5, "r": 0.05, "sigma": 0.2, "option_type": "call"}
+  },
+  {
+    "task_id": "hg_002",
+    "category": "hedging",
+    "prompt": "Compute the Black-Scholes delta of a European put option with S=100, K=100, T=0.5, r=0.05, sigma=0.2. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {"S": 100, "K": 100, "T": 0.5, "r": 0.05, "sigma": 0.2, "option_type": "put"}
+  },
+  {
+    "task_id": "mac_001",
+    "category": "macro",
+    "prompt": "An analyst holds an at-the-money European call option with S=K=100, T=0.5, sigma=0.25, initially priced at r=0.03. The Federal Reserve then raises rates by 25 basis points, so r becomes 0.0325. Compute the price change (new price minus old price) using Black-Scholes. Report the change rounded to 4 decimal places (it may be negative).",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 100, "K": 100, "T": 0.5, "sigma": 0.25,
+      "r_old": 0.03, "r_new": 0.0325, "option_type": "call"
+    }
+  }
+]
