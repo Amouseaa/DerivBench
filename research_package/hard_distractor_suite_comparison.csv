@@ -1,0 +1,7 @@
+Model,Category,Baseline_N_Tasks,Distractor_N_Tasks,Baseline_MAPE_Median_pct,Distractor_MAPE_Median_pct,Baseline_MAE,Distractor_MAE,Baseline_Tool_Acc_pct,Distractor_Tool_Acc_pct,Baseline_Latency_s,Distractor_Latency_s,Baseline_Valid_Runs,Distractor_Valid_Runs,Pairing
+DeepSeek-V3,European,120,15,0.0004,0.0005,0.0,0.0001,100.0,97.33,2.24,4.21,600/600,75/75,Suite-level category comparison; no base_task_id in distractor tasks
+DeepSeek-V3,American,30,15,0.0003,0.0002,0.0,0.0026,100.0,96.0,2.29,4.34,150/150,75/75,Suite-level category comparison; no base_task_id in distractor tasks
+DeepSeek-V3,Hedging,100,15,0.0056,0.0128,0.0,0.0,100.0,100.0,4.35,4.46,500/500,70/75,Suite-level category comparison; no base_task_id in distractor tasks
+Doubao-2.1-lite,European,120,15,0.0004,0.0003,0.0,0.0,100.0,100.0,5.82,13.29,600/600,75/75,Suite-level category comparison; no base_task_id in distractor tasks
+Doubao-2.1-lite,American,30,15,0.0003,0.0002,0.0,0.0,100.0,100.0,8.88,16.63,150/150,75/75,Suite-level category comparison; no base_task_id in distractor tasks
+Doubao-2.1-lite,Hedging,100,15,0.0056,0.0049,0.0,0.0,100.0,100.0,15.09,18.19,500/500,69/75,Suite-level category comparison; no base_task_id in distractor tasks

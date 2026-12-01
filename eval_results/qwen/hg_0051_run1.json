@@ -1,0 +1,45 @@
+{
+  "task_id": "hg_0051",
+  "model": "qwen3:1.7b",
+  "task_prompt": "Compute the Black-Scholes gamma of an option with S=99.26, K=93.83, T=0.27, r=0.0558, sigma=0.25. Report gamma rounded to 4 decimal places.",
+  "started_at": "2026-11-10T17:26:10.075865+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_gamma",
+          "arguments": {
+            "S": 99.26,
+            "K": 93.83,
+            "T": 0.27,
+            "r": 0.0558,
+            "sigma": 0.25
+          },
+          "result": 0.02562412470146047
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "ANSWER: 0.0256",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "ANSWER: 0.0256",
+  "total_turns": 2,
+  "elapsed_seconds": 17.643,
+  "success": true,
+  "parsed_answer": 0.0256,
+  "ground_truth": 0.02562412470146047,
+  "mape_percent": 0.09414839235111484,
+  "category": "hedging",
+  "subcategory": "gamma",
+  "expected_tool": "bs_gamma",
+  "used_tools": [
+    "bs_gamma"
+  ],
+  "tool_correct": true,
+  "run_index": 1
+}

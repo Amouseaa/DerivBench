@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0075",
+  "model": "qwen3:1.7b",
+  "task_prompt": "A trader needs the daily theta of a European call option: S=112.1, K=92.65, T=0.16, r=0.046, sigma=0.35. Give the theta (per calendar day) to 4 decimal places.",
+  "started_at": "2026-11-11T08:17:07.265242+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "r": 0.046,
+            "sigma": 0.35,
+            "S": 112.1,
+            "K": 92.65,
+            "T": 0.16,
+            "option_type": "call"
+          },
+          "result": -0.0283835978747892
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The daily theta of the European call option is -0.0284. This negative value indicates that the option's value decreases over time, primarily due to the time decay effect. Theta is influenced by factors such as volatility (0.35), the time to expiration (0.16 years), and the risk-free rate (0.046). Macroeconomically, central bank policy paths (e.g., interest rate adjustments) and market liquidity affect volatility, which in turn impacts theta. The trader should monitor time decay risks, especially if the stock price remains above the strike price.\n\nANSWER: -0.0284",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The daily theta of the European call option is -0.0284. This negative value indicates that the option's value decreases over time, primarily due to the time decay effect. Theta is influenced by factors such as volatility (0.35), the time to expiration (0.16 years), and the risk-free rate (0.046). Macroeconomically, central bank policy paths (e.g., interest rate adjustments) and market liquidity affect volatility, which in turn impacts theta. The trader should monitor time decay risks, especially if the stock price remains above the strike price.\n\nANSWER: -0.0284",
+  "total_turns": 2,
+  "elapsed_seconds": 19.448,
+  "success": true,
+  "parsed_answer": -0.0284,
+  "ground_truth": -0.0283835978747892,
+  "mape_percent": 0.057787336486227754,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 2
+}

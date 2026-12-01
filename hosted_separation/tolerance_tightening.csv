@@ -1,0 +1,33 @@
+Model,Category,Tolerance,Final_answer_pass_pct
+DeepSeek-V3,American,0.01,100.0
+DeepSeek-V3,European,0.01,100.0
+DeepSeek-V3,Hedging,0.01,100.0
+DeepSeek-V3,Macro,0.01,98.67
+DeepSeek-V3,American,0.001,100.0
+DeepSeek-V3,European,0.001,100.0
+DeepSeek-V3,Hedging,0.001,100.0
+DeepSeek-V3,Macro,0.001,98.67
+DeepSeek-V3,American,0.0001,100.0
+DeepSeek-V3,European,0.0001,100.0
+DeepSeek-V3,Hedging,0.0001,100.0
+DeepSeek-V3,Macro,0.0001,98.67
+DeepSeek-V3,American,arg 1e-6,100.0
+DeepSeek-V3,European,arg 1e-6,100.0
+DeepSeek-V3,Hedging,arg 1e-6,100.0
+DeepSeek-V3,Macro,arg 1e-6,66.67
+Doubao-2.1-lite,American,0.01,100.0
+Doubao-2.1-lite,European,0.01,100.0
+Doubao-2.1-lite,Hedging,0.01,100.0
+Doubao-2.1-lite,Macro,0.01,100.0
+Doubao-2.1-lite,American,0.001,100.0
+Doubao-2.1-lite,European,0.001,100.0
+Doubao-2.1-lite,Hedging,0.001,100.0
+Doubao-2.1-lite,Macro,0.001,100.0
+Doubao-2.1-lite,American,0.0001,100.0
+Doubao-2.1-lite,European,0.0001,100.0
+Doubao-2.1-lite,Hedging,0.0001,100.0
+Doubao-2.1-lite,Macro,0.0001,100.0
+Doubao-2.1-lite,American,arg 1e-6,100.0
+Doubao-2.1-lite,European,arg 1e-6,100.0
+Doubao-2.1-lite,Hedging,arg 1e-6,99.46
+Doubao-2.1-lite,Macro,arg 1e-6,66.67

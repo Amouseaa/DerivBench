@@ -1,0 +1,50 @@
+{
+  "task_id": "hg_0091",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=113.19, K=97.92, T=0.64, r=0.0211, sigma=0.35. Use a rebalancing frequency of 21 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+  "started_at": "2026-11-10T13:58:09.268057+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "simulate_dynamic_hedging",
+          "arguments": {
+            "S": 113.19,
+            "K": 97.92,
+            "T": 0.64,
+            "r": 0.0211,
+            "sigma": 0.35,
+            "rebalance_freq": 21,
+            "n_paths": 500
+          },
+          "result": {
+            "pnl_std": 2.6903771327814154,
+            "mean_pnl": 131.29811429021146
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The dynamic delta-hedging simulation uses 500 GBM price paths with monthly rebalancing every 21 trading days. The residual P&L standard deviation reflects hedging error from discrete rebalancing, gamma exposure between rebalancing dates, and differences between realized and assumed volatility. The simulated residual P&L standard deviation is 2.690377, which rounds to 2.6904.\n\nANSWER: 2.6904",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The dynamic delta-hedging simulation uses 500 GBM price paths with monthly rebalancing every 21 trading days. The residual P&L standard deviation reflects hedging error from discrete rebalancing, gamma exposure between rebalancing dates, and differences between realized and assumed volatility. The simulated residual P&L standard deviation is 2.690377, which rounds to 2.6904.\n\nANSWER: 2.6904",
+  "total_turns": 2,
+  "elapsed_seconds": 14.56,
+  "success": true,
+  "parsed_answer": 2.6904,
+  "ground_truth": 2.6903771327814154,
+  "mape_percent": 0.0008499633120515271,
+  "category": "hedging",
+  "subcategory": "dynamic",
+  "expected_tool": "simulate_dynamic_hedging",
+  "used_tools": [
+    "simulate_dynamic_hedging"
+  ],
+  "tool_correct": true,
+  "run_index": 1
+}

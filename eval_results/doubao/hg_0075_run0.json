@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0075",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "A trader needs the daily theta of a European call option: S=112.1, K=92.65, T=0.16, r=0.046, sigma=0.35. Give the theta (per calendar day) to 4 decimal places.",
+  "started_at": "2026-11-11T08:07:59.461934+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "I'll use the Black-Scholes theta calculator, which returns the daily theta per calendar day.\n",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 112.1,
+            "K": 92.65,
+            "T": 0.16,
+            "r": 0.046,
+            "sigma": 0.35,
+            "option_type": "call"
+          },
+          "result": -0.0283835978747892
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes model returns a daily theta of **-0.02838** for this European call.\n\n**Interpretation:** The negative theta means the long call holder loses roughly $0.0284 per calendar day in option value, all else equal. This decay reflects the passage of time eroding the option's time value. Since the option is deep in-the-money (S=112.1 vs. K=92.65), most of its value is intrinsic rather than time premium, so the daily decay is relatively modest. However, as expiry approaches (T=0.16 years ≈ 58 days), theta accelerates — the rate of time decay increases as the option nears expiration, particularly for at-the-money strikes. From a macro risk perspective, this means the option's sensitivity to time decay is a headwind for the long position, partially offset by positive delta exposure to upward stock moves. Traders should monitor whether realized volatility (driven by central bank policy expectations, earnings, or macro data releases) exceeds the implied volatility priced in (sigma=0.35); if realized vol falls short, theta decay will dominate the P&L.\n\nANSWER: -0.0284",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes model returns a daily theta of **-0.02838** for this European call.\n\n**Interpretation:** The negative theta means the long call holder loses roughly $0.0284 per calendar day in option value, all else equal. This decay reflects the passage of time eroding the option's time value. Since the option is deep in-the-money (S=112.1 vs. K=92.65), most of its value is intrinsic rather than time premium, so the daily decay is relatively modest. However, as expiry approaches (T=0.16 years ≈ 58 days), theta accelerates — the rate of time decay increases as the option nears expiration, particularly for at-the-money strikes. From a macro risk perspective, this means the option's sensitivity to time decay is a headwind for the long position, partially offset by positive delta exposure to upward stock moves. Traders should monitor whether realized volatility (driven by central bank policy expectations, earnings, or macro data releases) exceeds the implied volatility priced in (sigma=0.35); if realized vol falls short, theta decay will dominate the P&L.\n\nANSWER: -0.0284",
+  "total_turns": 2,
+  "elapsed_seconds": 15.781,
+  "success": true,
+  "parsed_answer": -0.0284,
+  "ground_truth": -0.0283835978747892,
+  "mape_percent": 0.057787336486227754,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}

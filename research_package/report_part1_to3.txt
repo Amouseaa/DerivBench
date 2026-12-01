@@ -1,0 +1,61 @@
+DerivBench Report Package: DeepSeek vs Doubao and Hard Distractors
+
+1. Research objective
+The benchmark is designed to distinguish models not only by final MAPE, but also by parameter extraction, tool-call integrity, failure/retry behavior, latency and performance under hard distractors.
+
+2. Paired DeepSeek/Doubao Macro evidence
+ Task_ID  Run_Index  DeepSeek_Parsed_Answer  Doubao_Parsed_Answer  Ground_Truth  DeepSeek_Elapsed_s  Doubao_Elapsed_s  DeepSeek_Tool_Error_Calls  Doubao_Tool_Error_Calls  DeepSeek_Invalid_Argument_Calls  Doubao_Invalid_Argument_Calls DeepSeek_Valid_Shock_States Doubao_Valid_Shock_States  DeepSeek_Recovered_Invalid_Calls  Doubao_Recovered_Invalid_Calls DeepSeek_Tool_Calls          Doubao_Tool_Calls
+mac_0002          2               -1.066500             -0.111359     -0.111359               4.297            21.150                          0                        0                                1                              0                         old                   new|old                                 0                               0   bs_price|bs_price          bs_price|bs_price
+mac_0002          3               -1.066500             -0.111359     -0.111359               4.364            16.189                          0                        0                                1                              0                         old                   new|old                                 0                               0   bs_price|bs_price          bs_price|bs_price
+mac_0012          0               -0.208596             -0.208596     -0.208596               4.250            28.567                          0                        0                                0                              1                     new|old                   new|old                                 0                               1   bs_price|bs_price bs_price|bs_price|bs_price
+mac_0012          1               -0.208600             -0.208600     -0.208596               4.327            20.237                          0                        0                                0                              0                     new|old                   new|old                                 0                               0   bs_price|bs_price          bs_price|bs_price
+mac_0024          4                0.055788              0.055788      0.055788               4.628            26.640                          0                        1                                0                              0                     new|old                   new|old                                 0                               1   bs_price|bs_price bs_price|bs_price|bs_price
+mac_0020          0               -0.083300             -0.083327     -0.083327               4.602            23.075                          0                        0                                0                              0                     new|old                   new|old                                 0                               0   bs_price|bs_price          bs_price|bs_price
+mac_0020          3               -0.083300             -0.083300     -0.083327               4.189            27.222                          0                        0                                0                              0                     new|old                   new|old                                 0                               0   bs_price|bs_price          bs_price|bs_price
+mac_0021          4                3.156400              3.156400      3.156392               4.241            18.526                          0                        0                                0                              0                     new|old                   new|old                                 0                               0   bs_price|bs_price          bs_price|bs_price
+
+Full paired-run summary (all 150 matching task/run pairs)
+          Model  N_Paired_Runs  Correct_Final_Answer_Rate_pct  Both_Shock_States_Valid_Rate_pct  Tool_Error_Calls  Invalid_Argument_Calls  Recovered_Invalid_Calls  Median_Latency_s  P90_Latency_s
+    DeepSeek-V3            150                          98.67                             98.67                 0                       2                        0             4.240          4.724
+Doubao-2.1-lite            150                         100.00                            100.00                 1                       1                        2            18.763         27.239
+
+Paired latency summary
+ N_Paired_Runs  DeepSeek_Faster_Count  DeepSeek_Faster_Rate_pct  Median_Doubao_to_DeepSeek_Latency_Ratio  P90_Doubao_to_DeepSeek_Latency_Ratio
+           150                    150                     100.0                                    4.433                                 6.664
+
+3. Hard distractor main comparison
+The category-level table below compares the 280-task baseline category aggregates with the 45-task hard distractor suite. The distractor file does not provide an explicit base_task_id, so this is a suite-level matched-category comparison, not exact task-pair matching.
+          Model Category  Baseline_N_Tasks  Distractor_N_Tasks  Baseline_MAPE_Median_pct  Distractor_MAPE_Median_pct  Baseline_MAE  Distractor_MAE  Baseline_Tool_Acc_pct  Distractor_Tool_Acc_pct  Baseline_Latency_s  Distractor_Latency_s Baseline_Valid_Runs Distractor_Valid_Runs                                                              Pairing
+    DeepSeek-V3 European               120                  15                    0.0004                      0.0005           0.0          0.0001                  100.0                    97.33                2.24                  4.21             600/600                 75/75 Suite-level category comparison; no base_task_id in distractor tasks
+    DeepSeek-V3 American                30                  15                    0.0003                      0.0002           0.0          0.0026                  100.0                    96.00                2.29                  4.34             150/150                 75/75 Suite-level category comparison; no base_task_id in distractor tasks
+    DeepSeek-V3  Hedging               100                  15                    0.0056                      0.0128           0.0          0.0000                  100.0                   100.00                4.35                  4.46             500/500                 70/75 Suite-level category comparison; no base_task_id in distractor tasks
+Doubao-2.1-lite European               120                  15                    0.0004                      0.0003           0.0          0.0000                  100.0                   100.00                5.82                 13.29             600/600                 75/75 Suite-level category comparison; no base_task_id in distractor tasks
+Doubao-2.1-lite American                30                  15                    0.0003                      0.0002           0.0          0.0000                  100.0                   100.00                8.88                 16.63             150/150                 75/75 Suite-level category comparison; no base_task_id in distractor tasks
+Doubao-2.1-lite  Hedging               100                  15                    0.0056                      0.0049           0.0          0.0000                  100.0                   100.00               15.09                 18.19             500/500                 69/75 Suite-level category comparison; no base_task_id in distractor tasks
+
+4. Evaluation completeness
+          Model Category  K  N_Tasks Valid_Runs  Failure_Rate_pct  Invalid_MAPE_Rate_pct  MAPE_Median_pct  MAPE_P90_pct     MAE  Tool_Acc_pct  Latency_s
+    DeepSeek-V3 European  5      120    600/600              0.00                   0.00           0.0004        0.0163  0.0000        100.00       2.24
+    DeepSeek-V3 American  5       30    150/150              0.00                   0.00           0.0003        0.0008  0.0000        100.00       2.29
+    DeepSeek-V3  Hedging  5      100    500/500              0.00                   0.00           0.0056        0.5289  0.0000        100.00       4.35
+    DeepSeek-V3    Macro  5       30    148/150              0.00                   1.33           0.0006        0.0387  0.0000         98.67       4.27
+Doubao-2.1-lite European  5      120    600/600              0.00                   0.00           0.0004        0.0163  0.0000        100.00       5.82
+Doubao-2.1-lite American  5       30    150/150              0.00                   0.00           0.0003        0.0008  0.0000        100.00       8.88
+Doubao-2.1-lite  Hedging  5      100    500/500              0.00                   0.00           0.0056        0.5289  0.0000        100.00      15.09
+Doubao-2.1-lite    Macro  5       30    150/150              0.00                   0.00           0.0001        0.0016  0.0000        100.00      20.46
+     Qwen3-1.7B European  3      120    360/360              0.00                   0.00           0.0004        0.0163  0.0000        100.00      15.26
+     Qwen3-1.7B American  3       30      90/90              0.00                   0.00           0.0003        0.0008  0.0000         98.89      11.13
+     Qwen3-1.7B  Hedging  3      100    259/300             12.33                  13.67           0.0043        0.3478  0.0003         91.33      70.18
+     Qwen3-1.7B    Macro  3       30      62/90              3.33                  31.11           0.0705       90.0797  0.4166         65.56     127.92
+   Llama-3.2-3B European  3      120    326/360              0.83                   9.44          96.0920      100.0000  7.4948         10.56       9.22
+   Llama-3.2-3B American  3       30      81/90              7.78                  10.00         100.0000      100.0000 11.1024          1.11       9.99
+   Llama-3.2-3B  Hedging  3      100    143/300              1.33                  52.33          81.3904       99.5045  5.1675          9.00      23.40
+   Llama-3.2-3B    Macro  3       30      51/90              0.00                  43.33          93.6809      100.0000  2.1606          0.00      23.79
+
+5. Main conclusions
+- DeepSeek and Doubao are close on final Macro accuracy. Across all 150 paired runs, Doubao has 100.00% final-answer correctness versus DeepSeek's 98.67%; DeepSeek is faster in all 150 pairs, with a median Doubao/DeepSeek latency ratio of 4.433.
+- Tool-call integrity is mixed rather than uniformly favoring DeepSeek: DeepSeek has two invalid-argument calls and no recovery; Doubao has one tool error, one invalid-argument call and two recoveries.
+- The Macro suite is not strongly discriminative between these hosted models because all 30 cases use ATM European options and a single rate or volatility shock, and both models are near ceiling. Present Macro as evidence of high hosted-model competence, not as the primary DeepSeek/Doubao separator.
+- Qwen and Llama provide the larger capability separation.
+- Hard distractors should be the primary hosted-model robustness comparison rather than Macro aggregate alone.
+- Tool Invocation is not fully validated by the pilot; it should be reported together with mechanical argument and final-answer correctness.

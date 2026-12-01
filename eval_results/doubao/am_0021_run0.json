@@ -1,0 +1,46 @@
+{
+  "task_id": "am_0021",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "A trader holds an American put option that can be exercised at any time before T=0.24. Given S=89.65, K=92.9, r=0.0537, sigma=0.2208, find its fair value rounded to 4 decimal places.",
+  "started_at": "2026-10-18T16:19:17.786393+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "american_pricer",
+          "arguments": {
+            "S": 89.65,
+            "K": 92.9,
+            "T": 0.24,
+            "r": 0.0537,
+            "sigma": 0.2208,
+            "option_type": "put"
+          },
+          "result": 5.207965199942056
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "ANSWER: 5.2080",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "ANSWER: 5.2080",
+  "total_turns": 2,
+  "elapsed_seconds": 6.789,
+  "success": true,
+  "parsed_answer": 5.208,
+  "ground_truth": 5.207965199942056,
+  "mape_percent": 0.0006682083425624576,
+  "category": "american",
+  "subcategory": null,
+  "expected_tool": "american_pricer",
+  "used_tools": [
+    "american_pricer"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}

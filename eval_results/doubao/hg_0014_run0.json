@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0014",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Compute the Black-Scholes delta of a European put option with S=93.02, K=107.87, T=0.44, r=0.0452, sigma=0.25. Report the delta rounded to 4 decimal places.",
+  "started_at": "2026-11-10T12:58:38.167264+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_delta",
+          "arguments": {
+            "S": 93.02,
+            "K": 107.87,
+            "T": 0.44,
+            "r": 0.0452,
+            "sigma": 0.25,
+            "option_type": "put"
+          },
+          "result": -0.7549990647954079
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes put delta is **-0.7550**. This means the put position’s value is expected to decline by approximately $0.7550 for every $1.00 increase in the underlying stock price, all else equal.\n\nANSWER: -0.7550",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes put delta is **-0.7550**. This means the put position’s value is expected to decline by approximately $0.7550 for every $1.00 increase in the underlying stock price, all else equal.\n\nANSWER: -0.7550",
+  "total_turns": 2,
+  "elapsed_seconds": 14.38,
+  "success": true,
+  "parsed_answer": -0.755,
+  "ground_truth": -0.7549990647954079,
+  "mape_percent": 0.00012386831132753118,
+  "category": "hedging",
+  "subcategory": "delta",
+  "expected_tool": "bs_delta",
+  "used_tools": [
+    "bs_delta"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}

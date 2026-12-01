@@ -5,7 +5,7 @@ with resume support and rate-limit-safe concurrency.
 
 Usage:
     python run_eval.py deepseek --k 5 --concurrency 5
-    python run_eval.py doubao --k 5 --concurrency 3 --limit 20
+    python run_eval.py  # 进入交互菜单
 """
 import argparse
 import json
@@ -13,6 +13,7 @@ import os
 import re
 import sys
 import time
+import getpass
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 
@@ -33,34 +34,45 @@ MODEL_CONFIGS = {
         "model": "doubao-seed-2-1-lite-260915",
         "api_key_env": "DOUBAO_API_KEY",
     },
-    "gemini": {
-        "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
-        "model": "gemini-3.5-flash-lite",
-        "api_key_env": "GEMINI_API_KEY",
-    },
     "qwen": {
         "base_url": "http://localhost:11434/v1",
-        "model": "qwen3:1.7b",  # 换成小模型
+        "model": "qwen3:1.7b", 
         "api_key_env": None,
-    
     },
     "llama": {
         "base_url": "http://localhost:11434/v1",
-        "model": "llama3.2:3b", #从8b换成了3b
+        "model": "llama3.2:3b",
         "api_key_env": None,
     },
 }
 
-
 # ============================================================
-# 从 LLM 最终答案里提取数字（与 run_pilot 一致）
+# 工具函数
 # ============================================================
 def extract_number(text):
     if not text:
         return None
+        
+    # 1. 优先寻找官方标记
     m = re.search(r"ANSWER\s*:\s*([-+]?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?)", text)
     if m:
         return float(m.group(1))
+        
+    # 2. 寻找特定的宏观差值表达 (针对没写 ANSWER 的兜底)
+    patterns = [
+    r"[Cc]hange\s*(?:is|was|of)?\s*[:=]?\s*([-+]?\d+(?:\.\d+)?)",
+    r"[Dd]ifference\s*(?:is|was|of)?\s*[:=]?\s*([-+]?\d+(?:\.\d+)?)",
+    r"([-+]?\d+(?:\.\d+)?)\s*per option",
+    r"pnl_std\s*(?:is|=|:)?\s*([-+]?\d+(?:\.\d+)?)",         # ← 新增
+    r"[Tt]heta\s*(?:is|=|:)?\s*([-+]?\d+(?:\.\d+)?)",        # ← 新增
+    ]
+    
+    for p in patterns:
+        m = re.search(p, text)
+        if m:
+            return float(m.group(1))
+
+    # 3. 最原始的兜底：去掉 markdown 和特定短语，抓最后一个数字
     text = re.sub(r"[*_`]", "", text)
     text = re.sub(r"rounded to \d+ decimal places?", "", text, flags=re.IGNORECASE)
     text = re.sub(r"\b\d+ decimal places?\b", "", text, flags=re.IGNORECASE)
@@ -71,7 +83,6 @@ def extract_number(text):
     nums = [float(m) for m in matches]
     return nums[-1]
 
-
 def extract_used_tools(transcript):
     tools = []
     for turn in transcript.get("turns", []):
@@ -79,15 +90,13 @@ def extract_used_tools(transcript):
             tools.append(tc.get("name"))
     return tools
 
-
 # ============================================================
-# 单次运行（一次 LLM 调用）
+# 单次运行
 # ============================================================
 def run_single(cfg, task, run_idx, output_dir, verbose=True):
     task_id = task["task_id"]
     out_file = os.path.join(output_dir, f"{task_id}_run{run_idx}.json")
 
-    # Resume support: skip if already done
     if os.path.exists(out_file):
         return ("skipped", task_id, run_idx)
 
@@ -112,9 +121,8 @@ def run_single(cfg, task, run_idx, output_dir, verbose=True):
         if verbose:
             print(f"  ✗ {task_id} run{run_idx} FAILED: {type(e).__name__}: {e}")
         return ("failed", task_id, run_idx)
-    # ---- NEW: catch silent failures from inside the harness ----
+
     if not transcript.get("success", False):
-        # Delete the file so it will be retried next time
         if os.path.exists(out_file):
             os.remove(out_file)
         if verbose:
@@ -122,7 +130,6 @@ def run_single(cfg, task, run_idx, output_dir, verbose=True):
             print(f"  ✗ {task_id} run{run_idx} SILENT FAIL: {err[:100]}")
         return ("failed", task_id, run_idx)
 
-    # ---- Enrich with evaluation fields ----
     parsed = extract_number(transcript.get("final_answer") or "")
     gt = task.get("ground_truth_value")
     used_tools = extract_used_tools(transcript)
@@ -142,7 +149,7 @@ def run_single(cfg, task, run_idx, output_dir, verbose=True):
     transcript["used_tools"] = used_tools
     transcript["tool_correct"] = tool_correct
     transcript["run_index"] = run_idx
-    transcript["task_prompt"] = task["prompt"]  # for traceability
+    transcript["task_prompt"] = task["prompt"]
 
     with open(out_file, "w") as f:
         json.dump(transcript, f, indent=2, ensure_ascii=False)
@@ -161,40 +168,61 @@ def run_single(cfg, task, run_idx, output_dir, verbose=True):
 # ============================================================
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("model", choices=list(MODEL_CONFIGS.keys()),
-                        help="Which model to evaluate")
-    parser.add_argument("--k", type=int, default=5,
-                        help="Repeats per task (default 5)")
-    parser.add_argument("--concurrency", type=int, default=5,
-                        help="Parallel workers (default 5)")
-    parser.add_argument("--tasks", default="data/frozen/tasks_full.json",
-                        help="Path to task suite JSON")
-    parser.add_argument("--limit", type=int, default=None,
-                        help="Only run first N tasks (for smoke tests)")
+    # 把 model 改为可选参数 (nargs='?')，不加的话进入菜单
+    parser.add_argument("model", nargs='?', choices=list(MODEL_CONFIGS.keys()), help="Which model to evaluate")
+    parser.add_argument("--k", type=int, default=5, help="Repeats per task (default 5)")
+    parser.add_argument("--concurrency", type=int, default=5, help="Parallel workers (default 5)")
+    parser.add_argument("--tasks", default="data/frozen/tasks_full.json", help="Path to task suite JSON")
+    parser.add_argument("--limit", type=int, default=None, help="Only run first N tasks (for smoke tests)")
     parser.add_argument("--quiet", action="store_true")
     args = parser.parse_args()
 
-    # Resolve model config
+    # ---- 交互式菜单逻辑 ----
+    if not args.model:
+        available_models = list(MODEL_CONFIGS.keys())
+        print("Please select a model to evaluate:")
+        for idx, m in enumerate(available_models, 1):
+            print(f"  {idx}. {m}")
+        
+        while True:
+            try:
+                choice = input("\nEnter the number of your choice: ")
+                args.model = available_models[int(choice) - 1]
+                break
+            except (ValueError, IndexError):
+                print("Invalid input. Please enter a valid number.")
+    
+    # 👇 新增：如果是本地模型，强制将并发调整为 1
+    if args.model in ["qwen", "llama"] and args.concurrency > 1:
+        #print(f"检测到本地模型 {args.model}，为防止跑崩，自动将并发调整为 1。")
+        args.concurrency = 1
+
+    # 新增：如果是本地模型，且没在命令行强行指定 k，自动降级为 3
+    if args.model in ["qwen", "llama"] and args.k == 5:
+        #print(f"检测到本地模型 {args.model}，为防内存溢出，自动将 k 调整为 3。")
+        args.k = 3
+
+    # ---- 安全获取 API Key ----
     cfg = MODEL_CONFIGS[args.model].copy()
-    if cfg["api_key_env"] is not None:
-        cfg["api_key"] = os.environ.get(cfg["api_key_env"], "")
-        if not cfg["api_key"]:
-            print(f"ERROR: environment variable {cfg['api_key_env']} is not set.")
-            sys.exit(1)
+    if cfg.get("api_key_env"):
+        api_key = os.environ.get(cfg["api_key_env"])
+        if not api_key:
+            print(f"\n[!] Environment variable {cfg['api_key_env']} is not set.")
+            api_key = getpass.getpass(f"Please enter your {args.model.upper()} API Key (input will be hidden): ")
+            if not api_key:
+                raise ValueError("API Key is required to proceed.")
+        cfg["api_key"] = api_key
     else:
         cfg["api_key"] = "ollama"
 
-    # Load tasks
+    # 加载任务
     with open(args.tasks) as f:
         tasks = json.load(f)
     if args.limit:
         tasks = tasks[:args.limit]
 
-    # Output dir
     output_dir = os.path.join("eval_results", args.model)
     os.makedirs(output_dir, exist_ok=True)
-
-    # Build job list: (task, run_idx)
     jobs = [(task, r) for task in tasks for r in range(args.k)]
 
     print("=" * 70)
@@ -241,8 +269,7 @@ def main():
     print(f"  - skipped: {counts['skipped']}")
     print(f"Results saved in: {output_dir}")
     print("=" * 70)
-    print("\nNext: run `python scoring.py " + args.model + "` to aggregate metrics.")
-
+    print(f"\nNext: run `python scoring.py` to aggregate metrics.")
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,26 @@
+{
+  "task_id": "hg_0072",
+  "model": "qwen3:1.7b",
+  "task_prompt": "What is the Black-Scholes theta for a European call option with S=110.19, K=113.77, T=0.2, r=0.0406, sigma=0.25? Report the daily theta to 4 decimal places.",
+  "started_at": "2026-11-11T08:13:34.677866+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "",
+  "total_turns": 1,
+  "elapsed_seconds": 18.574,
+  "success": true,
+  "parsed_answer": null,
+  "ground_truth": -0.03819256860116635,
+  "mape_percent": null,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [],
+  "tool_correct": null,
+  "run_index": 0
+}

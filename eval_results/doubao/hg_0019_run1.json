@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0019",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "What is the Black-Scholes delta for a European put option with S=90.96, K=104.42, T=0.3, r=0.0124, sigma=0.25? Round to 4 decimal places.",
+  "started_at": "2026-11-10T13:00:05.962086+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_delta",
+          "arguments": {
+            "S": 90.96,
+            "K": 104.42,
+            "T": 0.3,
+            "r": 0.0124,
+            "sigma": 0.25,
+            "option_type": "put"
+          },
+          "result": -0.8191649134282863
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes put delta is negative, as expected for a long put position. It indicates that the option position loses approximately $0.8192 for every $1.00 increase in the underlying stock price, all else equal.\n\nANSWER: -0.8192",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes put delta is negative, as expected for a long put position. It indicates that the option position loses approximately $0.8192 for every $1.00 increase in the underlying stock price, all else equal.\n\nANSWER: -0.8192",
+  "total_turns": 2,
+  "elapsed_seconds": 9.995,
+  "success": true,
+  "parsed_answer": -0.8192,
+  "ground_truth": -0.8191649134282863,
+  "mape_percent": 0.0042832122248563,
+  "category": "hedging",
+  "subcategory": "delta",
+  "expected_tool": "bs_delta",
+  "used_tools": [
+    "bs_delta"
+  ],
+  "tool_correct": true,
+  "run_index": 1
+}

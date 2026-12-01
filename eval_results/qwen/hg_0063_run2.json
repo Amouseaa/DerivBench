@@ -1,0 +1,45 @@
+{
+  "task_id": "hg_0063",
+  "model": "qwen3:1.7b",
+  "task_prompt": "What is the Black-Scholes vega for S=108.77, K=102.62, T=0.49, r=0.0163, sigma=0.35? Round to 4 decimal places.",
+  "started_at": "2026-11-10T19:05:21.913799+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_vega",
+          "arguments": {
+            "S": 108.77,
+            "K": 102.62,
+            "T": 0.49,
+            "r": 0.0163,
+            "sigma": 0.35
+          },
+          "result": 28.12138502513938
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "ANSWER: 28.1214",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "ANSWER: 28.1214",
+  "total_turns": 2,
+  "elapsed_seconds": 15.549,
+  "success": true,
+  "parsed_answer": 28.1214,
+  "ground_truth": 28.12138502513938,
+  "mape_percent": 5.325079333483301e-05,
+  "category": "hedging",
+  "subcategory": "vega",
+  "expected_tool": "bs_vega",
+  "used_tools": [
+    "bs_vega"
+  ],
+  "tool_correct": true,
+  "run_index": 2
+}

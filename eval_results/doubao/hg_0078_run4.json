@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0078",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "A trader needs the daily theta of a European put option: S=84.66, K=92.75, T=0.86, r=0.0524, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+  "started_at": "2026-11-11T08:08:46.941647+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "I'll use the Black-Scholes theta calculator with the provided parameters to get the daily theta for the European put option.\n",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 84.66,
+            "K": 92.75,
+            "T": 0.86,
+            "r": 0.0524,
+            "sigma": 0.25,
+            "option_type": "put"
+          },
+          "result": -0.004490558076555359
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes model estimates the daily theta for this European put option at **-0.004491** per calendar day.\n\n**Interpretation:** The negative theta means the option bleeds value over time — the put holder loses roughly $0.0045 of value per day purely from time decay, all else equal. This put is in-the-money (S=84.66 vs. K=92.75), carrying intrinsic value of about $8.09, so its time value is relatively modest, which explains the small daily decay. From a macro lens, as long as the underlying spot price and implied volatility remain unchanged, the passage of time erodes the option's remaining insurance value; conversely, if the trader is short this put, theta accrues in their favor as the option's time premium evaporates toward expiry (T=0.86 years).\n\nANSWER: -0.0045",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes model estimates the daily theta for this European put option at **-0.004491** per calendar day.\n\n**Interpretation:** The negative theta means the option bleeds value over time — the put holder loses roughly $0.0045 of value per day purely from time decay, all else equal. This put is in-the-money (S=84.66 vs. K=92.75), carrying intrinsic value of about $8.09, so its time value is relatively modest, which explains the small daily decay. From a macro lens, as long as the underlying spot price and implied volatility remain unchanged, the passage of time erodes the option's remaining insurance value; conversely, if the trader is short this put, theta accrues in their favor as the option's time premium evaporates toward expiry (T=0.86 years).\n\nANSWER: -0.0045",
+  "total_turns": 2,
+  "elapsed_seconds": 13.434,
+  "success": true,
+  "parsed_answer": -0.0045,
+  "ground_truth": -0.004490558076555359,
+  "mape_percent": 0.21026169317207938,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 4
+}

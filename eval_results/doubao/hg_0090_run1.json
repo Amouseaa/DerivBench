@@ -1,0 +1,50 @@
+{
+  "task_id": "hg_0090",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Run a Monte Carlo delta-hedging simulation for an ATM European call option with S=81.89, K=118.84, T=0.7, r=0.0515, sigma=0.25. Rebalance every 10 trading days, using n_paths=500. Report the residual P&L standard deviation (pnl_std) to 4 decimal places.",
+  "started_at": "2026-11-10T13:57:32.461964+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "simulate_dynamic_hedging",
+          "arguments": {
+            "S": 81.89,
+            "K": 118.84,
+            "T": 0.7,
+            "r": 0.0515,
+            "sigma": 0.25,
+            "rebalance_freq": 10,
+            "n_paths": 500
+          },
+          "result": {
+            "pnl_std": 1.2227575194495048,
+            "mean_pnl": 10.464880030511319
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The simulation uses the supplied contract terms and a 10-trading-day rebalancing interval over 500 Monte Carlo paths. The residual P&L standard deviation is 1.2227575, which rounds to **1.2228**. This dispersion reflects hedge slippage from discrete delta rebalancing, gamma-driven delta changes between rebalances, and path-dependent volatility effects; in practice, market illiquidity, gap moves, or larger realized volatility would further widen the residual P&L distribution.\n\nANSWER: 1.2228",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The simulation uses the supplied contract terms and a 10-trading-day rebalancing interval over 500 Monte Carlo paths. The residual P&L standard deviation is 1.2227575, which rounds to **1.2228**. This dispersion reflects hedge slippage from discrete delta rebalancing, gamma-driven delta changes between rebalances, and path-dependent volatility effects; in practice, market illiquidity, gap moves, or larger realized volatility would further widen the residual P&L distribution.\n\nANSWER: 1.2228",
+  "total_turns": 2,
+  "elapsed_seconds": 21.659,
+  "success": true,
+  "parsed_answer": 1.2228,
+  "ground_truth": 1.2227575194495048,
+  "mape_percent": 0.0034741598247865994,
+  "category": "hedging",
+  "subcategory": "dynamic",
+  "expected_tool": "simulate_dynamic_hedging",
+  "used_tools": [
+    "simulate_dynamic_hedging"
+  ],
+  "tool_correct": true,
+  "run_index": 1
+}

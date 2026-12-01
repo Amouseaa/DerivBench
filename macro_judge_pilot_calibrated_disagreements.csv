@@ -1,0 +1,15 @@
+Dimension,Model,Task_ID,Human_Score,Calibrated_Judge_Score,Absolute_Difference
+economic_reasoning,DeepSeek-V3,mac_0004,2,3,1
+economic_reasoning,Llama-3.2-3B,mac_0003,2,1,1
+tool_invocation,Doubao-2.1-lite,mac_0001,2,3,1
+tool_invocation,Doubao-2.1-lite,mac_0003,2,3,1
+tool_invocation,Doubao-2.1-lite,mac_0004,2,3,1
+tool_invocation,Doubao-2.1-lite,mac_0005,2,3,1
+tool_invocation,Qwen3-1.7B,mac_0002,2,3,1
+tool_invocation,Llama-3.2-3B,mac_0001,1,0,1
+tool_invocation,Llama-3.2-3B,mac_0002,1,0,1
+tool_invocation,Llama-3.2-3B,mac_0003,1,0,1
+risk_communication,Qwen3-1.7B,mac_0001,0,1,1
+risk_communication,Qwen3-1.7B,mac_0002,1,2,1
+risk_communication,Qwen3-1.7B,mac_0003,0,2,2
+risk_communication,Qwen3-1.7B,mac_0005,1,2,1

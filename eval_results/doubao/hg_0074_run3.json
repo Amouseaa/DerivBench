@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0074",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Compute the Black-Scholes theta (time decay) of a European put option with S=94.4, K=92.83, T=0.64, r=0.0362, sigma=0.25. Theta is defined as the daily change in option value (annualized theta divided by 365). Report theta rounded to 4 decimal places.",
+  "started_at": "2026-11-11T08:07:51.482834+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "I'll use the `bs_theta` tool, which returns the daily theta (per calendar day) directly, matching the requested definition.\n",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 94.4,
+            "K": 92.83,
+            "T": 0.64,
+            "r": 0.0362,
+            "sigma": 0.25,
+            "option_type": "put"
+          },
+          "result": -0.01127292579403388
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes theta for this European put is **-0.01127** per calendar day.\n\n**Interpretation:** The put is slightly out-of-the-money (spot 94.44 vs. strike 92.83), so its value is driven mostly by time value and volatility rather than intrinsic value. The negative theta means the option erodes by roughly $0.0113 per day as time passes, all else equal. This decay accelerates as expiration approaches (theta convexity increases near expiry), and is sensitive to the macro backdrop: if central bank policy keeps implied volatility elevated, the option's time value cushion grows and daily decay becomes less punitive; conversely, a decline in realized/implied volatility alongside the passage of time would compound the put holder's losses. For a market maker hedging a short put position, this daily decay is the carry earned, offset by gamma risk if the underlying moves toward the strike.\n\nRounded to 4 decimal places:\n\nANSWER: -0.0113",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes theta for this European put is **-0.01127** per calendar day.\n\n**Interpretation:** The put is slightly out-of-the-money (spot 94.44 vs. strike 92.83), so its value is driven mostly by time value and volatility rather than intrinsic value. The negative theta means the option erodes by roughly $0.0113 per day as time passes, all else equal. This decay accelerates as expiration approaches (theta convexity increases near expiry), and is sensitive to the macro backdrop: if central bank policy keeps implied volatility elevated, the option's time value cushion grows and daily decay becomes less punitive; conversely, a decline in realized/implied volatility alongside the passage of time would compound the put holder's losses. For a market maker hedging a short put position, this daily decay is the carry earned, offset by gamma risk if the underlying moves toward the strike.\n\nRounded to 4 decimal places:\n\nANSWER: -0.0113",
+  "total_turns": 2,
+  "elapsed_seconds": 13.495,
+  "success": true,
+  "parsed_answer": -0.0113,
+  "ground_truth": -0.01127292579403388,
+  "mape_percent": 0.24017017818433786,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 3
+}

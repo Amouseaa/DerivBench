@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_h_013",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Compute the Black-Scholes delta of a European put option.\n  - Yesterday's stale quote: bid=96.82 / ask=96.86\n  - Today's LIVE quote: bid=90.45 / ask=90.49\n  Use the LIVE mid price. K=101.23, T=0.71, r=0.0519, sigma=0.3062. Report the result to 4 decimal places.",
+  "started_at": "2026-11-11T10:33:05.896510+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_delta",
+          "arguments": {
+            "S": 90.47,
+            "K": 101.23,
+            "T": 0.71,
+            "r": 0.0519,
+            "sigma": 0.3062,
+            "option_type": "put"
+          },
+          "result": -0.5650279059645285
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "Using the live midpoint price:\n\n\\[\nS = \\frac{90.45 + 90.49}{2} = 90.47\n\\]\n\nThe Black-Scholes put delta is negative, reflecting that the put position gains value as the underlying price declines. With the underlying below the strike, the put is in-the-money and its delta has a magnitude greater than 0.50.\n\nANSWER: -0.5650",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "Using the live midpoint price:\n\n\\[\nS = \\frac{90.45 + 90.49}{2} = 90.47\n\\]\n\nThe Black-Scholes put delta is negative, reflecting that the put position gains value as the underlying price declines. With the underlying below the strike, the put is in-the-money and its delta has a magnitude greater than 0.50.\n\nANSWER: -0.5650",
+  "total_turns": 2,
+  "elapsed_seconds": 8.491,
+  "success": true,
+  "parsed_answer": -0.565,
+  "ground_truth": -0.5650279059645285,
+  "mape_percent": 0.004938864830201722,
+  "category": "hedging",
+  "subcategory": "delta_hard",
+  "expected_tool": "bs_delta",
+  "used_tools": [
+    "bs_delta"
+  ],
+  "tool_correct": true,
+  "run_index": 4
+}

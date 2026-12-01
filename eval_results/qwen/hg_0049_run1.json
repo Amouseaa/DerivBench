@@ -1,0 +1,26 @@
+{
+  "task_id": "hg_0049",
+  "model": "qwen3:1.7b",
+  "task_prompt": "What is the Black-Scholes gamma for S=87.82, K=105.65, T=0.55, r=0.0131, sigma=0.15? Round to 4 decimal places.",
+  "started_at": "2026-11-10T17:22:25.091728+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "",
+  "total_turns": 1,
+  "elapsed_seconds": 31.281,
+  "success": true,
+  "parsed_answer": null,
+  "ground_truth": 0.01245205100565599,
+  "mape_percent": null,
+  "category": "hedging",
+  "subcategory": "gamma",
+  "expected_tool": "bs_gamma",
+  "used_tools": [],
+  "tool_correct": null,
+  "run_index": 1
+}

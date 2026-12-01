@@ -1,0 +1,13 @@
+k=3 vs k=5 sensitivity check (fixed rule: first three completed runs per task)
+Selection is not score-based. Local models were always k=3.
+
+DeepSeek-V3 American: k=3 median MAPE 0.0003 vs k=5 0.0003 (delta 0.0); tool acc 100.0 vs 100.0; latency 2.3 vs 2.29s.
+DeepSeek-V3 European: k=3 median MAPE 0.0004 vs k=5 0.0004 (delta 0.0); tool acc 100.0 vs 100.0; latency 2.26 vs 2.24s.
+DeepSeek-V3 Hedging: k=3 median MAPE 0.0056 vs k=5 0.0056 (delta 0.0); tool acc 100.0 vs 100.0; latency 4.33 vs 4.35s.
+DeepSeek-V3 Macro: k=3 median MAPE 0.0008 vs k=5 0.0006 (delta 0.0002); tool acc 98.89 vs 98.67; latency 4.3 vs 4.27s.
+Doubao-2.1-lite American: k=3 median MAPE 0.0003 vs k=5 0.0003 (delta 0.0); tool acc 100.0 vs 100.0; latency 7.12 vs 8.88s.
+Doubao-2.1-lite European: k=3 median MAPE 0.0004 vs k=5 0.0004 (delta 0.0); tool acc 100.0 vs 100.0; latency 5.81 vs 5.82s.
+Doubao-2.1-lite Hedging: k=3 median MAPE 0.0056 vs k=5 0.0056 (delta 0.0); tool acc 100.0 vs 100.0; latency 15.03 vs 15.09s.
+Doubao-2.1-lite Macro: k=3 median MAPE 0.0001 vs k=5 0.0001 (delta 0.0); tool acc 100.0 vs 100.0; latency 20.76 vs 20.46s.
+
+Trend conclusion: compare deltas above; hosted-model orderings are unchanged if all deltas remain small relative to between-model gaps.

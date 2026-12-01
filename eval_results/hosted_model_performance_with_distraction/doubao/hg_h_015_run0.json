@@ -1,0 +1,45 @@
+{
+  "task_id": "hg_h_015",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Compute the Black-Scholes vega of a European option.\n  - Yesterday's stale quote: bid=95.35 / ask=95.39\n  - Today's LIVE quote: bid=90.27 / ask=90.31\n  Use the LIVE mid price. K=91.79, T=0.97, r=0.0372, sigma=0.3722. Report the result to 4 decimal places.",
+  "started_at": "2026-11-11T10:33:17.700010+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_vega",
+          "arguments": {
+            "S": 90.29,
+            "K": 91.79,
+            "T": 0.97,
+            "r": 0.0372,
+            "sigma": 0.3722
+          },
+          "result": 34.495445693495185
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "Using the live mid-price: \\(S = (90.27 + 90.31)/2 = 90.29\\). Applying the Black-Scholes vega formula with \\(K=91.79\\), \\(T=0.97\\), \\(r=0.0372\\), and \\(\\sigma=0.3722\\) gives a vega of approximately **34.4954**. This represents the option price sensitivity to a 1.00 change in annualized volatility.\n\nANSWER: 34.4954",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "Using the live mid-price: \\(S = (90.27 + 90.31)/2 = 90.29\\). Applying the Black-Scholes vega formula with \\(K=91.79\\), \\(T=0.97\\), \\(r=0.0372\\), and \\(\\sigma=0.3722\\) gives a vega of approximately **34.4954**. This represents the option price sensitivity to a 1.00 change in annualized volatility.\n\nANSWER: 34.4954",
+  "total_turns": 2,
+  "elapsed_seconds": 9.508,
+  "success": true,
+  "parsed_answer": 34.4954,
+  "ground_truth": 34.495445693495185,
+  "mape_percent": 0.0001324623998033327,
+  "category": "hedging",
+  "subcategory": "vega_hard",
+  "expected_tool": "bs_vega",
+  "used_tools": [
+    "bs_vega"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}

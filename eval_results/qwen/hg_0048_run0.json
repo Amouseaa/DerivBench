@@ -1,0 +1,45 @@
+{
+  "task_id": "hg_0048",
+  "model": "qwen3:1.7b",
+  "task_prompt": "What is the Black-Scholes gamma for S=113.6, K=115.05, T=0.52, r=0.0186, sigma=0.15? Round to 4 decimal places.",
+  "started_at": "2026-11-10T17:20:24.831839+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_gamma",
+          "arguments": {
+            "T": 0.52,
+            "r": 0.0186,
+            "sigma": 0.15,
+            "K": 115.05,
+            "S": 113.6
+          },
+          "result": 0.032455570492195794
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "",
+  "total_turns": 2,
+  "elapsed_seconds": 47.776,
+  "success": true,
+  "parsed_answer": null,
+  "ground_truth": 0.032455570492195794,
+  "mape_percent": null,
+  "category": "hedging",
+  "subcategory": "gamma",
+  "expected_tool": "bs_gamma",
+  "used_tools": [
+    "bs_gamma"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}

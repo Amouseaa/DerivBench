@@ -1,0 +1,19 @@
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS / Office temp files
+.DS_Store
+~$*
+
+# editor backups of the report generators
+*.bak
+
+# stale early drafts (superseded by DerivBench_Final_Report_Draft.docx / PDF)
+research_package/DerivBench_Report_Parts_1_to_3.*
+
+# contains a hard-coded API key - never commit
+test_gemini.py
+.env

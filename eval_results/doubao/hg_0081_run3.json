@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0081",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Compute the Black-Scholes theta (time decay) of a European put option with S=119.09, K=98.16, T=0.32, r=0.0344, sigma=0.15. Theta is defined as the daily change in option value (annualized theta divided by 365). Report theta rounded to 4 decimal places.",
+  "started_at": "2026-11-11T08:09:23.125009+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 119.09,
+            "K": 98.16,
+            "T": 0.32,
+            "r": 0.0344,
+            "sigma": 0.15,
+            "option_type": "put"
+          },
+          "result": -0.000775689439943232
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes theta for this European put is negative, indicating expected daily time decay. Because the put is out-of-the-money with the underlying price ($119.09) well above the strike ($98.16), its remaining time value is relatively small and erodes gradually as expiration approaches. Holding volatility, interest rates, and the underlying price constant, the option’s value is expected to decline by approximately $0.0008 per calendar day.\n\nANSWER: -0.0008",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes theta for this European put is negative, indicating expected daily time decay. Because the put is out-of-the-money with the underlying price ($119.09) well above the strike ($98.16), its remaining time value is relatively small and erodes gradually as expiration approaches. Holding volatility, interest rates, and the underlying price constant, the option’s value is expected to decline by approximately $0.0008 per calendar day.\n\nANSWER: -0.0008",
+  "total_turns": 2,
+  "elapsed_seconds": 12.143,
+  "success": true,
+  "parsed_answer": -0.0008,
+  "ground_truth": -0.000775689439943232,
+  "mape_percent": 3.1340584008140144,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 3
+}

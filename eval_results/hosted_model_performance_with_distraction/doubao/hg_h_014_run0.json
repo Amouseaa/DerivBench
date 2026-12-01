@@ -1,0 +1,45 @@
+{
+  "task_id": "hg_h_014",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Compute the Black-Scholes gamma of a European option.\n  - Yesterday's stale quote: bid=109.25 / ask=109.29\n  - Today's LIVE quote: bid=111.51 / ask=111.55\n  Use the LIVE mid price. K=101.57, T=0.6, r=0.0554, sigma=0.1672. Report the result to 4 decimal places.",
+  "started_at": "2026-11-11T10:33:10.229782+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_gamma",
+          "arguments": {
+            "S": 111.53,
+            "K": 101.57,
+            "T": 0.6,
+            "r": 0.0554,
+            "sigma": 0.1672
+          },
+          "result": 0.016020138531535753
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "Using the live mid-price \\(S = (111.51 + 111.55)/2 = 111.53\\), the Black-Scholes gamma is approximately **0.01602014**. This means delta changes by about 0.0160 for a $1 move in the underlying price.\n\nANSWER: 0.0160",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "Using the live mid-price \\(S = (111.51 + 111.55)/2 = 111.53\\), the Black-Scholes gamma is approximately **0.01602014**. This means delta changes by about 0.0160 for a $1 move in the underlying price.\n\nANSWER: 0.0160",
+  "total_turns": 2,
+  "elapsed_seconds": 7.466,
+  "success": true,
+  "parsed_answer": 0.016,
+  "ground_truth": 0.016020138531535753,
+  "mape_percent": 0.12570759919528463,
+  "category": "hedging",
+  "subcategory": "gamma_hard",
+  "expected_tool": "bs_gamma",
+  "used_tools": [
+    "bs_gamma"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}

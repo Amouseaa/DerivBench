@@ -1,0 +1,46 @@
+{
+  "task_id": "am_0025",
+  "model": "qwen3:1.7b",
+  "task_prompt": "An AMERICAN-style put option with early-exercise feature has S=100.51, K=97.32, T=0.13, r=0.058, sigma=0.1758. Determine its fair value, rounded to 4 decimal places.",
+  "started_at": "2026-10-18T08:40:27.500276+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "american_pricer",
+          "arguments": {
+            "S": 100.51,
+            "K": 97.32,
+            "T": 0.13,
+            "r": 0.058,
+            "sigma": 0.1758,
+            "option_type": "put"
+          },
+          "result": 1.0317058487874649
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "ANSWER: 1.0317",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "ANSWER: 1.0317",
+  "total_turns": 2,
+  "elapsed_seconds": 13.294,
+  "success": true,
+  "parsed_answer": 1.0317,
+  "ground_truth": 1.0317058487874649,
+  "mape_percent": 0.0005669045563388516,
+  "category": "american",
+  "subcategory": null,
+  "expected_tool": "american_pricer",
+  "used_tools": [
+    "american_pricer"
+  ],
+  "tool_correct": true,
+  "run_index": 2
+}

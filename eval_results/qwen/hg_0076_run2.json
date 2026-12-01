@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0076",
+  "model": "qwen3:1.7b",
+  "task_prompt": "A trader needs the daily theta of a European put option: S=92.29, K=98.57, T=0.22, r=0.0169, sigma=0.15. Give the theta (per calendar day) to 4 decimal places.",
+  "started_at": "2026-11-11T08:18:00.956402+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 92.29,
+            "K": 98.57,
+            "T": 0.22,
+            "option_type": "put",
+            "r": 0.0169,
+            "sigma": 0.15
+          },
+          "result": -0.0075297916447310525
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "ANSWER: -0.0075",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "ANSWER: -0.0075",
+  "total_turns": 2,
+  "elapsed_seconds": 18.384,
+  "success": true,
+  "parsed_answer": -0.0075,
+  "ground_truth": -0.0075297916447310525,
+  "mape_percent": 0.3956503199115659,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 2
+}

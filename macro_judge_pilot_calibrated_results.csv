@@ -1,0 +1,29 @@
+﻿Model,Task_ID,Human_economic_reasoning,Judge_economic_reasoning,economic_reasoning_difference,economic_reasoning_exact,Human_tool_invocation,Judge_tool_invocation,tool_invocation_difference,tool_invocation_exact,Human_risk_communication,Judge_risk_communication,risk_communication_difference,risk_communication_exact,Judge_Raw_Response
+DeepSeek-V3,mac_0001,3,3,0,1,3,3,0,1,3,3,0,1,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}"
+DeepSeek-V3,mac_0002,3,3,0,1,3,3,0,1,3,3,0,1,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}"
+DeepSeek-V3,mac_0003,3,3,0,1,3,3,0,1,3,3,0,1,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}"
+DeepSeek-V3,mac_0004,2,3,1,0,3,3,0,1,3,3,0,1,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}"
+DeepSeek-V3,mac_0005,3,3,0,1,3,3,0,1,3,3,0,1,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}"
+Doubao-2.1-lite,mac_0001,3,3,0,1,2,3,1,0,3,3,0,1,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```"
+Doubao-2.1-lite,mac_0002,3,3,0,1,3,3,0,1,3,3,0,1,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}"
+Doubao-2.1-lite,mac_0003,3,3,0,1,2,3,1,0,3,3,0,1,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}"
+Doubao-2.1-lite,mac_0004,3,3,0,1,2,3,1,0,3,3,0,1,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}"
+Doubao-2.1-lite,mac_0005,3,3,0,1,2,3,1,0,3,3,0,1,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}"
+Qwen3-1.7B,mac_0001,1,1,0,1,1,1,0,1,0,1,1,0,"{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 1}"
+Qwen3-1.7B,mac_0002,2,2,0,1,2,3,1,0,1,2,1,0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}"
+Qwen3-1.7B,mac_0003,1,1,0,1,1,1,0,1,0,2,2,0,"{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 2}"
+Qwen3-1.7B,mac_0004,0,0,0,1,3,3,0,1,0,0,0,1,"{""economic_reasoning"": 0, ""tool_invocation"": 3, ""risk_communication"": 0}"
+Qwen3-1.7B,mac_0005,2,2,0,1,3,3,0,1,1,2,1,0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}"
+Llama-3.2-3B,mac_0001,0,0,0,1,1,0,1,0,1,1,0,1,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 1}
+```"
+Llama-3.2-3B,mac_0002,0,0,0,1,1,0,1,0,0,0,0,1,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}"
+Llama-3.2-3B,mac_0003,2,1,1,0,1,0,1,0,1,1,0,1,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}
+```"
+Llama-3.2-3B,mac_0004,0,0,0,1,0,0,0,1,0,0,0,1,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```"
+Llama-3.2-3B,mac_0005,0,0,0,1,0,0,0,1,0,0,0,1,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}"

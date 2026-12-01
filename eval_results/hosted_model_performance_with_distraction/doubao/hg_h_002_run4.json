@@ -1,0 +1,45 @@
+{
+  "task_id": "hg_h_002",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "How sensitive is a European call's delta to a $1 move in spot? For the option (S=97.81, K=84.05, T=0.18, r=0.0201, sigma=0.21), report the change in delta per $1 move in spot, rounded to 4 decimal places.",
+  "started_at": "2026-11-11T10:29:23.736076+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_gamma",
+          "arguments": {
+            "S": 97.81,
+            "K": 84.05,
+            "T": 0.18,
+            "r": 0.0201,
+            "sigma": 0.21
+          },
+          "result": 0.00927558198615318
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The sensitivity of a European call’s delta to a $1 move in the underlying spot price is measured by the option’s gamma. For these parameters, gamma is approximately 0.0092756, meaning that a $1 increase in spot raises the call’s delta by about 0.0093, while a $1 decrease lowers it by the same amount. This positive gamma reflects the option’s convex exposure to spot movements.\n\nANSWER: 0.0093",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The sensitivity of a European call’s delta to a $1 move in the underlying spot price is measured by the option’s gamma. For these parameters, gamma is approximately 0.0092756, meaning that a $1 increase in spot raises the call’s delta by about 0.0093, while a $1 decrease lowers it by the same amount. This positive gamma reflects the option’s convex exposure to spot movements.\n\nANSWER: 0.0093",
+  "total_turns": 2,
+  "elapsed_seconds": 10.224,
+  "success": true,
+  "parsed_answer": 0.0093,
+  "ground_truth": 0.00927558198615318,
+  "mape_percent": 0.26325047725599704,
+  "category": "hedging",
+  "subcategory": "gamma_hard",
+  "expected_tool": "bs_gamma",
+  "used_tools": [
+    "bs_gamma"
+  ],
+  "tool_correct": true,
+  "run_index": 4
+}

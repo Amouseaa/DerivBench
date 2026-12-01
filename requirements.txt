@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+arch
+openai
+requests
+matplotlib
+streamlit>=1.40
+plotly>=5.20
+python-docx
+reportlab
+openpyxl
+pytest

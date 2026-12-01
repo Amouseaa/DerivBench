@@ -1,0 +1,21 @@
+Model,Subcategory,N Tasks,Valid Runs,MAPE Mean (%),Tool Acc (%)
+DeepSeek-V3,delta,40,200/200,0.0288,100.0
+DeepSeek-V3,gamma,15,75/75,0.8364,100.0
+DeepSeek-V3,vega,15,75/75,0.0016,100.0
+DeepSeek-V3,theta,15,75/75,98.5278,100.0
+DeepSeek-V3,dynamic,15,75/75,0.0161,100.0
+Doubao-2.1-lite,delta,40,200/200,0.0288,100.0
+Doubao-2.1-lite,gamma,15,75/75,0.8364,100.0
+Doubao-2.1-lite,vega,15,75/75,0.0016,100.0
+Doubao-2.1-lite,theta,15,73/73,11.5047,100.0
+Doubao-2.1-lite,dynamic,15,75/75,0.0161,100.0
+Llama-3.2-3B,delta,40,54/120,58.6959,0.0
+Llama-3.2-3B,gamma,15,5/45,59.2847,2.22
+Llama-3.2-3B,vega,15,45/45,80.2992,8.89
+Llama-3.2-3B,theta,15,1/45,100.0,0.0
+Llama-3.2-3B,dynamic,15,35/45,36.2609,55.56
+Qwen3-1.7B,delta,40,109/120,0.1874,90.83
+Qwen3-1.7B,gamma,15,26/45,0.4918,88.89
+Qwen3-1.7B,vega,15,44/45,0.0017,97.78
+Qwen3-1.7B,theta,15,20/45,10.2645,48.89
+Qwen3-1.7B,dynamic,15,45/45,0.0161,100.0

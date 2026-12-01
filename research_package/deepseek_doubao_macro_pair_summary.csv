@@ -1,0 +1,3 @@
+Model,N_Paired_Runs,Correct_Final_Answer_Rate_pct,Both_Shock_States_Valid_Rate_pct,Tool_Error_Calls,Invalid_Argument_Calls,Recovered_Invalid_Calls,Median_Latency_s,P90_Latency_s
+DeepSeek-V3,150,98.67,98.67,0,2,0,4.24,4.724
+Doubao-2.1-lite,150,100.0,100.0,1,1,2,18.763,27.239

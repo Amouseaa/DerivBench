@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0077",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "A trader needs the daily theta of a European put option: S=96.49, K=114.4, T=0.18, r=0.034, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+  "started_at": "2026-11-11T08:08:20.607154+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 96.49,
+            "K": 114.4,
+            "T": 0.18,
+            "r": 0.034,
+            "sigma": 0.25,
+            "option_type": "put"
+          },
+          "result": -0.00015926661907140715
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The put option has a negative daily theta, meaning its value decays slightly with the passage of time. Because the option is substantially in-the-money and has a short remaining maturity, time decay is small on a per-calendar-day basis. The computed theta is approximately **-0.0001593** per day, which rounds to four decimal places as **-0.0002**.\n\nANSWER: -0.0002",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The put option has a negative daily theta, meaning its value decays slightly with the passage of time. Because the option is substantially in-the-money and has a short remaining maturity, time decay is small on a per-calendar-day basis. The computed theta is approximately **-0.0001593** per day, which rounds to four decimal places as **-0.0002**.\n\nANSWER: -0.0002",
+  "total_turns": 2,
+  "elapsed_seconds": 11.561,
+  "success": true,
+  "parsed_answer": -0.0002,
+  "ground_truth": -0.00015926661907140715,
+  "mape_percent": 25.5755921523832,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}

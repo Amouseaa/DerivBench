@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0079",
+  "model": "qwen3:1.7b",
+  "task_prompt": "A trader needs the daily theta of a European put option: S=90.28, K=115.38, T=0.63, r=0.0375, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+  "started_at": "2026-11-11T08:20:37.090073+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "sigma": 0.25,
+            "S": 90.28,
+            "K": 115.38,
+            "T": 0.63,
+            "option_type": "put",
+            "r": 0.0375
+          },
+          "result": 0.0010258912565909847
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The daily theta (time decay) for the European put option is **0.001026** per calendar day. This value reflects the rate at which the option's price decreases due to the passage of time, adjusted for volatility and risk-free rate. \n\n**Macroeconomic transmission mechanism**:  \n- **Time decay (theta)** is driven by the diminishing remaining time to expiry (0.63 years) and the volatility (25%). A shorter time to expiry (e.g., 0.63 vs. 1.0) reduces theta, while higher volatility increases it.  \n- The risk-free rate (3.75%) slightly influences theta but has a smaller impact compared to volatility.  \n- The option's put nature (strike price > stock price) makes theta negative, as the put's value declines when the stock rises or time passes.  \n\nANSWER: 0.001026",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The daily theta (time decay) for the European put option is **0.001026** per calendar day. This value reflects the rate at which the option's price decreases due to the passage of time, adjusted for volatility and risk-free rate. \n\n**Macroeconomic transmission mechanism**:  \n- **Time decay (theta)** is driven by the diminishing remaining time to expiry (0.63 years) and the volatility (25%). A shorter time to expiry (e.g., 0.63 vs. 1.0) reduces theta, while higher volatility increases it.  \n- The risk-free rate (3.75%) slightly influences theta but has a smaller impact compared to volatility.  \n- The option's put nature (strike price > stock price) makes theta negative, as the put's value declines when the stock rises or time passes.  \n\nANSWER: 0.001026",
+  "total_turns": 2,
+  "elapsed_seconds": 19.189,
+  "success": true,
+  "parsed_answer": 0.001026,
+  "ground_truth": 0.0010258912565909847,
+  "mape_percent": 0.01059989626743231,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 1
+}

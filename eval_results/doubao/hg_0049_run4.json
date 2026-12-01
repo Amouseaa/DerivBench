@@ -1,0 +1,45 @@
+{
+  "task_id": "hg_0049",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "What is the Black-Scholes gamma for S=87.82, K=105.65, T=0.55, r=0.0131, sigma=0.15? Round to 4 decimal places.",
+  "started_at": "2026-11-10T13:07:34.863944+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_gamma",
+          "arguments": {
+            "S": 87.82,
+            "K": 105.65,
+            "T": 0.55,
+            "r": 0.0131,
+            "sigma": 0.15
+          },
+          "result": 0.01245205100565599
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes gamma is approximately 0.0124521, which rounds to four decimal places as 0.0125. This indicates the option’s delta changes by about 0.0125 for a $1 move in the underlying price.\n\nANSWER: 0.0125",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes gamma is approximately 0.0124521, which rounds to four decimal places as 0.0125. This indicates the option’s delta changes by about 0.0125 for a $1 move in the underlying price.\n\nANSWER: 0.0125",
+  "total_turns": 2,
+  "elapsed_seconds": 12.694,
+  "success": true,
+  "parsed_answer": 0.0125,
+  "ground_truth": 0.01245205100565599,
+  "mape_percent": 0.38506904864292013,
+  "category": "hedging",
+  "subcategory": "gamma",
+  "expected_tool": "bs_gamma",
+  "used_tools": [
+    "bs_gamma"
+  ],
+  "tool_correct": true,
+  "run_index": 4
+}

@@ -1,0 +1,26 @@
+{
+  "task_id": "hg_0083",
+  "model": "qwen3:1.7b",
+  "task_prompt": "Compute the Black-Scholes theta (time decay) of a European put option with S=87.66, K=109.79, T=0.27, r=0.0203, sigma=0.15. Theta is defined as the daily change in option value (annualized theta divided by 365). Report theta rounded to 4 decimal places.",
+  "started_at": "2026-11-11T08:26:03.923673+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "",
+  "total_turns": 1,
+  "elapsed_seconds": 28.067,
+  "success": true,
+  "parsed_answer": null,
+  "ground_truth": 0.005768645725310488,
+  "mape_percent": null,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [],
+  "tool_correct": null,
+  "run_index": 2
+}

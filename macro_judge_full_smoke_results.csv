@@ -1,0 +1,26 @@
+﻿Model,Task_ID,Run_Index,Difficulty,Subcategory,Tool_Name_Correct,Argument_Correctness,Final_Answer_Correct,Judge_Economic_Reasoning,Judge_Tool_Invocation,Judge_Risk_Communication,Judge_Raw_Response,Skipped_Reason
+DeepSeek-V3,mac_0001,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",
+DeepSeek-V3,mac_0001,1,semi_explicit,rate,1.0,1.0,1.0,1.0,3.0,2.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",
+DeepSeek-V3,mac_0001,2,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",
+DeepSeek-V3,mac_0001,3,semi_explicit,rate,1.0,1.0,1.0,2.0,3.0,3.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 3}",
+DeepSeek-V3,mac_0001,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",
+DeepSeek-V3,mac_0002,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",
+DeepSeek-V3,mac_0002,1,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",
+DeepSeek-V3,mac_0002,2,semi_explicit,rate,1.0,0.0,0.0,3.0,1.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 1, ""risk_communication"": 3}
+```",
+DeepSeek-V3,mac_0002,3,semi_explicit,rate,1.0,0.0,0.0,2.0,1.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 1, ""risk_communication"": 2}",
+DeepSeek-V3,mac_0002,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",
+Qwen3-1.7B,mac_0021,1,semi_explicit,vol,,,,,,,,missing_answer_or_failure
+Qwen3-1.7B,mac_0025,2,explicit,rate,,,,,,,,missing_answer_or_failure
+Qwen3-1.7B,mac_0030,1,semi_explicit,rate,,,,,,,,missing_answer_or_failure

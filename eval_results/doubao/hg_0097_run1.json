@@ -1,0 +1,50 @@
+{
+  "task_id": "hg_0097",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Run a Monte Carlo delta-hedging simulation for an ATM European call option with S=94.75, K=97.55, T=0.94, r=0.0114, sigma=0.35. Rebalance every 5 trading days, using n_paths=500. Report the residual P&L standard deviation (pnl_std) to 4 decimal places.",
+  "started_at": "2026-11-10T14:02:53.521162+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "simulate_dynamic_hedging",
+          "arguments": {
+            "S": 94.75,
+            "K": 97.55,
+            "T": 0.94,
+            "r": 0.0114,
+            "sigma": 0.35,
+            "rebalance_freq": 5,
+            "n_paths": 500
+          },
+          "result": {
+            "pnl_std": 1.7359773482477558,
+            "mean_pnl": 80.13919250844363
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The simulation uses 500 GBM price paths and rebalances the delta hedge every 5 trading days. Because the hedge is adjusted discretely rather than continuously, the portfolio retains residual gamma and gap risk between rebalancing dates. With a 35% annualized volatility and a near-the-money strike, this creates meaningful P&L dispersion around the expected hedging outcome. The low risk-free rate has only a small carry effect, while the dominant source of residual variance is the mismatch between actual daily price moves and the delta-hedge adjustment schedule.\n\nThe simulated residual P&L standard deviation is **1.7360**.\n\nANSWER: 1.7360",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The simulation uses 500 GBM price paths and rebalances the delta hedge every 5 trading days. Because the hedge is adjusted discretely rather than continuously, the portfolio retains residual gamma and gap risk between rebalancing dates. With a 35% annualized volatility and a near-the-money strike, this creates meaningful P&L dispersion around the expected hedging outcome. The low risk-free rate has only a small carry effect, while the dominant source of residual variance is the mismatch between actual daily price moves and the delta-hedge adjustment schedule.\n\nThe simulated residual P&L standard deviation is **1.7360**.\n\nANSWER: 1.7360",
+  "total_turns": 2,
+  "elapsed_seconds": 15.566,
+  "success": true,
+  "parsed_answer": 1.736,
+  "ground_truth": 1.7359773482477558,
+  "mape_percent": 0.001304841463916826,
+  "category": "hedging",
+  "subcategory": "dynamic",
+  "expected_tool": "simulate_dynamic_hedging",
+  "used_tools": [
+    "simulate_dynamic_hedging"
+  ],
+  "tool_correct": true,
+  "run_index": 1
+}

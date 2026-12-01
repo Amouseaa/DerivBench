@@ -1,0 +1,5 @@
+Model,Scored_Runs,Economic,Tool,Risk,Argument_Rate,Final_Rate
+DeepSeek-V3,150,2.947,2.973,2.993,98.67,98.67
+Doubao-2.1-lite,150,2.873,2.987,2.933,100.0,100.0
+Llama-3.2-3B,90,0.278,0.022,0.356,0.0,0.0
+Qwen3-1.7B,87,1.287,1.966,1.184,67.82,52.87

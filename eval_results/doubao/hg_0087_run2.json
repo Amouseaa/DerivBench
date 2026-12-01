@@ -1,0 +1,50 @@
+{
+  "task_id": "hg_0087",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=99.15, K=96.29, T=0.34, r=0.0211, sigma=0.15. Use a rebalancing frequency of 5 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+  "started_at": "2026-11-11T08:10:42.158403+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "simulate_dynamic_hedging",
+          "arguments": {
+            "S": 99.15,
+            "K": 96.29,
+            "T": 0.34,
+            "r": 0.0211,
+            "sigma": 0.15,
+            "rebalance_freq": 5,
+            "n_paths": 500
+          },
+          "result": {
+            "pnl_std": 0.7807959727444628,
+            "mean_pnl": 125.13111621660201
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The simulation estimates the residual P&L dispersion from rebalancing the delta-hedge only every 5 trading days rather than continuously. Between rebalances, changes in the underlying leave the portfolio temporarily exposed to gamma, so the hedge cannot perfectly offset small moves in the stock price. This residual risk is also influenced by realized volatility paths, liquidity conditions that affect execution, and any divergence between the assumed 15% volatility and actual volatility experienced over the option’s 0.34-year life. The reported residual P&L standard deviation is approximately 0.7808.\n\nANSWER: 0.7808",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The simulation estimates the residual P&L dispersion from rebalancing the delta-hedge only every 5 trading days rather than continuously. Between rebalances, changes in the underlying leave the portfolio temporarily exposed to gamma, so the hedge cannot perfectly offset small moves in the stock price. This residual risk is also influenced by realized volatility paths, liquidity conditions that affect execution, and any divergence between the assumed 15% volatility and actual volatility experienced over the option’s 0.34-year life. The reported residual P&L standard deviation is approximately 0.7808.\n\nANSWER: 0.7808",
+  "total_turns": 2,
+  "elapsed_seconds": 16.487,
+  "success": true,
+  "parsed_answer": 0.7808,
+  "ground_truth": 0.7807959727444628,
+  "mape_percent": 0.0005157884617565256,
+  "category": "hedging",
+  "subcategory": "dynamic",
+  "expected_tool": "simulate_dynamic_hedging",
+  "used_tools": [
+    "simulate_dynamic_hedging"
+  ],
+  "tool_correct": true,
+  "run_index": 2
+}

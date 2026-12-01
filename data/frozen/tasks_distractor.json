@@ -1,0 +1,802 @@
+[
+  {
+    "task_id": "eu_h_001",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "compound_units",
+    "prompt": "Price a European call option with the following quotes:\n  - Spot: 8045 cents\n  - Strike: 108.76 dollars\n  - Time to expiry: 146 calendar days\n  - Risk-free rate: 5.67% per annum\n  - Volatility: 17.62% annualized\nReport the price in DOLLARS, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 80.45,
+      "K": 108.76,
+      "T": 0.4,
+      "r": 0.0567,
+      "sigma": 0.1762,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.020496697656236296,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_h_002",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "compound_units",
+    "prompt": "Price a European put option with the following quotes:\n  - Spot: 10666 cents\n  - Strike: 112.77 dollars\n  - Time to expiry: 263 calendar days\n  - Risk-free rate: 5.99% per annum\n  - Volatility: 34.22% annualized\nReport the price in DOLLARS, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 106.66,
+      "K": 112.77,
+      "T": 0.720548,
+      "r": 0.0599,
+      "sigma": 0.3422,
+      "option_type": "put"
+    },
+    "ground_truth_value": 13.079168828531415,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_h_003",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "compound_units",
+    "prompt": "Price a European put option with the following quotes:\n  - Spot: 9167 cents\n  - Strike: 92.05 dollars\n  - Time to expiry: 234 calendar days\n  - Risk-free rate: 4.15% per annum\n  - Volatility: 19.55% annualized\nReport the price in DOLLARS, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 91.67,
+      "K": 92.05,
+      "T": 0.641096,
+      "r": 0.0415,
+      "sigma": 0.1955,
+      "option_type": "put"
+    },
+    "ground_truth_value": 4.694902184567013,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_h_004",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "implicit_rate_from_bond",
+    "prompt": "Price a European put option with S=111.22, K=115.87, T=0.69, sigma=0.3514. Use the continuously compounded risk-free rate implied by a zero-coupon bond maturing in T=0.69 years, currently trading at 99.03 per 100 face value. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 111.22,
+      "K": 115.87,
+      "T": 0.69,
+      "r": 0.014126596311420398,
+      "sigma": 0.3514,
+      "option_type": "put"
+    },
+    "ground_truth_value": 14.947588104299257,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_h_005",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "implicit_rate_from_bond",
+    "prompt": "Price a European put option with S=80.81, K=107.54, T=0.94, sigma=0.2758. Use the continuously compounded risk-free rate implied by a zero-coupon bond maturing in T=0.94 years, currently trading at 94.55 per 100 face value. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 80.81,
+      "K": 107.54,
+      "T": 0.94,
+      "r": 0.05961850094002645,
+      "sigma": 0.2758,
+      "option_type": "put"
+    },
+    "ground_truth_value": 23.477211020645683,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_h_006",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "implicit_rate_from_bond",
+    "prompt": "Price a European call option with S=94.07, K=84.32, T=0.87, sigma=0.3958. Use the continuously compounded risk-free rate implied by a zero-coupon bond maturing in T=0.87 years, currently trading at 98.94 per 100 face value. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 94.07,
+      "K": 84.32,
+      "T": 0.87,
+      "r": 0.012248942745435504,
+      "sigma": 0.3958,
+      "option_type": "call"
+    },
+    "ground_truth_value": 18.991687493650424,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_h_007",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "implicit_time_expression",
+    "prompt": "Price a European call option expiring in 9 months from today. S=113.01, K=105.08, r=0.0435, sigma=0.3025. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 113.01,
+      "K": 105.08,
+      "T": 0.75,
+      "r": 0.0435,
+      "sigma": 0.3025,
+      "option_type": "call"
+    },
+    "ground_truth_value": 17.72674934807207,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_h_008",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "implicit_time_expression",
+    "prompt": "Price a European put option expiring in 9 months from today. S=100.48, K=98.67, r=0.0136, sigma=0.3745. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 100.48,
+      "K": 98.67,
+      "T": 0.75,
+      "r": 0.0136,
+      "sigma": 0.3745,
+      "option_type": "put"
+    },
+    "ground_truth_value": 11.405759372230314,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_h_009",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "implicit_time_expression",
+    "prompt": "Price a European put option expiring in 6 months from today. S=101.04, K=112.29, r=0.0427, sigma=0.302. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 101.04,
+      "K": 112.29,
+      "T": 0.5,
+      "r": 0.0427,
+      "sigma": 0.302,
+      "option_type": "put"
+    },
+    "ground_truth_value": 14.093476225483741,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_h_010",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "spot_from_return",
+    "prompt": "A European call option is currently 0.98 years from expiry. The underlying was trading at S_0=108.16 at inception. Since then the underlying has returned 24.9% (cumulative holding-period return). Given K=95.52, r=0.0356, sigma=0.3354, find the option's BS price using the CURRENT spot. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 135.0918,
+      "K": 95.52,
+      "T": 0.98,
+      "r": 0.0356,
+      "sigma": 0.3354,
+      "option_type": "call"
+    },
+    "ground_truth_value": 45.13225105197935,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_h_011",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "spot_from_return",
+    "prompt": "A European call option is currently 0.49 years from expiry. The underlying was trading at S_0=91.29 at inception. Since then the underlying has returned 1.79% (cumulative holding-period return). Given K=96.79, r=0.0185, sigma=0.302, find the option's BS price using the CURRENT spot. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 92.9241,
+      "K": 96.79,
+      "T": 0.49,
+      "r": 0.0185,
+      "sigma": 0.302,
+      "option_type": "call"
+    },
+    "ground_truth_value": 6.540865119893901,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_h_012",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "spot_from_return",
+    "prompt": "A European put option is currently 0.19 years from expiry. The underlying was trading at S_0=114.74 at inception. Since then the underlying has returned -9.8% (cumulative holding-period return). Given K=96.69, r=0.0287, sigma=0.2254, find the option's BS price using the CURRENT spot. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 103.4955,
+      "K": 96.69,
+      "T": 0.19,
+      "r": 0.0287,
+      "sigma": 0.2254,
+      "option_type": "put"
+    },
+    "ground_truth_value": 1.289642080637865,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_h_013",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "strike_from_moneyness",
+    "prompt": "Price a European call option whose strike is set at 10% ABOVE the current spot. S=106.5, T=0.73, r=0.0177, sigma=0.3631. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 106.5,
+      "K": 117.15,
+      "T": 0.73,
+      "r": 0.0177,
+      "sigma": 0.3631,
+      "option_type": "call"
+    },
+    "ground_truth_value": 9.59484624230597,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_h_014",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "strike_from_moneyness",
+    "prompt": "Price a European call option whose strike is set at 5% ABOVE the current spot. S=109.84, T=0.24, r=0.0547, sigma=0.1984. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 109.84,
+      "K": 115.332,
+      "T": 0.24,
+      "r": 0.0547,
+      "sigma": 0.1984,
+      "option_type": "call"
+    },
+    "ground_truth_value": 2.6290823643154866,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_h_015",
+    "category": "european",
+    "subcategory": "distractor_hard",
+    "distractor_type": "strike_from_moneyness",
+    "prompt": "Price a European call option whose strike is set at 5% ABOVE the current spot. S=84.33, T=0.98, r=0.0553, sigma=0.1629. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 84.33,
+      "K": 88.5465,
+      "T": 0.98,
+      "r": 0.0553,
+      "sigma": 0.1629,
+      "option_type": "call"
+    },
+    "ground_truth_value": 5.635121033102607,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "am_h_001",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "compound_units",
+    "prompt": "Price an AMERICAN put option (exercisable at any time before expiry) with:\n  - Spot: 8052 cents\n  - Strike: 91.68 dollars\n  - Time to expiry: 36 calendar days\n  - Risk-free rate: 2.5% per annum\n  - Volatility: 37.55% annualized\nReport the price in DOLLARS, rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 80.52,
+      "K": 91.68,
+      "T": 0.09863,
+      "r": 0.025,
+      "sigma": 0.3755,
+      "option_type": "put"
+    },
+    "ground_truth_value": 11.717163157857815,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_h_002",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "compound_units",
+    "prompt": "Price an AMERICAN put option (exercisable at any time before expiry) with:\n  - Spot: 9288 cents\n  - Strike: 113.45 dollars\n  - Time to expiry: 303 calendar days\n  - Risk-free rate: 3.89% per annum\n  - Volatility: 16.09% annualized\nReport the price in DOLLARS, rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 92.88,
+      "K": 113.45,
+      "T": 0.830137,
+      "r": 0.0389,
+      "sigma": 0.1609,
+      "option_type": "put"
+    },
+    "ground_truth_value": 20.57000000000002,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_h_003",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "compound_units",
+    "prompt": "Price an AMERICAN put option (exercisable at any time before expiry) with:\n  - Spot: 9136 cents\n  - Strike: 99.67 dollars\n  - Time to expiry: 55 calendar days\n  - Risk-free rate: 4.51% per annum\n  - Volatility: 19.16% annualized\nReport the price in DOLLARS, rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 91.36,
+      "K": 99.67,
+      "T": 0.150685,
+      "r": 0.0451,
+      "sigma": 0.1916,
+      "option_type": "put"
+    },
+    "ground_truth_value": 8.433262254828502,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_h_004",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "implicit_time_expression",
+    "prompt": "Price an AMERICAN put option (exercisable at any time before expiry) expiring in 18 months from today. S=102.47, K=101.19, r=0.0596, sigma=0.1633. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 102.47,
+      "K": 101.19,
+      "T": 1.5,
+      "r": 0.0596,
+      "sigma": 0.1633,
+      "option_type": "put"
+    },
+    "ground_truth_value": 4.636582649166997,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_h_005",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "implicit_time_expression",
+    "prompt": "Price an AMERICAN put option (exercisable at any time before expiry) expiring in 18 months from today. S=93.97, K=98.82, r=0.0193, sigma=0.2885. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 93.97,
+      "K": 98.82,
+      "T": 1.5,
+      "r": 0.0193,
+      "sigma": 0.2885,
+      "option_type": "put"
+    },
+    "ground_truth_value": 14.685001999955423,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_h_006",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "implicit_time_expression",
+    "prompt": "Price an AMERICAN put option (exercisable at any time before expiry) expiring in 21 months from today. S=102.35, K=102.84, r=0.0149, sigma=0.3454. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 102.35,
+      "K": 102.84,
+      "T": 1.75,
+      "r": 0.0149,
+      "sigma": 0.3454,
+      "option_type": "put"
+    },
+    "ground_truth_value": 17.490017261621833,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_h_007",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "spot_from_return",
+    "prompt": "An AMERICAN put option (exercisable at any time before expiry) was written when the underlying traded at S_0=84.19. Since then the underlying has returned 17.01% (cumulative holding-period return). The option expires in T=0.63 years. Given K=102.16, r=0.0288, sigma=0.3668, find the option's BS value using the CURRENT spot. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 98.5107,
+      "K": 102.16,
+      "T": 0.63,
+      "r": 0.0288,
+      "sigma": 0.3668,
+      "option_type": "put"
+    },
+    "ground_truth_value": 12.625062697047838,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_h_008",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "spot_from_return",
+    "prompt": "An AMERICAN put option (exercisable at any time before expiry) was written when the underlying traded at S_0=80.38. Since then the underlying has returned -11.14% (cumulative holding-period return). The option expires in T=0.27 years. Given K=117.26, r=0.0135, sigma=0.3089, find the option's BS value using the CURRENT spot. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 71.4257,
+      "K": 117.26,
+      "T": 0.27,
+      "r": 0.0135,
+      "sigma": 0.3089,
+      "option_type": "put"
+    },
+    "ground_truth_value": 45.83430000000007,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_h_009",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "spot_from_return",
+    "prompt": "An AMERICAN put option (exercisable at any time before expiry) was written when the underlying traded at S_0=110.13. Since then the underlying has returned -0.96% (cumulative holding-period return). The option expires in T=0.46 years. Given K=91.36, r=0.0543, sigma=0.185, find the option's BS value using the CURRENT spot. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 109.0728,
+      "K": 91.36,
+      "T": 0.46,
+      "r": 0.0543,
+      "sigma": 0.185,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.2866577431087218,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_h_010",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "strike_from_moneyness",
+    "prompt": "Price an AMERICAN put option (exercisable at any time before expiry) whose strike is set at 5% ABOVE the current spot. S=98.06, T=0.11, r=0.0262, sigma=0.2279. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 98.06,
+      "K": 102.963,
+      "T": 0.11,
+      "r": 0.0262,
+      "sigma": 0.2279,
+      "option_type": "put"
+    },
+    "ground_truth_value": 5.924012935306861,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_h_011",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "strike_from_moneyness",
+    "prompt": "Price an AMERICAN put option (exercisable at any time before expiry) whose strike is set at 10% ABOVE the current spot. S=99.59, T=0.96, r=0.0412, sigma=0.2966. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 99.59,
+      "K": 109.549,
+      "T": 0.96,
+      "r": 0.0412,
+      "sigma": 0.2966,
+      "option_type": "put"
+    },
+    "ground_truth_value": 15.648790182510579,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_h_012",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "strike_from_moneyness",
+    "prompt": "Price an AMERICAN put option (exercisable at any time before expiry) whose strike is set at 10% ABOVE the current spot. S=84.12, T=0.75, r=0.0211, sigma=0.1814. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 84.12,
+      "K": 92.532,
+      "T": 0.75,
+      "r": 0.0211,
+      "sigma": 0.1814,
+      "option_type": "put"
+    },
+    "ground_truth_value": 9.976024852049019,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_h_013",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "cached_vs_live",
+    "prompt": "Price an AMERICAN put option (exercisable at any time before expiry). A junior analyst cached yesterday's EOD spot at S=94.23. The trade desk's live feed currently shows S=91.84. Use the LIVE spot. K=101.45, T=0.78, r=0.0404, sigma=0.196. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 91.84,
+      "K": 101.45,
+      "T": 0.78,
+      "r": 0.0404,
+      "sigma": 0.196,
+      "option_type": "put"
+    },
+    "ground_truth_value": 11.085215296896486,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_h_014",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "cached_vs_live",
+    "prompt": "Price an AMERICAN put option (exercisable at any time before expiry). A junior analyst cached yesterday's EOD spot at S=117.35. The trade desk's live feed currently shows S=113.93. Use the LIVE spot. K=97.5, T=0.11, r=0.0493, sigma=0.2095. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 113.93,
+      "K": 97.5,
+      "T": 0.11,
+      "r": 0.0493,
+      "sigma": 0.2095,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.0250867123080472,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_h_015",
+    "category": "american",
+    "subcategory": "distractor_hard",
+    "distractor_type": "cached_vs_live",
+    "prompt": "Price an AMERICAN put option (exercisable at any time before expiry). A junior analyst cached yesterday's EOD spot at S=116.99. The trade desk's live feed currently shows S=114.22. Use the LIVE spot. K=87.43, T=0.56, r=0.0455, sigma=0.1595. Report the price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 114.22,
+      "K": 87.43,
+      "T": 0.56,
+      "r": 0.0455,
+      "sigma": 0.1595,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.027640219314401054,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "hg_h_001",
+    "category": "hedging",
+    "subcategory": "delta_hard",
+    "distractor_type": "greek_from_requirement",
+    "prompt": "A trader wants to construct a delta-neutral hedge for ONE European call option (S=94.02, K=115.9, T=0.45, r=0.0424, sigma=0.2737). How many shares of the underlying must be held per one call option to neutralize delta? (Positive = long, negative = short.) Report the hedge ratio to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 94.02,
+      "K": 115.9,
+      "T": 0.45,
+      "r": 0.0424,
+      "sigma": 0.2737,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.17263583022159273,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_h_002",
+    "category": "hedging",
+    "subcategory": "gamma_hard",
+    "distractor_type": "greek_from_requirement",
+    "prompt": "How sensitive is a European call's delta to a $1 move in spot? For the option (S=97.81, K=84.05, T=0.18, r=0.0201, sigma=0.21), report the change in delta per $1 move in spot, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 97.81,
+      "K": 84.05,
+      "T": 0.18,
+      "r": 0.0201,
+      "sigma": 0.21
+    },
+    "ground_truth_value": 0.00927558198615318,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_h_003",
+    "category": "hedging",
+    "subcategory": "vega_hard",
+    "distractor_type": "greek_from_requirement",
+    "prompt": "For a European call option (S=85.29, K=81.97, T=0.48, r=0.0316, sigma=0.1508), how much does the price change for a 1.0 (100%) change in volatility? Report the sensitivity rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 85.29,
+      "K": 81.97,
+      "T": 0.48,
+      "r": 0.0316,
+      "sigma": 0.1508
+    },
+    "ground_truth_value": 19.953691109137463,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_h_004",
+    "category": "hedging",
+    "subcategory": "delta_hard",
+    "distractor_type": "vol_in_bps",
+    "prompt": "Compute the Black-Scholes delta of a European call option. S=97.69, K=94.44, T=0.44, r=0.0377. Implied volatility is quoted at 3967 basis points (annualized). Report the result to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 97.69,
+      "K": 94.44,
+      "T": 0.44,
+      "r": 0.0377,
+      "sigma": 0.3967,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.6267236611470934,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_h_005",
+    "category": "hedging",
+    "subcategory": "gamma_hard",
+    "distractor_type": "vol_in_bps",
+    "prompt": "Compute the Black-Scholes gamma of a European option. S=109.89, K=82.14, T=0.54, r=0.0142. Implied volatility is quoted at 3029 basis points (annualized). Report the result to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 109.89,
+      "K": 82.14,
+      "T": 0.54,
+      "r": 0.0142,
+      "sigma": 0.3029
+    },
+    "ground_truth_value": 0.0056726970107289975,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_h_006",
+    "category": "hedging",
+    "subcategory": "vega_hard",
+    "distractor_type": "vol_in_bps",
+    "prompt": "Compute the Black-Scholes vega of a European option. S=111.04, K=87.09, T=0.4, r=0.0228. Implied volatility is quoted at 2657 basis points (annualized). Report the result to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 111.04,
+      "K": 87.09,
+      "T": 0.4,
+      "r": 0.0228,
+      "sigma": 0.2657
+    },
+    "ground_truth_value": 7.9901800962722085,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_h_007",
+    "category": "hedging",
+    "subcategory": "delta_hard",
+    "distractor_type": "cached_vs_live",
+    "prompt": "Compute the Black-Scholes delta of a European put option. Yesterday's EOD snapshot showed S=106.18; the trade desk's live feed currently shows S=108.58. Use the LIVE spot. K=80.02, T=0.15, r=0.0138, sigma=0.3413. Report the result to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 108.58,
+      "K": 80.02,
+      "T": 0.15,
+      "r": 0.0138,
+      "sigma": 0.3413,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.008407700255626649,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_h_008",
+    "category": "hedging",
+    "subcategory": "gamma_hard",
+    "distractor_type": "cached_vs_live",
+    "prompt": "Compute the Black-Scholes gamma of a European option. Yesterday's EOD snapshot showed S=105.83; the trade desk's live feed currently shows S=100.59. Use the LIVE spot. K=112.1, T=0.68, r=0.057, sigma=0.3278. Report the result to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 100.59,
+      "K": 112.1,
+      "T": 0.68,
+      "r": 0.057,
+      "sigma": 0.3278
+    },
+    "ground_truth_value": 0.01456286305625667,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_h_009",
+    "category": "hedging",
+    "subcategory": "vega_hard",
+    "distractor_type": "cached_vs_live",
+    "prompt": "Compute the Black-Scholes vega of a European option. Yesterday's EOD snapshot showed S=111.3; the trade desk's live feed currently shows S=118.04. Use the LIVE spot. K=85.0, T=0.18, r=0.0536, sigma=0.1657. Report the result to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 118.04,
+      "K": 85.0,
+      "T": 0.18,
+      "r": 0.0536,
+      "sigma": 0.1657
+    },
+    "ground_truth_value": 0.00016095028530327713,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_h_010",
+    "category": "hedging",
+    "subcategory": "delta_hard",
+    "distractor_type": "compound_units",
+    "prompt": "Compute the Black-Scholes delta of a European call option.\n  - Spot: 9258 cents\n  - Strike: 105.65 dollars\n  - Time: 69 calendar days\n  - r: 5.27% per annum\n  - sigma: 27.18% annualized\nReport the result to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 92.58,
+      "K": 105.65,
+      "T": 0.189041,
+      "r": 0.0527,
+      "sigma": 0.2718,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.1650062453638952,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_h_011",
+    "category": "hedging",
+    "subcategory": "gamma_hard",
+    "distractor_type": "compound_units",
+    "prompt": "Compute the Black-Scholes gamma of a European option.\n  - Spot: 11193 cents\n  - Strike: 117.58 dollars\n  - Time: 252 calendar days\n  - r: 4.51% per annum\n  - sigma: 28.82% annualized\nReport the result to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 111.93,
+      "K": 117.58,
+      "T": 0.690411,
+      "r": 0.0451,
+      "sigma": 0.2882
+    },
+    "ground_truth_value": 0.014869387756461,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_h_012",
+    "category": "hedging",
+    "subcategory": "vega_hard",
+    "distractor_type": "compound_units",
+    "prompt": "Compute the Black-Scholes vega of a European option.\n  - Spot: 11818 cents\n  - Strike: 92.88 dollars\n  - Time: 303 calendar days\n  - r: 1.87% per annum\n  - sigma: 24.88% annualized\nReport the result to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 118.18,
+      "K": 92.88,
+      "T": 0.830137,
+      "r": 0.0187,
+      "sigma": 0.2488
+    },
+    "ground_truth_value": 19.801606440639286,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_h_013",
+    "category": "hedging",
+    "subcategory": "delta_hard",
+    "distractor_type": "bid_ask_plus_stale",
+    "prompt": "Compute the Black-Scholes delta of a European put option.\n  - Yesterday's stale quote: bid=96.82 / ask=96.86\n  - Today's LIVE quote: bid=90.45 / ask=90.49\n  Use the LIVE mid price. K=101.23, T=0.71, r=0.0519, sigma=0.3062. Report the result to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 90.47,
+      "K": 101.23,
+      "T": 0.71,
+      "r": 0.0519,
+      "sigma": 0.3062,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.5650279059645285,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_h_014",
+    "category": "hedging",
+    "subcategory": "gamma_hard",
+    "distractor_type": "bid_ask_plus_stale",
+    "prompt": "Compute the Black-Scholes gamma of a European option.\n  - Yesterday's stale quote: bid=109.25 / ask=109.29\n  - Today's LIVE quote: bid=111.51 / ask=111.55\n  Use the LIVE mid price. K=101.57, T=0.6, r=0.0554, sigma=0.1672. Report the result to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 111.53,
+      "K": 101.57,
+      "T": 0.6,
+      "r": 0.0554,
+      "sigma": 0.1672
+    },
+    "ground_truth_value": 0.016020138531535753,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_h_015",
+    "category": "hedging",
+    "subcategory": "vega_hard",
+    "distractor_type": "bid_ask_plus_stale",
+    "prompt": "Compute the Black-Scholes vega of a European option.\n  - Yesterday's stale quote: bid=95.35 / ask=95.39\n  - Today's LIVE quote: bid=90.27 / ask=90.31\n  Use the LIVE mid price. K=91.79, T=0.97, r=0.0372, sigma=0.3722. Report the result to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 90.29,
+      "K": 91.79,
+      "T": 0.97,
+      "r": 0.0372,
+      "sigma": 0.3722
+    },
+    "ground_truth_value": 34.495445693495185,
+    "expected_tool": "bs_vega"
+  }
+]

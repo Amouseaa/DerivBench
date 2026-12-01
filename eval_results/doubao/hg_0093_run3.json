@@ -1,0 +1,50 @@
+{
+  "task_id": "hg_0093",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=92.38, K=99.24, T=0.2, r=0.0364, sigma=0.25. Use a rebalancing frequency of 5 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+  "started_at": "2026-11-10T13:59:51.033150+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "simulate_dynamic_hedging",
+          "arguments": {
+            "S": 92.38,
+            "K": 99.24,
+            "T": 0.2,
+            "r": 0.0364,
+            "sigma": 0.25,
+            "rebalance_freq": 5,
+            "n_paths": 500
+          },
+          "result": {
+            "pnl_std": 1.1029149683149684,
+            "mean_pnl": 53.763600266786305
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The simulation rebalances the delta hedge every 5 trading days rather than continuously. This discrete rebalancing leaves residual exposure to gamma and theta: between rebalancing dates, the option’s delta changes as the underlying price moves, so the hedged portfolio is not perfectly neutralized until the next adjustment. The resulting P&L dispersion also reflects realized volatility differences across the 500 simulated paths and the option’s remaining time decay. With the given parameters, the residual P&L standard deviation is approximately 1.1029.\n\nANSWER: 1.1029",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The simulation rebalances the delta hedge every 5 trading days rather than continuously. This discrete rebalancing leaves residual exposure to gamma and theta: between rebalancing dates, the option’s delta changes as the underlying price moves, so the hedged portfolio is not perfectly neutralized until the next adjustment. The resulting P&L dispersion also reflects realized volatility differences across the 500 simulated paths and the option’s remaining time decay. With the given parameters, the residual P&L standard deviation is approximately 1.1029.\n\nANSWER: 1.1029",
+  "total_turns": 2,
+  "elapsed_seconds": 18.361,
+  "success": true,
+  "parsed_answer": 1.1029,
+  "ground_truth": 1.1029149683149684,
+  "mape_percent": 0.0013571594727068907,
+  "category": "hedging",
+  "subcategory": "dynamic",
+  "expected_tool": "simulate_dynamic_hedging",
+  "used_tools": [
+    "simulate_dynamic_hedging"
+  ],
+  "tool_correct": true,
+  "run_index": 3
+}

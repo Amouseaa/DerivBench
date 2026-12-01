@@ -1,0 +1,50 @@
+{
+  "task_id": "hg_0093",
+  "model": "qwen3:1.7b",
+  "task_prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=92.38, K=99.24, T=0.2, r=0.0364, sigma=0.25. Use a rebalancing frequency of 5 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+  "started_at": "2026-11-10T21:27:29.309862+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "simulate_dynamic_hedging",
+          "arguments": {
+            "r": 0.0364,
+            "sigma": 0.25,
+            "n_paths": 500,
+            "rebalance_freq": 5,
+            "S": 92.38,
+            "K": 99.24,
+            "T": 0.2
+          },
+          "result": {
+            "pnl_std": 1.1029149683149684,
+            "mean_pnl": 53.763600266786305
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "ANSWER: 1.1029",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "ANSWER: 1.1029",
+  "total_turns": 2,
+  "elapsed_seconds": 17.864,
+  "success": true,
+  "parsed_answer": 1.1029,
+  "ground_truth": 1.1029149683149684,
+  "mape_percent": 0.0013571594727068907,
+  "category": "hedging",
+  "subcategory": "dynamic",
+  "expected_tool": "simulate_dynamic_hedging",
+  "used_tools": [
+    "simulate_dynamic_hedging"
+  ],
+  "tool_correct": true,
+  "run_index": 2
+}

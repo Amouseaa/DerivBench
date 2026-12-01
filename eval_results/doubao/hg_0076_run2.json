@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0076",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "A trader needs the daily theta of a European put option: S=92.29, K=98.57, T=0.22, r=0.0169, sigma=0.15. Give the theta (per calendar day) to 4 decimal places.",
+  "started_at": "2026-11-11T08:08:15.244835+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "I'll compute the daily theta for the European put option using the Black-Scholes theta function.\n",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 92.29,
+            "K": 98.57,
+            "T": 0.22,
+            "r": 0.0169,
+            "sigma": 0.15,
+            "option_type": "put"
+          },
+          "result": -0.0075297916447310525
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes theta for this European put option is **-0.0075298** per calendar day.\n\n**Interpretation:** The negative theta means the option bleeds value as time passes — the put holder loses roughly $0.0075 per day per contract on a single-share basis purely from time decay, holding the stock price and volatility constant. This put is moderately in-the-money (S=92.29 vs. K=98.57), so its decay is driven by the erosion of extrinsic (time) value; the intrinsic value floor of ~$6.28 protects it from further loss. With only ~0.22 years (~80 days) to expiry and a low volatility of 15%, the remaining time premium is thin, hence the modest daily decay. From a macro standpoint, if implied volatility were to rise (e.g., on growth fears or central-bank uncertainty), vega would dominate this small theta drag; conversely, in a low-volatility, stable-rate environment, theta decay becomes the dominant P&L headwind for the option holder.\n\nANSWER: -0.0075",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes theta for this European put option is **-0.0075298** per calendar day.\n\n**Interpretation:** The negative theta means the option bleeds value as time passes — the put holder loses roughly $0.0075 per day per contract on a single-share basis purely from time decay, holding the stock price and volatility constant. This put is moderately in-the-money (S=92.29 vs. K=98.57), so its decay is driven by the erosion of extrinsic (time) value; the intrinsic value floor of ~$6.28 protects it from further loss. With only ~0.22 years (~80 days) to expiry and a low volatility of 15%, the remaining time premium is thin, hence the modest daily decay. From a macro standpoint, if implied volatility were to rise (e.g., on growth fears or central-bank uncertainty), vega would dominate this small theta drag; conversely, in a low-volatility, stable-rate environment, theta decay becomes the dominant P&L headwind for the option holder.\n\nANSWER: -0.0075",
+  "total_turns": 2,
+  "elapsed_seconds": 10.218,
+  "success": true,
+  "parsed_answer": -0.0075,
+  "ground_truth": -0.0075297916447310525,
+  "mape_percent": 0.3956503199115659,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 2
+}

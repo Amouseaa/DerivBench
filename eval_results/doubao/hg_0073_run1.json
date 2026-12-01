@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0073",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "A trader needs the daily theta of a European call option: S=85.48, K=106.03, T=0.25, r=0.0155, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+  "started_at": "2026-11-11T08:07:36.035574+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "I'll compute the daily theta using the Black-Scholes theta function with the provided parameters.\n",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 85.48,
+            "K": 106.03,
+            "T": 0.25,
+            "r": 0.0155,
+            "sigma": 0.25,
+            "option_type": "call"
+          },
+          "result": -0.006364612885712791
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes model returns a daily theta of approximately -0.006365 per calendar day. This call option is significantly out-of-the-money (spot 85.48 vs. strike 106.03) with only 0.25 years (roughly 3 months) to expiry. The negative theta indicates that the option loses value each passing day as time decays, all else equal. Because the option is OTM, its time value is relatively small, so the daily decay is modest in absolute terms. In a macro context, this erosion of time value becomes more pronounced if implied volatility compresses (e.g., after a central bank pivot that reduces uncertainty) or if the underlying fails to rally toward the strike; conversely, an escalation in risk premiums or a growth scare that lifts volatility would partially offset this decay.\n\nANSWER: -0.0064",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes model returns a daily theta of approximately -0.006365 per calendar day. This call option is significantly out-of-the-money (spot 85.48 vs. strike 106.03) with only 0.25 years (roughly 3 months) to expiry. The negative theta indicates that the option loses value each passing day as time decays, all else equal. Because the option is OTM, its time value is relatively small, so the daily decay is modest in absolute terms. In a macro context, this erosion of time value becomes more pronounced if implied volatility compresses (e.g., after a central bank pivot that reduces uncertainty) or if the underlying fails to rally toward the strike; conversely, an escalation in risk premiums or a growth scare that lifts volatility would partially offset this decay.\n\nANSWER: -0.0064",
+  "total_turns": 2,
+  "elapsed_seconds": 11.486,
+  "success": true,
+  "parsed_answer": -0.0064,
+  "ground_truth": -0.006364612885712791,
+  "mape_percent": 0.5559979047059729,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 1
+}

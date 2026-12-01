@@ -1,0 +1,9 @@
+Model,Category,Runs,Runs_with_malformed_call_pct,Mean_tool_calls_per_run,Tool_seq_variants,Latency_std_s
+DeepSeek-V3,American,150,0.0,1.0,1,0.13
+DeepSeek-V3,European,600,0.0,1.0,1,0.57
+DeepSeek-V3,Hedging,500,0.0,1.0,5,1.01
+DeepSeek-V3,Macro,150,0.0,2.0,1,0.36
+Doubao-2.1-lite,American,150,0.0,1.0,1,21.5
+Doubao-2.1-lite,European,600,0.0,1.0,1,1.5
+Doubao-2.1-lite,Hedging,500,1.0,1.01,8,7.11
+Doubao-2.1-lite,Macro,150,0.67,2.01,2,7.15

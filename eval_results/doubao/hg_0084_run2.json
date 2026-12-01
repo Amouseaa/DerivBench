@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0084",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "A trader needs the daily theta of a European put option: S=103.57, K=99.79, T=0.13, r=0.0163, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+  "started_at": "2026-11-11T08:10:05.286733+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 103.57,
+            "K": 99.79,
+            "T": 0.13,
+            "r": 0.0163,
+            "sigma": 0.25,
+            "option_type": "put"
+          },
+          "result": -0.033410217095570564
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes model gives a negative daily theta for this European put, meaning the option loses value over each calendar day as time passes, all else equal. The magnitude reflects the remaining time value and volatility exposure.\n\nANSWER: -0.0334",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes model gives a negative daily theta for this European put, meaning the option loses value over each calendar day as time passes, all else equal. The magnitude reflects the remaining time value and volatility exposure.\n\nANSWER: -0.0334",
+  "total_turns": 2,
+  "elapsed_seconds": 9.188,
+  "success": true,
+  "parsed_answer": -0.0334,
+  "ground_truth": -0.033410217095570564,
+  "mape_percent": 0.0305807518141502,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 2
+}

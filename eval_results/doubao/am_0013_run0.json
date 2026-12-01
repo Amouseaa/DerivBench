@@ -1,0 +1,46 @@
+{
+  "task_id": "am_0013",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "An AMERICAN-style put option with early-exercise feature has S=90.99, K=115.46, T=0.27, r=0.0142, sigma=0.2355. Determine its fair value, rounded to 4 decimal places.",
+  "started_at": "2026-10-18T16:17:19.851417+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "american_pricer",
+          "arguments": {
+            "S": 90.99,
+            "K": 115.46,
+            "T": 0.27,
+            "r": 0.0142,
+            "sigma": 0.2355,
+            "option_type": "put"
+          },
+          "result": 24.472869810811787
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The American-style put option fair value is approximately **24.4729**.\n\nANSWER: 24.4729",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The American-style put option fair value is approximately **24.4729**.\n\nANSWER: 24.4729",
+  "total_turns": 2,
+  "elapsed_seconds": 8.584,
+  "success": true,
+  "parsed_answer": 24.4729,
+  "ground_truth": 24.472869810811787,
+  "mape_percent": 0.00012335777718666538,
+  "category": "american",
+  "subcategory": null,
+  "expected_tool": "american_pricer",
+  "used_tools": [
+    "american_pricer"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}

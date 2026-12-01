@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0081",
+  "model": "qwen3:1.7b",
+  "task_prompt": "Compute the Black-Scholes theta (time decay) of a European put option with S=119.09, K=98.16, T=0.32, r=0.0344, sigma=0.15. Theta is defined as the daily change in option value (annualized theta divided by 365). Report theta rounded to 4 decimal places.",
+  "started_at": "2026-11-11T08:22:26.792106+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "K": 98.16,
+            "T": 0.32,
+            "option_type": "put",
+            "r": 0.0344,
+            "sigma": 0.15,
+            "S": 119.09
+          },
+          "result": -0.000775689439943232
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes theta (time decay) for the European put option is calculated as -0.0008 (rounded to four decimal places). This negative value indicates that the option's price is decreasing daily due to time decay, which is typical for put options. The theta is influenced by the risk-free rate (0.0344), volatility (0.15), and the time to maturity (0.32 years). Lower interest rates (e.g., 3.44%) reduce theta, while higher volatility (15%) would increase it. The short time to expiry (0.32 years) contributes to the small magnitude of theta, reflecting the option's sensitivity to time decay in a range-bound market. \n\nANSWER: -0.0008",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes theta (time decay) for the European put option is calculated as -0.0008 (rounded to four decimal places). This negative value indicates that the option's price is decreasing daily due to time decay, which is typical for put options. The theta is influenced by the risk-free rate (0.0344), volatility (0.15), and the time to maturity (0.32 years). Lower interest rates (e.g., 3.44%) reduce theta, while higher volatility (15%) would increase it. The short time to expiry (0.32 years) contributes to the small magnitude of theta, reflecting the option's sensitivity to time decay in a range-bound market. \n\nANSWER: -0.0008",
+  "total_turns": 2,
+  "elapsed_seconds": 25.961,
+  "success": true,
+  "parsed_answer": -0.0008,
+  "ground_truth": -0.000775689439943232,
+  "mape_percent": 3.1340584008140144,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}

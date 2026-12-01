@@ -1,0 +1,9 @@
+Model,Category,N_tasks,Tasks_with_inconsistent_answers,Inconsistent_pct,Mean_answer_std,Worst_single_run_rel_err_pct
+DeepSeek-V3,American,30,0,0.0,0.0,1.275351
+DeepSeek-V3,European,120,0,0.0,0.0,2.162661
+DeepSeek-V3,Hedging,100,0,0.0,0.0,25.575592
+DeepSeek-V3,Macro,30,12,40.0,0.01744164,857.709669
+Doubao-2.1-lite,American,30,0,0.0,0.0,1.275351
+Doubao-2.1-lite,European,120,0,0.0,0.0,2.162661
+Doubao-2.1-lite,Hedging,100,0,0.0,0.0,25.575592
+Doubao-2.1-lite,Macro,30,13,43.33,4.01e-06,0.062079

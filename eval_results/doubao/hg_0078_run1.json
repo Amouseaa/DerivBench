@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0078",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "A trader needs the daily theta of a European put option: S=84.66, K=92.75, T=0.86, r=0.0524, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+  "started_at": "2026-11-11T08:08:37.579325+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "I'll use the Black-Scholes theta calculator with the provided parameters, specifying the put option type.\n",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 84.66,
+            "K": 92.75,
+            "T": 0.86,
+            "r": 0.0524,
+            "sigma": 0.25,
+            "option_type": "put"
+          },
+          "result": -0.004490558076555359
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes model estimates the daily theta for this European put at approximately -0.0045 per calendar day.\n\n**Interpretation:** The negative theta indicates that, all else equal, this in-the-money put option (strike 92.75 vs. spot 84.66) loses roughly $0.0045 of value per share each calendar day due to time decay. Because the option is in-the-money, its theta is relatively modest — deep in-the-money options carry substantial intrinsic value that decays slowly, whereas the time-value erosion is concentrated in the out-of-the-money portion of the book. From a macro risk perspective, holding this put as a downside hedge means the trader pays a small daily \"insurance premium\" (the theta drag) while retaining protection against equity drawdowns. If realized volatility falls below the 25% implied level used here, the hedge becomes more expensive in practice (vega losses compound the theta bleed); conversely, a volatility spike from central bank policy surprises or growth shocks would offset this decay through vega gains.\n\nANSWER: -0.0045",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes model estimates the daily theta for this European put at approximately -0.0045 per calendar day.\n\n**Interpretation:** The negative theta indicates that, all else equal, this in-the-money put option (strike 92.75 vs. spot 84.66) loses roughly $0.0045 of value per share each calendar day due to time decay. Because the option is in-the-money, its theta is relatively modest — deep in-the-money options carry substantial intrinsic value that decays slowly, whereas the time-value erosion is concentrated in the out-of-the-money portion of the book. From a macro risk perspective, holding this put as a downside hedge means the trader pays a small daily \"insurance premium\" (the theta drag) while retaining protection against equity drawdowns. If realized volatility falls below the 25% implied level used here, the hedge becomes more expensive in practice (vega losses compound the theta bleed); conversely, a volatility spike from central bank policy surprises or growth shocks would offset this decay through vega gains.\n\nANSWER: -0.0045",
+  "total_turns": 2,
+  "elapsed_seconds": 11.333,
+  "success": true,
+  "parsed_answer": -0.0045,
+  "ground_truth": -0.004490558076555359,
+  "mape_percent": 0.21026169317207938,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 1
+}

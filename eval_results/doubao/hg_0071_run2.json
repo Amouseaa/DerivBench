@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0071",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "A trader needs the daily theta of a European put option: S=114.91, K=119.75, T=0.82, r=0.0209, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+  "started_at": "2026-11-11T08:07:13.582660+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "I'll use the Black-Scholes theta function to compute the daily time decay for this European put option.\n",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 114.91,
+            "K": 119.75,
+            "T": 0.82,
+            "r": 0.0209,
+            "sigma": 0.25,
+            "option_type": "put"
+          },
+          "result": -0.013380433091264674
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes model gives a daily theta of approximately **-0.0134** per calendar day.\n\n**Interpretation:** This put option is modestly in-the-money (spot 114.91 vs. strike 119.75) with roughly 10 months remaining to expiry. The negative theta indicates the long put holder loses about $0.0134 per share each calendar day purely from time decay, holding spot, rates, and volatility constant. The decay rate is relatively muted at this horizon because theta accelerates non-linearly as expiry approaches — most of the time value erosion will concentrate in the final 1–2 months. From a macro standpoint, with a low risk-free rate (~2.1%) and moderate implied volatility (25%), the carry cost of holding this put is modest; the dominant P&L driver remains directional exposure to the underlying and any shifts in the volatility regime, rather than time decay. A trader holding this put as a downside hedge should expect to \"pay\" roughly this amount per day for insurance, and should re-evaluate the hedge ratio as the option moves closer to expiry where gamma and theta both intensify.\n\nANSWER: -0.0134",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes model gives a daily theta of approximately **-0.0134** per calendar day.\n\n**Interpretation:** This put option is modestly in-the-money (spot 114.91 vs. strike 119.75) with roughly 10 months remaining to expiry. The negative theta indicates the long put holder loses about $0.0134 per share each calendar day purely from time decay, holding spot, rates, and volatility constant. The decay rate is relatively muted at this horizon because theta accelerates non-linearly as expiry approaches — most of the time value erosion will concentrate in the final 1–2 months. From a macro standpoint, with a low risk-free rate (~2.1%) and moderate implied volatility (25%), the carry cost of holding this put is modest; the dominant P&L driver remains directional exposure to the underlying and any shifts in the volatility regime, rather than time decay. A trader holding this put as a downside hedge should expect to \"pay\" roughly this amount per day for insurance, and should re-evaluate the hedge ratio as the option moves closer to expiry where gamma and theta both intensify.\n\nANSWER: -0.0134",
+  "total_turns": 2,
+  "elapsed_seconds": 13.736,
+  "success": true,
+  "parsed_answer": -0.0134,
+  "ground_truth": -0.013380433091264674,
+  "mape_percent": 0.14623524217688494,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 2
+}

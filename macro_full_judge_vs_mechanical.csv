@@ -1,0 +1,1022 @@
+Model,Task_ID,Run_Index,Difficulty,Subcategory,Tool_Name_Correct,Argument_Correctness,Final_Answer_Correct,Judge_Economic_Reasoning,Judge_Tool_Invocation,Judge_Risk_Communication,Judge_Raw_Response,Skipped_Reason,Mechanical_Overall,Judge_Tool_Total,Judge_Tool_Mismatch
+DeepSeek-V3,mac_0001,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0001,1,semi_explicit,rate,1.0,1.0,1.0,2.0,3.0,3.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0001,2,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0001,3,semi_explicit,rate,1.0,1.0,1.0,2.0,3.0,3.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0001,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0002,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0002,1,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0002,2,semi_explicit,rate,1.0,0.0,0.0,2.0,1.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 1, ""risk_communication"": 2}",,0,1.0,1.0
+DeepSeek-V3,mac_0002,3,semi_explicit,rate,1.0,0.0,0.0,3.0,1.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 1, ""risk_communication"": 3}
+```",,0,1.0,1.0
+DeepSeek-V3,mac_0002,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0003,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0003,1,semi_explicit,rate,1.0,1.0,1.0,2.0,3.0,3.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0003,2,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0003,3,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0003,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0004,0,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0004,1,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0004,2,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0004,3,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0004,4,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0005,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0005,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0005,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0005,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0005,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0006,0,semi_explicit,rate,1.0,1.0,1.0,2.0,3.0,3.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0006,1,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0006,2,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0006,3,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0006,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0007,0,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0007,1,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0007,2,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0007,3,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0007,4,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0008,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0008,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0008,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0008,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0008,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0009,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0009,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0009,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0009,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0009,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0010,0,explicit,rate,1.0,1.0,1.0,2.0,3.0,3.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0010,1,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0010,2,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0010,3,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0010,4,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0011,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0011,1,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0011,2,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0011,3,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0011,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0012,0,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0012,1,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0012,2,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0012,3,explicit,rate,1.0,1.0,1.0,2.0,3.0,3.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0012,4,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0013,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0013,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0013,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0013,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0013,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0014,0,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0014,1,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0014,2,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0014,3,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0014,4,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0015,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0015,1,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0015,2,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0015,3,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0015,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0016,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0016,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0016,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0016,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0016,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0017,0,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0017,1,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0017,2,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0017,3,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0017,4,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0018,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0018,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0018,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0018,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0018,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0019,0,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0019,1,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0019,2,explicit,rate,1.0,1.0,1.0,2.0,3.0,3.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0019,3,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0019,4,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0020,0,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0020,1,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0020,2,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0020,3,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0020,4,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0021,0,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0021,1,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0021,2,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0021,3,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0021,4,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0022,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0022,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0022,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0022,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0022,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0023,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0023,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0023,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0023,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0023,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0024,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0024,1,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0024,2,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0024,3,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0024,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0025,0,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0025,1,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0025,2,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0025,3,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0025,4,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0026,0,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0026,1,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0026,2,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0026,3,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0026,4,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0027,0,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0027,1,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0027,2,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0027,3,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0027,4,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0028,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0028,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0028,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0028,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0028,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0029,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0029,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0029,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0029,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0029,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0030,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0030,1,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+DeepSeek-V3,mac_0030,2,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0030,3,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+DeepSeek-V3,mac_0030,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0001,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0001,1,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0001,2,semi_explicit,rate,1.0,1.0,1.0,2.0,3.0,3.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0001,3,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0001,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0002,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0002,1,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0002,2,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0002,3,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0002,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0003,0,semi_explicit,rate,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0003,1,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0003,2,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0003,3,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0003,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0004,0,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0004,1,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0004,2,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0004,3,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0004,4,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0005,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0005,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0005,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0005,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0005,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0006,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0006,1,semi_explicit,rate,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0006,2,semi_explicit,rate,1.0,1.0,1.0,2.0,3.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0006,3,semi_explicit,rate,1.0,1.0,1.0,2.0,3.0,3.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0006,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0007,0,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0007,1,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0007,2,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0007,3,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0007,4,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0008,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0008,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0008,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0008,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0008,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0009,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0009,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0009,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0009,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0009,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0010,0,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0010,1,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0010,2,explicit,rate,1.0,1.0,1.0,2.0,3.0,3.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0010,3,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0010,4,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0011,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0011,1,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0011,2,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0011,3,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0011,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0012,0,explicit,rate,1.0,1.0,1.0,2.0,2.0,3.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 2, ""risk_communication"": 3}
+```",,1,2.0,1.0
+Doubao-2.1-lite,mac_0012,1,explicit,rate,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0012,2,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0012,3,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0012,4,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0013,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0013,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0013,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0013,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0013,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0014,0,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0014,1,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0014,2,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0014,3,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0014,4,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0015,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0015,1,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0015,2,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0015,3,semi_explicit,rate,1.0,1.0,1.0,2.0,3.0,3.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0015,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0016,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0016,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0016,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0016,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0016,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0017,0,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0017,1,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0017,2,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0017,3,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0017,4,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0018,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0018,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0018,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0018,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0018,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0019,0,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0019,1,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0019,2,explicit,rate,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0019,3,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0019,4,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0020,0,explicit,rate,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0020,1,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0020,2,explicit,rate,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0020,3,explicit,rate,1.0,1.0,1.0,1.0,3.0,2.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0020,4,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0021,0,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0021,1,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0021,2,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0021,3,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0021,4,semi_explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0022,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0022,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0022,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0022,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0022,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0023,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0023,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0023,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0023,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0023,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0024,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0024,1,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0024,2,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0024,3,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0024,4,semi_explicit,rate,1.0,1.0,1.0,2.0,2.0,3.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 2, ""risk_communication"": 3}
+```",,1,2.0,1.0
+Doubao-2.1-lite,mac_0025,0,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0025,1,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0025,2,explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0025,3,explicit,rate,1.0,1.0,1.0,2.0,3.0,3.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0025,4,explicit,rate,1.0,1.0,1.0,2.0,3.0,3.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0026,0,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0026,1,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0026,2,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0026,3,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0026,4,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0027,0,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0027,1,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0027,2,semi_explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0027,3,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0027,4,semi_explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0028,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0028,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0028,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0028,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0028,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0029,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0029,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0029,2,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0029,3,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0029,4,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0030,0,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0030,1,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0030,2,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"```json
+{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}
+```",,1,3.0,0.0
+Doubao-2.1-lite,mac_0030,3,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Doubao-2.1-lite,mac_0030,4,semi_explicit,rate,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Qwen3-1.7B,mac_0001,0,semi_explicit,rate,1.0,0.0,0.0,1.0,1.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 1}",,0,1.0,1.0
+Qwen3-1.7B,mac_0001,1,semi_explicit,rate,1.0,0.0,0.0,2.0,1.0,1.0,"{""economic_reasoning"": 2, ""tool_invocation"": 1, ""risk_communication"": 1}",,0,1.0,1.0
+Qwen3-1.7B,mac_0001,2,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}
+```",,0,0.0,0.0
+Qwen3-1.7B,mac_0002,0,semi_explicit,rate,1.0,1.0,1.0,2.0,3.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}",,1,3.0,0.0
+Qwen3-1.7B,mac_0002,1,semi_explicit,rate,0.0,0.0,0.0,2.0,0.0,1.0,"{""economic_reasoning"": 2, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Qwen3-1.7B,mac_0002,2,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Qwen3-1.7B,mac_0003,0,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Qwen3-1.7B,mac_0003,1,semi_explicit,rate,1.0,0.0,0.0,1.0,1.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 1}
+```",,0,1.0,1.0
+Qwen3-1.7B,mac_0003,2,semi_explicit,rate,1.0,0.0,0.0,1.0,1.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 1}
+```",,0,1.0,1.0
+Qwen3-1.7B,mac_0004,0,explicit,rate,1.0,1.0,1.0,0.0,3.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 3, ""risk_communication"": 0}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0004,1,explicit,rate,1.0,1.0,0.0,0.0,1.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 1, ""risk_communication"": 0}",,0,1.0,1.0
+Qwen3-1.7B,mac_0004,2,explicit,rate,1.0,1.0,0.0,2.0,1.0,1.0,"{""economic_reasoning"": 2, ""tool_invocation"": 1, ""risk_communication"": 1}",,0,1.0,1.0
+Qwen3-1.7B,mac_0005,0,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}",,1,3.0,0.0
+Qwen3-1.7B,mac_0005,1,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0005,2,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}",,1,3.0,0.0
+Qwen3-1.7B,mac_0006,0,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Qwen3-1.7B,mac_0006,1,semi_explicit,rate,1.0,1.0,1.0,1.0,3.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 1}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0006,2,semi_explicit,rate,1.0,0.0,0.0,1.0,1.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 1}
+```",,0,1.0,1.0
+Qwen3-1.7B,mac_0007,0,semi_explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}",,1,3.0,0.0
+Qwen3-1.7B,mac_0007,1,semi_explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}",,1,3.0,0.0
+Qwen3-1.7B,mac_0007,2,semi_explicit,vol,0.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Qwen3-1.7B,mac_0008,0,explicit,vol,1.0,1.0,0.0,0.0,1.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 1, ""risk_communication"": 0}",,0,1.0,1.0
+Qwen3-1.7B,mac_0008,1,explicit,vol,0.0,0.0,0.0,2.0,0.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 0, ""risk_communication"": 2}",,0,0.0,0.0
+Qwen3-1.7B,mac_0008,2,explicit,vol,0.0,0.0,0.0,1.0,0.0,2.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 2}",,0,0.0,0.0
+Qwen3-1.7B,mac_0009,0,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0009,1,explicit,vol,1.0,1.0,1.0,0.0,3.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 3, ""risk_communication"": 0}",,1,3.0,0.0
+Qwen3-1.7B,mac_0009,2,explicit,vol,1.0,1.0,1.0,1.0,3.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 1}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0010,0,explicit,rate,1.0,1.0,0.0,2.0,1.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 1, ""risk_communication"": 2}",,0,1.0,1.0
+Qwen3-1.7B,mac_0010,1,explicit,rate,1.0,1.0,1.0,1.0,3.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 1}",,1,3.0,0.0
+Qwen3-1.7B,mac_0010,2,explicit,rate,1.0,1.0,0.0,1.0,1.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 1}",,0,1.0,1.0
+Qwen3-1.7B,mac_0011,0,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Qwen3-1.7B,mac_0011,1,semi_explicit,rate,1.0,0.0,0.0,1.0,1.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 1}
+```",,0,1.0,1.0
+Qwen3-1.7B,mac_0011,2,semi_explicit,rate,1.0,0.0,0.0,1.0,1.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 1}
+```",,0,1.0,1.0
+Qwen3-1.7B,mac_0012,0,explicit,rate,1.0,1.0,1.0,1.0,3.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 1}",,1,3.0,0.0
+Qwen3-1.7B,mac_0012,1,explicit,rate,1.0,1.0,1.0,1.0,3.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 1}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0012,2,explicit,rate,1.0,1.0,1.0,2.0,3.0,1.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 1}",,1,3.0,0.0
+Qwen3-1.7B,mac_0013,0,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}",,1,3.0,0.0
+Qwen3-1.7B,mac_0013,1,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}",,1,3.0,0.0
+Qwen3-1.7B,mac_0013,2,explicit,vol,1.0,1.0,0.0,1.0,2.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 2, ""risk_communication"": 1}
+```",,0,2.0,2.0
+Qwen3-1.7B,mac_0014,0,explicit,rate,1.0,1.0,1.0,1.0,3.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 1}",,1,3.0,0.0
+Qwen3-1.7B,mac_0014,1,explicit,rate,1.0,1.0,1.0,2.0,3.0,1.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 1}",,1,3.0,0.0
+Qwen3-1.7B,mac_0014,2,explicit,rate,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0015,0,semi_explicit,rate,1.0,0.0,0.0,1.0,1.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 1}
+```",,0,1.0,1.0
+Qwen3-1.7B,mac_0015,1,semi_explicit,rate,1.0,1.0,1.0,1.0,3.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 1}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0015,2,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}
+```",,0,0.0,0.0
+Qwen3-1.7B,mac_0016,0,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0016,1,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Qwen3-1.7B,mac_0016,2,explicit,vol,1.0,1.0,1.0,0.0,3.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 3, ""risk_communication"": 0}",,1,3.0,0.0
+Qwen3-1.7B,mac_0017,0,semi_explicit,vol,1.0,0.0,0.0,1.0,1.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 1}",,0,1.0,1.0
+Qwen3-1.7B,mac_0017,1,semi_explicit,vol,1.0,0.0,0.0,1.0,1.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 1}",,0,1.0,1.0
+Qwen3-1.7B,mac_0017,2,semi_explicit,vol,1.0,0.0,0.0,1.0,1.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 1}",,0,1.0,1.0
+Qwen3-1.7B,mac_0018,0,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0018,1,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}",,1,3.0,0.0
+Qwen3-1.7B,mac_0018,2,explicit,vol,1.0,0.0,0.0,1.0,0.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}
+```",,0,0.0,0.0
+Qwen3-1.7B,mac_0019,0,explicit,rate,1.0,1.0,1.0,1.0,3.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 1}",,1,3.0,0.0
+Qwen3-1.7B,mac_0019,1,explicit,rate,1.0,1.0,0.0,1.0,2.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 2, ""risk_communication"": 1}",,0,2.0,2.0
+Qwen3-1.7B,mac_0019,2,explicit,rate,1.0,1.0,0.0,2.0,2.0,1.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 2, ""risk_communication"": 1}
+```",,0,2.0,2.0
+Qwen3-1.7B,mac_0020,0,explicit,rate,1.0,1.0,1.0,0.0,3.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 3, ""risk_communication"": 0}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0020,1,explicit,rate,1.0,1.0,0.0,1.0,1.0,0.0,"{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 0}",,0,1.0,1.0
+Qwen3-1.7B,mac_0020,2,explicit,rate,1.0,1.0,0.0,2.0,2.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 2, ""risk_communication"": 2}
+```",,0,2.0,2.0
+Qwen3-1.7B,mac_0021,0,semi_explicit,vol,1.0,1.0,1.0,1.0,3.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 1}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0021,2,semi_explicit,vol,1.0,1.0,1.0,1.0,3.0,2.0,"{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 2}",,1,3.0,0.0
+Qwen3-1.7B,mac_0022,0,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0022,1,explicit,vol,1.0,1.0,0.0,0.0,1.0,0.0,"{""economic_reasoning"":0,""tool_invocation"":1,""risk_communication"":0}",,0,1.0,1.0
+Qwen3-1.7B,mac_0022,2,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0023,0,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0023,1,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}",,1,3.0,0.0
+Qwen3-1.7B,mac_0023,2,explicit,vol,1.0,1.0,1.0,0.0,3.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 3, ""risk_communication"": 0}",,1,3.0,0.0
+Qwen3-1.7B,mac_0024,0,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Qwen3-1.7B,mac_0024,1,semi_explicit,rate,1.0,0.0,0.0,1.0,1.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 1}",,0,1.0,1.0
+Qwen3-1.7B,mac_0024,2,semi_explicit,rate,1.0,1.0,1.0,2.0,3.0,1.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 1}",,1,3.0,0.0
+Qwen3-1.7B,mac_0025,0,explicit,rate,1.0,1.0,1.0,1.0,3.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 1}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0025,1,explicit,rate,1.0,1.0,1.0,1.0,3.0,0.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 0}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0026,0,semi_explicit,vol,1.0,1.0,1.0,0.0,3.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 3, ""risk_communication"": 0}",,1,3.0,0.0
+Qwen3-1.7B,mac_0026,1,semi_explicit,vol,1.0,1.0,1.0,2.0,3.0,1.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 1}",,1,3.0,0.0
+Qwen3-1.7B,mac_0026,2,semi_explicit,vol,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Qwen3-1.7B,mac_0027,0,semi_explicit,vol,1.0,0.0,0.0,1.0,1.0,2.0,"{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 2}",,0,1.0,1.0
+Qwen3-1.7B,mac_0027,1,semi_explicit,vol,1.0,1.0,0.0,2.0,1.0,1.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 1, ""risk_communication"": 1}
+```",,0,1.0,1.0
+Qwen3-1.7B,mac_0027,2,semi_explicit,vol,1.0,0.0,0.0,1.0,1.0,0.0,"{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 0}",,0,1.0,1.0
+Qwen3-1.7B,mac_0028,0,explicit,vol,1.0,1.0,1.0,3.0,3.0,3.0,"{""economic_reasoning"": 3, ""tool_invocation"": 3, ""risk_communication"": 3}",,1,3.0,0.0
+Qwen3-1.7B,mac_0028,1,explicit,vol,1.0,1.0,1.0,0.0,3.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 3, ""risk_communication"": 0}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0028,2,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}
+```",,1,3.0,0.0
+Qwen3-1.7B,mac_0029,0,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}",,1,3.0,0.0
+Qwen3-1.7B,mac_0029,1,explicit,vol,1.0,1.0,1.0,2.0,3.0,2.0,"{""economic_reasoning"": 2, ""tool_invocation"": 3, ""risk_communication"": 2}",,1,3.0,0.0
+Qwen3-1.7B,mac_0029,2,explicit,vol,1.0,1.0,1.0,0.0,3.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 3, ""risk_communication"": 0}",,1,3.0,0.0
+Qwen3-1.7B,mac_0030,0,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Qwen3-1.7B,mac_0030,2,semi_explicit,rate,1.0,1.0,0.0,1.0,3.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 3, ""risk_communication"": 1}
+```",,0,3.0,3.0
+Llama-3.2-3B,mac_0001,0,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,1.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Llama-3.2-3B,mac_0001,1,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,0.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0001,2,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0002,0,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0002,1,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0002,2,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0003,0,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Llama-3.2-3B,mac_0003,1,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0003,2,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0004,0,explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0004,1,explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0004,2,explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0005,0,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0005,1,explicit,vol,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Llama-3.2-3B,mac_0005,2,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0006,0,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0006,1,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0006,2,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0007,0,semi_explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0007,1,semi_explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0007,2,semi_explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0008,0,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0008,1,explicit,vol,1.0,0.0,0.0,1.0,0.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0008,2,explicit,vol,1.0,0.0,0.0,2.0,0.0,2.0,"```json
+{""economic_reasoning"": 2, ""tool_invocation"": 0, ""risk_communication"": 2}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0009,0,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0009,1,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0009,2,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0010,0,explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0010,1,explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0010,2,explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"":1,""tool_invocation"":0,""risk_communication"":1}",,0,0.0,0.0
+Llama-3.2-3B,mac_0011,0,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Llama-3.2-3B,mac_0011,1,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0011,2,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0012,0,explicit,rate,1.0,0.0,0.0,0.0,0.0,1.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 1}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0012,1,explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0012,2,explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Llama-3.2-3B,mac_0013,0,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0013,1,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0013,2,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0014,0,explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0014,1,explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0014,2,explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0015,0,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0015,1,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Llama-3.2-3B,mac_0015,2,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0016,0,explicit,vol,1.0,0.0,0.0,1.0,1.0,2.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 2}
+```",,0,1.0,1.0
+Llama-3.2-3B,mac_0016,1,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0016,2,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0017,0,semi_explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0017,1,semi_explicit,vol,1.0,0.0,0.0,1.0,0.0,2.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 2}",,0,0.0,0.0
+Llama-3.2-3B,mac_0017,2,semi_explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0018,0,explicit,vol,1.0,0.0,0.0,1.0,0.0,2.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 2}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0018,1,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0018,2,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0019,0,explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0019,1,explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0019,2,explicit,rate,1.0,0.0,0.0,0.0,0.0,1.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Llama-3.2-3B,mac_0020,0,explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0020,1,explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0020,2,explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0021,0,semi_explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0021,1,semi_explicit,vol,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Llama-3.2-3B,mac_0021,2,semi_explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0022,0,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0022,1,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0022,2,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0023,0,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0023,1,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0023,2,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0024,0,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0024,1,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0024,2,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,0.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0025,0,explicit,rate,1.0,0.0,0.0,1.0,1.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 1, ""risk_communication"": 1}",,0,1.0,1.0
+Llama-3.2-3B,mac_0025,1,explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0025,2,explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0026,0,semi_explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0026,1,semi_explicit,vol,1.0,0.0,0.0,1.0,0.0,1.0,"{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0
+Llama-3.2-3B,mac_0026,2,semi_explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0027,0,semi_explicit,vol,1.0,0.0,0.0,1.0,0.0,2.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 2}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0027,1,semi_explicit,vol,1.0,0.0,0.0,1.0,0.0,2.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 2}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0027,2,semi_explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0028,0,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0028,1,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0028,2,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0029,0,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0029,1,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0029,2,explicit,vol,1.0,0.0,0.0,0.0,0.0,0.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}",,0,0.0,0.0
+Llama-3.2-3B,mac_0030,0,semi_explicit,rate,1.0,0.0,0.0,1.0,0.0,1.0,"```json
+{""economic_reasoning"": 1, ""tool_invocation"": 0, ""risk_communication"": 1}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0030,1,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,0.0,"```json
+{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 0}
+```",,0,0.0,0.0
+Llama-3.2-3B,mac_0030,2,semi_explicit,rate,1.0,0.0,0.0,0.0,0.0,1.0,"{""economic_reasoning"": 0, ""tool_invocation"": 0, ""risk_communication"": 1}",,0,0.0,0.0

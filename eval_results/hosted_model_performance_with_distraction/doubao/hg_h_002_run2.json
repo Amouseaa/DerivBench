@@ -1,0 +1,45 @@
+{
+  "task_id": "hg_h_002",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "How sensitive is a European call's delta to a $1 move in spot? For the option (S=97.81, K=84.05, T=0.18, r=0.0201, sigma=0.21), report the change in delta per $1 move in spot, rounded to 4 decimal places.",
+  "started_at": "2026-11-11T10:29:11.877661+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "The sensitivity of delta to a $1 move in spot is the option's **gamma** — the rate of change of delta with respect to the underlying price. I'll compute it directly using the Black-Scholes gamma function with the given parameters.\n",
+      "tool_calls": [
+        {
+          "name": "bs_gamma",
+          "arguments": {
+            "S": 97.81,
+            "K": 84.05,
+            "T": 0.18,
+            "r": 0.0201,
+            "sigma": 0.21
+          },
+          "result": 0.00927558198615318
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "**Result:** The Black-Scholes gamma for this call is **0.009276**, meaning delta changes by roughly 0.0093 for every $1 move in the underlying spot price.\n\n**Interpretation:** This option is deep in-the-money (spot 97.81 vs. strike 84.05) with only ~2.2 months to expiry. As a result, its delta is already close to 1.0 and gamma is relatively small — the delta is \"stable\" because the likelihood of the option expiring in-the-money is very high. A low gamma implies that a delta-hedged position requires relatively little rebalancing as spot moves, reducing transaction costs and exposure to gap risk. From a macro perspective, this is consistent with a low-uncertainty, directional exposure: the option behaves almost like a linear position in the underlying, so its value is driven primarily by spot moves rather than volatility or time decay.\n\nANSWER: 0.0093",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "**Result:** The Black-Scholes gamma for this call is **0.009276**, meaning delta changes by roughly 0.0093 for every $1 move in the underlying spot price.\n\n**Interpretation:** This option is deep in-the-money (spot 97.81 vs. strike 84.05) with only ~2.2 months to expiry. As a result, its delta is already close to 1.0 and gamma is relatively small — the delta is \"stable\" because the likelihood of the option expiring in-the-money is very high. A low gamma implies that a delta-hedged position requires relatively little rebalancing as spot moves, reducing transaction costs and exposure to gap risk. From a macro perspective, this is consistent with a low-uncertainty, directional exposure: the option behaves almost like a linear position in the underlying, so its value is driven primarily by spot moves rather than volatility or time decay.\n\nANSWER: 0.0093",
+  "total_turns": 2,
+  "elapsed_seconds": 13.392,
+  "success": true,
+  "parsed_answer": 0.0093,
+  "ground_truth": 0.00927558198615318,
+  "mape_percent": 0.26325047725599704,
+  "category": "hedging",
+  "subcategory": "gamma_hard",
+  "expected_tool": "bs_gamma",
+  "used_tools": [
+    "bs_gamma"
+  ],
+  "tool_correct": true,
+  "run_index": 2
+}

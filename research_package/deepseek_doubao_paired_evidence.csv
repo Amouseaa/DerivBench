@@ -1,0 +1,9 @@
+Task_ID,Run_Index,DeepSeek_Parsed_Answer,Doubao_Parsed_Answer,Ground_Truth,DeepSeek_Elapsed_s,Doubao_Elapsed_s,DeepSeek_Tool_Error_Calls,Doubao_Tool_Error_Calls,DeepSeek_Invalid_Argument_Calls,Doubao_Invalid_Argument_Calls,DeepSeek_Valid_Shock_States,Doubao_Valid_Shock_States,DeepSeek_Recovered_Invalid_Calls,Doubao_Recovered_Invalid_Calls,DeepSeek_Tool_Calls,Doubao_Tool_Calls
+mac_0002,2,-1.0665,-0.111359427,-0.11135942702704682,4.297,21.15,0,0,1,0,old,new|old,0,0,bs_price|bs_price,bs_price|bs_price
+mac_0002,3,-1.0665,-0.111359427,-0.11135942702704682,4.364,16.189,0,0,1,0,old,new|old,0,0,bs_price|bs_price,bs_price|bs_price
+mac_0012,0,-0.208596,-0.2085962553,-0.20859625529040926,4.25,28.567,0,0,0,1,new|old,new|old,0,1,bs_price|bs_price,bs_price|bs_price|bs_price
+mac_0012,1,-0.2086,-0.2086,-0.20859625529040926,4.327,20.237,0,0,0,0,new|old,new|old,0,0,bs_price|bs_price,bs_price|bs_price
+mac_0024,4,0.055788,0.055788203369325,0.05578820336932466,4.628,26.64,0,1,0,0,new|old,new|old,0,1,bs_price|bs_price,bs_price|bs_price|bs_price
+mac_0020,0,-0.0833,-0.0833274456,-0.08332744562482475,4.602,23.075,0,0,0,0,new|old,new|old,0,0,bs_price|bs_price,bs_price|bs_price
+mac_0020,3,-0.0833,-0.0833,-0.08332744562482475,4.189,27.222,0,0,0,0,new|old,new|old,0,0,bs_price|bs_price,bs_price|bs_price
+mac_0021,4,3.1564,3.1564,3.156392231897371,4.241,18.526,0,0,0,0,new|old,new|old,0,0,bs_price|bs_price,bs_price|bs_price

@@ -1,0 +1,50 @@
+{
+  "task_id": "hg_0094",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=108.51, K=98.98, T=0.81, r=0.0202, sigma=0.25. Use a rebalancing frequency of 5 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+  "started_at": "2026-11-10T14:00:15.737218+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "simulate_dynamic_hedging",
+          "arguments": {
+            "S": 108.51,
+            "K": 98.98,
+            "T": 0.81,
+            "r": 0.0202,
+            "sigma": 0.25,
+            "rebalance_freq": 5,
+            "n_paths": 500
+          },
+          "result": {
+            "pnl_std": 1.4407429804605874,
+            "mean_pnl": 127.2094750562791
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The dynamic delta-hedging simulation rebalances the hedge only every 5 trading days, rather than continuously. Between rebalancing dates, the option’s delta changes as the underlying price moves, leaving residual gamma exposure and discrete-rebalancing slippage. With the given 25% annualized volatility, 0.81-year horizon, and 2.02% risk-free rate, this stale-delta risk produces a residual P&L standard deviation of approximately 1.4407 per option. The mean P&L is not the requested risk measure and is affected by the simulation’s accounting convention.\n\nANSWER: 1.4407",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The dynamic delta-hedging simulation rebalances the hedge only every 5 trading days, rather than continuously. Between rebalancing dates, the option’s delta changes as the underlying price moves, leaving residual gamma exposure and discrete-rebalancing slippage. With the given 25% annualized volatility, 0.81-year horizon, and 2.02% risk-free rate, this stale-delta risk produces a residual P&L standard deviation of approximately 1.4407 per option. The mean P&L is not the requested risk measure and is affected by the simulation’s accounting convention.\n\nANSWER: 1.4407",
+  "total_turns": 2,
+  "elapsed_seconds": 17.675,
+  "success": true,
+  "parsed_answer": 1.4407,
+  "ground_truth": 1.4407429804605874,
+  "mape_percent": 0.002983214991859303,
+  "category": "hedging",
+  "subcategory": "dynamic",
+  "expected_tool": "simulate_dynamic_hedging",
+  "used_tools": [
+    "simulate_dynamic_hedging"
+  ],
+  "tool_correct": true,
+  "run_index": 1
+}

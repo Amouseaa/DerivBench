@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0082",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "A trader needs the daily theta of a European call option: S=88.57, K=101.47, T=0.87, r=0.0125, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+  "started_at": "2026-11-11T08:09:31.668721+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 88.57,
+            "K": 101.47,
+            "T": 0.87,
+            "r": 0.0125,
+            "sigma": 0.25,
+            "option_type": "call"
+          },
+          "result": -0.012761744110242763
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes daily theta for this out-of-the-money European call is negative, reflecting the normal time decay of the option’s remaining time value. With low interest rates and 0.87 years to expiry, the option loses approximately 0.0128 per calendar day in value, all else equal.\n\nANSWER: -0.0128",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes daily theta for this out-of-the-money European call is negative, reflecting the normal time decay of the option’s remaining time value. With low interest rates and 0.87 years to expiry, the option loses approximately 0.0128 per calendar day in value, all else equal.\n\nANSWER: -0.0128",
+  "total_turns": 2,
+  "elapsed_seconds": 7.276,
+  "success": true,
+  "parsed_answer": -0.0128,
+  "ground_truth": -0.012761744110242763,
+  "mape_percent": 0.29977007395511734,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}

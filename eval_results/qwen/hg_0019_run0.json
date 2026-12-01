@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0019",
+  "model": "qwen3:1.7b",
+  "task_prompt": "What is the Black-Scholes delta for a European put option with S=90.96, K=104.42, T=0.3, r=0.0124, sigma=0.25? Round to 4 decimal places.",
+  "started_at": "2026-11-10T16:03:45.606070+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_delta",
+          "arguments": {
+            "S": 90.96,
+            "K": 104.42,
+            "T": 0.3,
+            "option_type": "put",
+            "r": 0.0124,
+            "sigma": 0.25
+          },
+          "result": -0.8191649134282863
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "ANSWER: -0.8192",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "ANSWER: -0.8192",
+  "total_turns": 2,
+  "elapsed_seconds": 12.293,
+  "success": true,
+  "parsed_answer": -0.8192,
+  "ground_truth": -0.8191649134282863,
+  "mape_percent": 0.0042832122248563,
+  "category": "hedging",
+  "subcategory": "delta",
+  "expected_tool": "bs_delta",
+  "used_tools": [
+    "bs_delta"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}

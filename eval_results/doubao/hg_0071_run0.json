@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0071",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "A trader needs the daily theta of a European put option: S=114.91, K=119.75, T=0.82, r=0.0209, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+  "started_at": "2026-11-11T08:07:10.889179+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "I'll use the Black-Scholes theta function to compute the daily theta for this European put option.\n",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 114.91,
+            "K": 119.75,
+            "T": 0.82,
+            "r": 0.0209,
+            "sigma": 0.25,
+            "option_type": "put"
+          },
+          "result": -0.013380433091264674
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes model returns a daily theta of -0.01338 for this European put option.\n\n**Interpretation:** The negative theta indicates time decay — the put loses roughly $0.0134 in value per calendar day, all else equal. This put is moderately in-the-money (S=114.91 vs. K=119.75), so a meaningful portion of its value is intrinsic rather than time value, which keeps the daily decay relatively small. From a macro perspective, as the option approaches expiry, the rate of time decay accelerates (convexity in the theta profile), particularly if the underlying remains near the strike. With volatility at 25% and a low risk-free rate (~2.1%), the carry cost of holding this long put is modest; however, traders should monitor whether realized volatility justifies the premium paid, since theta represents the daily \"insurance cost\" of the position.\n\nANSWER: -0.0134",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes model returns a daily theta of -0.01338 for this European put option.\n\n**Interpretation:** The negative theta indicates time decay — the put loses roughly $0.0134 in value per calendar day, all else equal. This put is moderately in-the-money (S=114.91 vs. K=119.75), so a meaningful portion of its value is intrinsic rather than time value, which keeps the daily decay relatively small. From a macro perspective, as the option approaches expiry, the rate of time decay accelerates (convexity in the theta profile), particularly if the underlying remains near the strike. With volatility at 25% and a low risk-free rate (~2.1%), the carry cost of holding this long put is modest; however, traders should monitor whether realized volatility justifies the premium paid, since theta represents the daily \"insurance cost\" of the position.\n\nANSWER: -0.0134",
+  "total_turns": 2,
+  "elapsed_seconds": 13.4,
+  "success": true,
+  "parsed_answer": -0.0134,
+  "ground_truth": -0.013380433091264674,
+  "mape_percent": 0.14623524217688494,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}

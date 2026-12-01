@@ -1,0 +1,50 @@
+{
+  "task_id": "hg_0095",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=109.52, K=112.98, T=0.75, r=0.0477, sigma=0.35. Use a rebalancing frequency of 21 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+  "started_at": "2026-11-10T14:01:09.198151+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "simulate_dynamic_hedging",
+          "arguments": {
+            "S": 109.52,
+            "K": 112.98,
+            "T": 0.75,
+            "r": 0.0477,
+            "sigma": 0.35,
+            "rebalance_freq": 21,
+            "n_paths": 500
+          },
+          "result": {
+            "pnl_std": 3.8894318870270266,
+            "mean_pnl": 100.92861035856978
+          }
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The simulation estimates the residual P&L dispersion from discrete delta hedging. Because the position is rebalanced only every 21 trading days, the portfolio can drift away from delta neutrality between reviews. The at-the-money call has meaningful gamma exposure, so larger underlying moves over the month create hedge slippage; theta decay and realized volatility variation around the assumed 35% volatility also contribute to residual P&L. The resulting residual P&L standard deviation is approximately **3.8894**.\n\nANSWER: 3.8894",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The simulation estimates the residual P&L dispersion from discrete delta hedging. Because the position is rebalanced only every 21 trading days, the portfolio can drift away from delta neutrality between reviews. The at-the-money call has meaningful gamma exposure, so larger underlying moves over the month create hedge slippage; theta decay and realized volatility variation around the assumed 35% volatility also contribute to residual P&L. The resulting residual P&L standard deviation is approximately **3.8894**.\n\nANSWER: 3.8894",
+  "total_turns": 2,
+  "elapsed_seconds": 13.609,
+  "success": true,
+  "parsed_answer": 3.8894,
+  "ground_truth": 3.8894318870270266,
+  "mape_percent": 0.0008198376511681993,
+  "category": "hedging",
+  "subcategory": "dynamic",
+  "expected_tool": "simulate_dynamic_hedging",
+  "used_tools": [
+    "simulate_dynamic_hedging"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}

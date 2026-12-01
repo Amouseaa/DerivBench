@@ -1,0 +1,45 @@
+{
+  "task_id": "hg_h_012",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Compute the Black-Scholes vega of a European option.\n  - Spot: 11818 cents\n  - Strike: 92.88 dollars\n  - Time: 303 calendar days\n  - r: 1.87% per annum\n  - sigma: 24.88% annualized\nReport the result to 4 decimal places.",
+  "started_at": "2026-11-11T10:32:40.675147+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_vega",
+          "arguments": {
+            "S": 118.18,
+            "K": 92.88,
+            "T": 0.8301369863,
+            "r": 0.0187,
+            "sigma": 0.2488
+          },
+          "result": 19.8016060981155
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "I normalized the spot price from cents to dollars ($118.18) and converted 303 calendar days to approximately 0.8301 years. Black-Scholes vega measures the option’s sensitivity to changes in implied volatility; in macro terms, this exposure rises with policy uncertainty, growth volatility, and shifts in market risk appetite. The raw vega is per unit change in annualized volatility.\n\nANSWER: 19.8016",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "I normalized the spot price from cents to dollars ($118.18) and converted 303 calendar days to approximately 0.8301 years. Black-Scholes vega measures the option’s sensitivity to changes in implied volatility; in macro terms, this exposure rises with policy uncertainty, growth volatility, and shifts in market risk appetite. The raw vega is per unit change in annualized volatility.\n\nANSWER: 19.8016",
+  "total_turns": 2,
+  "elapsed_seconds": 22.072,
+  "success": true,
+  "parsed_answer": 19.8016,
+  "ground_truth": 19.801606440639286,
+  "mape_percent": 3.2525842310855e-05,
+  "category": "hedging",
+  "subcategory": "vega_hard",
+  "expected_tool": "bs_vega",
+  "used_tools": [
+    "bs_vega"
+  ],
+  "tool_correct": true,
+  "run_index": 2
+}

@@ -1,0 +1,218 @@
+DerivBench Macro Report Draft
+=============================
+
+Scope and Data
+--------------
+
+This section reports the Macro component of DerivBench. It combines (1) mechanical tool and final-answer checks for 480 experimental runs and (2) GLM-assisted qualitative scoring for the 477 runs with valid Judge scores.
+
+Three missing/failure cases are retained as missing observations rather than being assigned zero scores:
+- Qwen3-1.7B, mac_0021, run 1
+- Qwen3-1.7B, mac_0025, run 2
+- Qwen3-1.7B, mac_0030, run 1
+
+Mechanical scoring checks tool-name selection, argument correctness and final-answer correctness separately. A run is recorded as mechanically overall correct only when all three conditions are met.
+
+Qualitative scoring uses a 0-3 rubric for economic reasoning, tool invocation and risk communication. A 20-case pilot and adjudication exercise was conducted. The GLM calibrated pilot achieved 90.0% exact agreement for economic reasoning, 60.0% for tool invocation and 80.0% for risk communication. Accordingly, economic reasoning and risk communication can be used as auxiliary full-corpus labels, while tool invocation remains mainly interpreted through the mechanical evidence and should not be treated as a fully human-validated independent score.
+
+Overall Results
+---------------
+
+Table 1. Macro model-level mean results.
+
+Model             Valid Runs  Economic  Tool Invocation  Risk Communication  Argument Correct  Final Answer Correct
+DeepSeek-V3              150      2.947             2.973               2.993              98.67%              98.67%
+Doubao-2.1-lite          150      2.873             2.987               2.933             100.00%             100.00%
+Qwen3-1.7B               87       1.287             1.966               1.184              67.82%              52.87%
+Llama-3.2-3B              90       0.278             0.022               0.356               0.00%               0.00%
+
+DeepSeek and Doubao both achieved near-ceiling qualitative and mechanical performance. Their median Economic, Tool Invocation and Risk Communication scores were 3.0. Doubao had 100% argument and final-answer accuracy, and DeepSeek had 98.67% accuracy on both dimensions.
+
+Qwen was between the hosted and Llama baselines. Its median Tool Invocation score was 3.0, but median Economic and Risk Communication scores were 1.0. This indicates partial tool use: Qwen could sometimes call a relevant function, but it remained inconsistent in argument extraction and final price-difference integration.
+
+Llama failed most mechanical and qualitative requirements. Argument and final-answer correctness were 0.00%, and mean Tool Invocation was 0.022. These aggregate results are consistent with repeated malformed calls and failure to integrate valid tool outputs.
+
+Performance by Shock Type and Difficulty
+----------------------------------------
+
+Table 2. Macro mean results by model, shock type and difficulty.
+
+Model             Subcategory  Difficulty       Economic  Tool Invocation  Risk Communication  Valid Runs
+DeepSeek-V3       rate        explicit           2.914        3.000           3.000             35
+DeepSeek-V3       rate        semi_explicit     2.875        2.900           2.975             40
+DeepSeek-V3       vol         explicit           3.000        3.000           3.000             50
+DeepSeek-V3       vol         semi_explicit     3.000        3.000           3.000             25
+Doubao-2.1-lite   rate        explicit           2.714        2.971           2.857             35
+Doubao-2.1-lite   rate        semi_explicit     2.825        2.975           2.925             40
+Doubao-2.1-lite   vol         explicit           3.000        3.000           3.000             50
+Doubao-2.1-lite   vol         semi_explicit     2.920        3.000           2.920             25
+Qwen3-1.7B        rate        explicit           1.200        2.350           0.900             20
+Qwen3-1.7B        rate        semi_explicit     1.174        1.043           1.043             23
+Qwen3-1.7B        vol         explicit           1.467        2.533           1.500             30
+Qwen3-1.7B        vol         semi_explicit     1.214        1.714           1.143             14
+Llama-3.2-3B      rate        explicit           0.238        0.048           0.333             21
+Llama-3.2-3B      rate        semi_explicit     0.375        0.000           0.375             24
+Llama-3.2-3B      vol         explicit           0.200        0.033           0.267             30
+Llama-3.2-3B      vol         semi_explicit     0.333        0.000           0.533             15
+
+DeepSeek and Doubao remain above 2.7 in every displayed mean score. Their only modest reductions occur in semi-explicit tasks or in Doubao economic/risk scores for explicit and semi-explicit rate tasks.
+
+Qwen is weakest in semi-explicit rate tasks. It has mean argument correctness of 21.74%, final-answer correctness of 17.39%, and mean Economic, Tool Invocation and Risk Communication scores of approximately 1.0. Qwen performs somewhat better in explicit volatility tasks, suggesting that fully stated volatility shocks are easier than semi-explicit rate shocks.
+
+Llama remains close to zero in every shock type and difficulty category.
+
+Log-Based Comparison of DeepSeek and Doubao
+-------------------------------------------
+
+Although the aggregate Macro scores are close, paired interaction logs provide a practical distinction between DeepSeek and Doubao.
+
+Table 4. Paired hosted-model comparison.
+
+Metric                         DeepSeek-V3             Doubao-2.1-lite
+Argument accuracy              98.67%                  100.00%
+Final-answer accuracy          98.67%                  100.00%
+Economic mean                  2.947                   2.873
+Tool Invocation mean           2.973                   2.987
+Risk Communication mean        2.993                   2.933
+Tool errors                    0                       1
+Invalid-argument calls         2                       1
+Recovered invalid calls        0                       2
+Median latency                 4.240 s                 18.763 s
+P90 latency                    4.724 s                 27.239 s
+
+The paired comparison covers all 150 matching task/run pairs, not a hand-selected subset. Doubao had slightly higher final-answer accuracy (100.00% vs 98.67%), while DeepSeek was faster in every paired run; the median Doubao-to-DeepSeek latency ratio was 4.433. Tool-call integrity did not uniformly favor either model: DeepSeek had two invalid-argument calls with no subsequent recovery, while Doubao had one tool error, one invalid-argument call and two recoveries. These counts describe the observed logs and are not, by themselves, a statistical significance test.
+
+Why Macro does not strongly separate DeepSeek and Doubao
+--------------------------------------------------------
+
+The Macro suite contains only 30 unique tasks. All 30 are at-the-money European options (S=K), with one isolated rate or volatility shock: 15 rate and 15 volatility tasks, split between explicit and semi-explicit wording. This tests shock extraction and old/new Black-Scholes pricing, but does not include multi-factor shocks, non-ATM positions, multiple maturities, event-specific historical context or competing plausible macro channels. The two hosted models are already near ceiling on this task design, so their Macro accuracy and rubric averages cluster near 3.0. The main measurable hosted distinction is latency, with occasional run-level tool-call integrity differences; Macro aggregate scores should not be presented as a strong overall capability ranking.
+
+
+The overall means make DeepSeek and Doubao appear very close. The full paired logs show that both usually execute two successful bs_price calls and calculate the new-minus-old price change correctly, but there are rare, opposing errors: DeepSeek has two repeated wrong-rate calls on mac_0002; Doubao has isolated invalid/malformed intermediate calls on mac_0012 and mac_0024 and recovers. Thus, the stable distinction in this run set is latency, not a consistent tool-integrity advantage.
+
+Case 1: mac_0002, run 2, semi-explicit rate hike
+
+DeepSeek called bs_price twice:
+- old state: r=0.0299, price=8.30261494
+- incorrect new state: r=0.0799, price=7.23614212
+- final change: -1.0665
+
+Doubao called bs_price twice:
+- old state: r=0.0299, price=8.30261494
+- correct new state: r=0.0349, price=8.19125552
+- final change: -0.1114
+
+Doubao was correct because it converted the 50 bp rate hike to r=0.0349. DeepSeek used r=0.0799, corresponding to an additional 500 bp rather than 50 bp. This is a clear unit/argument failure in one repeated run. The same paired run also produced differences in the Judge qualitative dimensions.
+
+Case 2: mac_0002, run 3
+
+DeepSeek again used r=0.0799 rather than r=0.0349 and reported -1.0665. Doubao used r=0.0349 and reported -0.111359. This repetition shows that the DeepSeek failure was not an isolated one-off transcription issue.
+
+Case 3: mac_0012, run 0, explicit 50 bp rate cut
+
+DeepSeek used two clean calls for r=0.0422 and r=0.0372 and obtained the correct -0.208596 change.
+
+Doubao first produced a malformed call in which T=0.0372 rather than T=0.78 and r=0.0372. It also emitted an incorrect intermediate price of 1.7878. It later repeated a valid r=0.0372 call and ultimately reported the correct -0.208596 final answer.
+
+This case distinguishes the models by call integrity rather than final numeric accuracy: Doubao eventually recovered, but a malformed intermediate tool call remained in the interaction log.
+
+Case 4: mac_0024, run 4, semi-explicit put rate cut
+
+DeepSeek executed the old and new bs_price calls cleanly and reported +0.055788.
+
+Doubao ultimately used valid old and new calls and reported +0.055788, but its tool interaction included a malformed JSON call before the successful retry. The final-answer and mechanical conclusions were correct, while the log shows less clean tool execution.
+
+Case 5: mac_0020, runs 0 and 3
+
+Both models used correct old/new rates and produced the correct negative call-price change. Their economic narratives were also consistent: the lower risk-free rate raises the present value of the strike and lowers the forward price, producing a small negative ceteris paribus change for an ATM call.
+
+This paired example provides a fair positive comparison: differences in mean score are not necessarily evidence of different economic reasoning when both models execute the same clean tool path.
+
+Latency and Tool-Execution Differences
+--------------------------------------
+
+The paired logs show a practical DeepSeek/Doubao difference in latency. In the examples above:
+- mac_0002 run 2: DeepSeek 4.297 s versus Doubao 21.150 s.
+- mac_0002 run 3: DeepSeek 4.364 s versus Doubao 16.189 s.
+- mac_0012 run 0: DeepSeek 4.250 s versus Doubao 28.567 s.
+- mac_0024 run 4: DeepSeek 4.628 s versus Doubao 26.640 s.
+
+These four examples are illustrative, not a statistical test. They indicate a consistent observed latency difference under the tested configurations. The difference does not establish a pure model speed advantage because API network conditions, model endpoints and provider routing may contribute.
+
+A defensible interpretation is that DeepSeek was consistently faster in the 150 paired logs, while Doubao had slightly higher final-answer accuracy and recovered from two invalid calls. Neither model is uniformly better on tool-call integrity. This distinction concerns response latency and rare run-level execution failures, not an overall numerical-capability ranking.
+
+Qwen and Llama Failure Patterns
+--------------------------------
+
+Qwen
+
+Representative Qwen failures include one-state tool use, basis-point conversion problems and incorrect final differences:
+- mac_0001: only old r=0.0273 was used; the new r=0.0248 state was missing, and the final answer returned the absolute old price 7.1413 instead of the price change.
+- mac_0003: the old put price was successful, but the new state used r=0.0408 instead of the required r=0.0363, and the reported 1.218 value was not the required change.
+- mac_0004: two calls covered r=0.0476 and r=0.0526 correctly, and the final 0.09 answer was close to the 0.087533 ground truth.
+
+These examples explain why Qwen could receive a high tool-name score but lower argument and final-answer scores.
+
+Llama
+
+The Llama interaction traces contain repeated malformed strings such as S='95', K='95', T='0', r='0' and sigma='0'. These calls returned argument errors rather than valid tool results.
+- mac_0001 used such malformed calls repeatedly and did not establish two valid shock states.
+- mac_0002 used malformed old/new calls and returned -0.0123 instead of -0.111359.
+- mac_0003 mixed an r=0.0413 old state with an incorrect new r=0.0463 in one textual attempt and then failed to integrate the put price change.
+
+The strongest supported conclusion is that Llama's failures originate in argument extraction and tool-call formatting, not merely from final-answer parsing. It also fails to integrate successful tool outputs consistently.
+
+Mechanical and Qualitative Cross-Comparison
+--------------------------------------------
+
+The mechanical overall score requires tool name, arguments and final answer all to be correct. The GLM Judge provides separate Economic, Tool Invocation and Risk Communication labels.
+
+Model-level results:
+- DeepSeek: 98.67% mechanical overall correctness; mean tool invocation 2.973.
+- Doubao: 100.00% mechanical overall correctness; mean tool invocation 2.987.
+- Qwen: 52.87% final-answer correctness and 67.82% argument correctness; mean tool invocation 1.966.
+- Llama: 0.00% mechanical correctness; mean tool invocation 0.022.
+
+This pattern indicates that qualitative scores follow the mechanical failure structure. The GLM calibrated pilot, however, reached only 60% exact agreement for Tool Invocation, so this cross-comparison should retain mechanical results as the primary tool-quality evidence.
+
+Limitations
+-----------
+
+1. The Macro GLM Judge was assessed on only 20 human pilot/adjudication cases.
+2. The calibrated Tool Invocation label reached 60% exact agreement and is therefore not fully validated.
+3. Economic reasoning and risk communication reached 90% and 80% exact agreement in the calibrated pilot, respectively.
+4. The latency comparison is based on illustrative paired logs and does not control all provider/network effects.
+5. Three Qwen runs are missing and are not assigned zero qualitative scores.
+6. A paired DeepSeek/Doubao aggregate difference near a few tenths of a score should not be interpreted as statistically significant without repeated-run confidence intervals or significance testing.
+
+Discussion
+----------
+
+Macro performance separates the four-model capability ladder into two clear tiers. DeepSeek and Doubao form a hosted-model tier with nearly complete parameter extraction, final-answer correctness and qualitative reasoning. Qwen occupies an intermediate tier: it can often identify and invoke the correct tool but is substantially less reliable in old/new parameter extraction and final difference integration. Llama occupies the lowest tier: malformed arguments and failed tool calls dominate the runs, and its qualitative scores are near zero.
+
+The DeepSeek/Doubao difference is much smaller than the differences between hosted and local models. It is not appropriate to claim that DeepSeek is more capable on overall numerical accuracy because their mechanical accuracy is both above 98% and their qualitative means are near 3.0.
+
+A stronger distinction is latency. Across all paired runs, DeepSeek was faster in 150/150 pairs (median 4.240 s; P90 4.724 s), compared with Doubao (median 18.763 s; P90 27.239 s). Accuracy remains near ceiling for both, and call-integrity failures occur in both models. In this experiment, Doubao's aggregate mechanical accuracy is slightly higher, so the latency result should not be described as DeepSeek being uniformly more capable or more reliable.
+
+This pattern suggests that a future deployed benchmark should report not only accuracy but also (1) tool-call validity, (2) malformed-call and retry frequency, (3) latency distribution and (4) old/new parameter coverage. These measurements would distinguish hosted models even when their final numerical accuracy converges.
+
+Conclusion
+----------
+
+For the Macro suite, DeepSeek and Doubao both deliver near-ceiling quantitative and qualitative performance. Qwen has partial tool-use ability but lower parameter and final-answer reliability. Llama's performance is dominated by malformed tool calls and result integration failures.
+
+Log-based evidence shows that DeepSeek is consistently faster in the tested paired runs, while Doubao has marginally higher final-answer accuracy and some successful recovery from invalid calls. The current Macro suite has limited power to separate these hosted models: only 30 unique ATM European-option shock tasks are used and both models are near ceiling. The report should therefore present latency and run-level call behavior as operational contrasts, not claim a clear overall hosted-model capability ranking. The GLM Tool Invocation dimension also remains insufficiently validated and should be interpreted alongside mechanical checks.
+
+Key Figures
+-----------
+
+Figure 1: figures/macro_full_qualitative_scores.png
+Figure 2: figures/macro_full_mechanical_accuracy.png
+
+Key Tables
+----------
+
+Table 1: macro_full_model_table.csv
+Table 2: macro_full_by_type_table.csv
+Table 3: macro_full_coverage_table.csv
+Table 4: macro_full_judge_vs_mechanical.csv

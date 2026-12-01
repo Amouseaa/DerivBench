@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0079",
+  "model": "qwen3:1.7b",
+  "task_prompt": "A trader needs the daily theta of a European put option: S=90.28, K=115.38, T=0.63, r=0.0375, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+  "started_at": "2026-11-11T08:20:23.106033+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "T": 0.63,
+            "option_type": "put",
+            "r": 0.0375,
+            "sigma": 0.25,
+            "S": 90.28,
+            "K": 115.38
+          },
+          "result": 0.0010258912565909847
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The daily theta (time decay) for the European put option is calculated as **0.0010** per day. Theta measures the rate at which an option's price decreases with elapsed time, considering volatility and interest rates. Here, the low theta value indicates the option has a short time to expiration (T=0.63 years) and is relatively volatile (sigma=0.25), leading to minimal time decay. \n\nANSWER: 0.0010",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The daily theta (time decay) for the European put option is calculated as **0.0010** per day. Theta measures the rate at which an option's price decreases with elapsed time, considering volatility and interest rates. Here, the low theta value indicates the option has a short time to expiration (T=0.63 years) and is relatively volatile (sigma=0.25), leading to minimal time decay. \n\nANSWER: 0.0010",
+  "total_turns": 2,
+  "elapsed_seconds": 13.977,
+  "success": true,
+  "parsed_answer": 0.001,
+  "ground_truth": 0.0010258912565909847,
+  "mape_percent": 2.523781777517121,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}

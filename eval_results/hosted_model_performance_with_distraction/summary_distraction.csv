@@ -1,0 +1,7 @@
+Model,Category,N Tasks,Valid Runs,MAPE Mean (%),MAPE Median (%),MAE,Tool Acc (%),Latency (s)
+DeepSeek-V3,European,15,75/75,0.0019,0.0005,0.0001,97.33,4.21
+DeepSeek-V3,American,15,75/75,0.0345,0.0002,0.0026,96.0,4.34
+DeepSeek-V3,Hedging,15,70/75,1.4892,0.0128,0.0,100.0,4.46
+Doubao-2.1-lite,European,15,75/75,0.0015,0.0003,0.0,100.0,13.29
+Doubao-2.1-lite,American,15,75/75,0.0144,0.0002,0.0,100.0,16.63
+Doubao-2.1-lite,Hedging,15,69/75,1.5105,0.0049,0.0,100.0,18.19

@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0083",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Compute the Black-Scholes theta (time decay) of a European put option with S=87.66, K=109.79, T=0.27, r=0.0203, sigma=0.15. Theta is defined as the daily change in option value (annualized theta divided by 365). Report theta rounded to 4 decimal places.",
+  "started_at": "2026-11-11T08:09:49.710757+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 87.66,
+            "K": 109.79,
+            "T": 0.27,
+            "r": 0.0203,
+            "sigma": 0.15,
+            "option_type": "put"
+          },
+          "result": 0.005768645725310488
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes model returns the daily theta directly. This put is deep in-the-money, so the positive carry effect from receiving the strike price at expiry outweighs the usual negative volatility-related time decay. As time passes, the present value of the strike increases because it is discounted over a shorter period, causing the option value to rise slightly each day.\n\nANSWER: 0.0058",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes model returns the daily theta directly. This put is deep in-the-money, so the positive carry effect from receiving the strike price at expiry outweighs the usual negative volatility-related time decay. As time passes, the present value of the strike increases because it is discounted over a shorter period, causing the option value to rise slightly each day.\n\nANSWER: 0.0058",
+  "total_turns": 2,
+  "elapsed_seconds": 26.628,
+  "success": true,
+  "parsed_answer": 0.0058,
+  "ground_truth": 0.005768645725310488,
+  "mape_percent": 0.5435292126181648,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 2
+}

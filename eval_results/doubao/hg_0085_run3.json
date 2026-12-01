@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0085",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "What is the Black-Scholes theta for a European put option with S=110.84, K=97.74, T=0.34, r=0.0232, sigma=0.15? Report the daily theta to 4 decimal places.",
+  "started_at": "2026-11-11T08:10:17.558331+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 110.84,
+            "K": 97.74,
+            "T": 0.34,
+            "r": 0.0232,
+            "sigma": 0.15,
+            "option_type": "put"
+          },
+          "result": -0.0041052544496390205
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes daily theta for this European put option is approximately **-0.0041**, meaning the option loses about 0.0041 in value per calendar day, all else equal.\n\nANSWER: -0.0041",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes daily theta for this European put option is approximately **-0.0041**, meaning the option loses about 0.0041 in value per calendar day, all else equal.\n\nANSWER: -0.0041",
+  "total_turns": 2,
+  "elapsed_seconds": 7.304,
+  "success": true,
+  "parsed_answer": -0.0041,
+  "ground_truth": -0.0041052544496390205,
+  "mape_percent": 0.12799327553209683,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 3
+}

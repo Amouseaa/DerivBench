@@ -1,0 +1,26 @@
+{
+  "task_id": "hg_0004",
+  "model": "qwen3:1.7b",
+  "task_prompt": "Compute the Black-Scholes delta of a European call option with S=117.59, K=117.07, T=0.74, r=0.011, sigma=0.35. Report the delta rounded to 4 decimal places.",
+  "started_at": "2026-11-10T15:13:01.892246+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "",
+  "total_turns": 1,
+  "elapsed_seconds": 18.223,
+  "success": true,
+  "parsed_answer": null,
+  "ground_truth": 0.5762450915182601,
+  "mape_percent": null,
+  "category": "hedging",
+  "subcategory": "delta",
+  "expected_tool": "bs_delta",
+  "used_tools": [],
+  "tool_correct": null,
+  "run_index": 0
+}

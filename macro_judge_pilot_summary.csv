@@ -1,0 +1,4 @@
+﻿Dimension,N_Cases,Exact_Agreement_N,Exact_Agreement_Pct,Mean_Absolute_Difference,Linear_Weighted_Cohen_Kappa
+economic_reasoning,20,16,80.0,0.25,0.816
+tool_invocation,20,11,55.0,0.5,0.609
+risk_communication,20,16,80.0,0.2,0.855

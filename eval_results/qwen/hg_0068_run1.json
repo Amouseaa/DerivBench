@@ -1,0 +1,26 @@
+{
+  "task_id": "hg_0068",
+  "model": "qwen3:1.7b",
+  "task_prompt": "Compute the Black-Scholes vega of an option with S=90.91, K=91.44, T=0.84, r=0.0107, sigma=0.15. Report vega rounded to 4 decimal places.",
+  "started_at": "2026-11-10T19:55:19.204544+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "",
+  "total_turns": 1,
+  "elapsed_seconds": 18.668,
+  "success": true,
+  "parsed_answer": null,
+  "ground_truth": 33.100159631494975,
+  "mape_percent": null,
+  "category": "hedging",
+  "subcategory": "vega",
+  "expected_tool": "bs_vega",
+  "used_tools": [],
+  "tool_correct": null,
+  "run_index": 1
+}

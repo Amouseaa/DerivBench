@@ -1,0 +1,45 @@
+{
+  "task_id": "hg_0056",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Compute the Black-Scholes vega of an option with S=90.67, K=84.3, T=0.81, r=0.0437, sigma=0.35. Report vega rounded to 4 decimal places.",
+  "started_at": "2026-11-10T13:09:23.553181+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_vega",
+          "arguments": {
+            "S": 90.67,
+            "K": 84.3,
+            "T": 0.81,
+            "r": 0.0437,
+            "sigma": 0.35
+          },
+          "result": 28.713421901880828
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes vega measures the option’s price sensitivity to a one-unit change in implied volatility. Using the provided stock price, strike, time to expiry, risk-free rate, and volatility, the calculated vega is 28.7134.\n\nANSWER: 28.7134",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes vega measures the option’s price sensitivity to a one-unit change in implied volatility. Using the provided stock price, strike, time to expiry, risk-free rate, and volatility, the calculated vega is 28.7134.\n\nANSWER: 28.7134",
+  "total_turns": 2,
+  "elapsed_seconds": 11.783,
+  "success": true,
+  "parsed_answer": 28.7134,
+  "ground_truth": 28.713421901880828,
+  "mape_percent": 7.627750152145168e-05,
+  "category": "hedging",
+  "subcategory": "vega",
+  "expected_tool": "bs_vega",
+  "used_tools": [
+    "bs_vega"
+  ],
+  "tool_correct": true,
+  "run_index": 2
+}

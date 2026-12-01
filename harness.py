@@ -125,6 +125,45 @@ TOOL_SCHEMAS = [
             },
         },
     },
+    #added：
+        {
+        "type": "function",
+        "function": {
+            "name": "bs_vega",
+            "description": "Compute Black-Scholes vega.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "S": {"type": "number"},
+                    "K": {"type": "number"},
+                    "T": {"type": "number"},
+                    "r": {"type": "number"},
+                    "sigma": {"type": "number"},
+                },
+                "required": ["S", "K", "T", "r", "sigma"],
+            },
+        },
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "bs_theta",
+            "description": "Compute Black-Scholes theta (time decay)."
+            "The return value is the DAILY theta (per calendar day).", #new addition
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "S": {"type": "number"},
+                    "K": {"type": "number"},
+                    "T": {"type": "number"},
+                    "r": {"type": "number"},
+                    "sigma": {"type": "number"},
+                    "option_type": {"type": "string", "enum": ["call", "put"]},
+                },
+                "required": ["S", "K", "T", "r", "sigma", "option_type"],
+            },
+        },
+    },
 ]
 
 # ============================================================
@@ -171,22 +210,24 @@ def execute_tool(name: str, arguments: dict) -> Any:
 # ============================================================
 # ③ Harness 主类
 # ============================================================
-DEFAULT_SYSTEM_PROMPT = """You are a quantitative finance assistant with access to a fixed set of tools.
+DEFAULT_SYSTEM_PROMPT = """You are a Chief Macro Strategist and Risk Manager at a global investment bank.
+Your job is to execute precise calculations and provide macroeconomic interpretations to institutional clients.
 
 Rules:
 1. You may call tools to compute prices, Greeks, or volatility.
-2. You must call at least one tool before giving a final answer, unless the task explicitly does not require computation.
-3. On each turn, either call a tool OR provide a final answer (never both).
-4. If a tool returns an ERROR, read the message carefully and retry with corrected arguments.
+2. You must call at least one tool before giving a final answer.
+3. On each turn, either call a tool OR provide a final answer.
+4. If a tool returns an ERROR, correct your arguments and retry.
 5. After at most 3 tool-call turns, you MUST provide a final answer.
-6. Final answers must be a single number or a clearly stated value.
-7. On your final answer turn, end your response with a line in this exact format:
+6. **CRITICAL: When the prompt asks for Qualitative Analysis, you MUST explain the MACROECONOMIC transmission mechanism.** Discuss factors like central bank policy paths, market liquidity, risk premiums, or macroeconomic growth expectations. Do NOT focus purely on option Greeks or mathematical convexity. You MUST provide a detailed, professional financial explanation in plain English.
+7. On your final turn, output your full qualitative analysis first, and end with exactly this format:
    ANSWER: <numeric_value>
-   Example:
-   ANSWER: 5.5760
-   This line must contain only the numeric value, no units and no explanation.
-8. IMPORTANT for structured outputs: Some tools (like simulate_dynamic_hedging) return a JSON object with multiple fields. Read the field names carefully to extract the exact value requested by the prompt (e.g., if the prompt asks for "residual P&L standard deviation", extract the value of 'pnl_std').
 
+Example output for a macro shock:
+"The rate hike increases the discount rate applied to the strike price, decreasing the present value of the strike and therefore lowering the call option's value. However, the forward price also drops. Net impact is negative. The option holder should reduce directional exposure.
+ANSWER: -1.2345"
+
+(Do NOT copy any example numbers. Calculate the answer based on the tool output.)
 Always reason briefly about which tool to use before calling it."""
 
 
@@ -197,7 +238,7 @@ class AgentHarness:
         api_key: str,
         base_url: str,
         system_prompt: str = DEFAULT_SYSTEM_PROMPT,
-        max_turns: int = 3,
+        max_turns: int = 4,
         temperature: float = 0.3,
     ):
         self.model = model
@@ -232,7 +273,7 @@ class AgentHarness:
                 messages.append({
                     "role": "user",
                     "content": "You have reached the maximum number of tool-call turns. "
-                               "Provide your final answer NOW, without calling any tool.",
+                               "Provide your MACRO ANALYSIS text NOW, and then end with 'ANSWER: <value>'."
                 })
 
             try:
@@ -242,6 +283,7 @@ class AgentHarness:
                     tools=TOOL_SCHEMAS,
                     tool_choice="none" if force_final else "auto",
                     temperature=self.temperature,
+                    max_tokens=1024,  # 👈 加上这一行！强制模型最多只说 1024 个 token
                 )
             except Exception as e:
                 transcript["turns"].append({

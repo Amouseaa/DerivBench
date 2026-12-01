@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0081",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Compute the Black-Scholes theta (time decay) of a European put option with S=119.09, K=98.16, T=0.32, r=0.0344, sigma=0.15. Theta is defined as the daily change in option value (annualized theta divided by 365). Report theta rounded to 4 decimal places.",
+  "started_at": "2026-11-11T08:09:19.492150+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "I'll use the Black-Scholes theta function directly, as it returns the daily theta (per calendar day), which matches the requested definition.\n",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 119.09,
+            "K": 98.16,
+            "T": 0.32,
+            "r": 0.0344,
+            "sigma": 0.15,
+            "option_type": "put"
+          },
+          "result": -0.000775689439943232
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The theta returned is -0.0007757 per calendar day. Rounded to 4 decimal places, this is -0.0008.\n\n**Interpretation:** This put option is deep out-of-the-money (spot 119.09 vs. strike 98.16), so its time value is small and its time decay is correspondingly modest. The negative theta means the option bleeds value each calendar day as expiry approaches — roughly 0.0008 per day. From a macro standpoint, with implied volatility at only 15% and the put far below the forward, the market is pricing little downside risk over the 0.32-year horizon; holders of this put are paying a small daily carry to maintain downside protection, while sellers (e.g., covered put writers or risk-premium harvest strategies) collect this decay. If macro conditions deteriorate — e.g., growth expectations weaken or the Fed pivots to a more dovish path than priced — implied volatility would rise and the put's vega would dominate this small negative theta, making the position profitable despite the daily time bleed.\n\nANSWER: -0.0008",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The theta returned is -0.0007757 per calendar day. Rounded to 4 decimal places, this is -0.0008.\n\n**Interpretation:** This put option is deep out-of-the-money (spot 119.09 vs. strike 98.16), so its time value is small and its time decay is correspondingly modest. The negative theta means the option bleeds value each calendar day as expiry approaches — roughly 0.0008 per day. From a macro standpoint, with implied volatility at only 15% and the put far below the forward, the market is pricing little downside risk over the 0.32-year horizon; holders of this put are paying a small daily carry to maintain downside protection, while sellers (e.g., covered put writers or risk-premium harvest strategies) collect this decay. If macro conditions deteriorate — e.g., growth expectations weaken or the Fed pivots to a more dovish path than priced — implied volatility would rise and the put's vega would dominate this small negative theta, making the position profitable despite the daily time bleed.\n\nANSWER: -0.0008",
+  "total_turns": 2,
+  "elapsed_seconds": 17.047,
+  "success": true,
+  "parsed_answer": -0.0008,
+  "ground_truth": -0.000775689439943232,
+  "mape_percent": 3.1340584008140144,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 2
+}

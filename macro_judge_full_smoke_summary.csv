@@ -1,0 +1,2 @@
+﻿Model,Difficulty,Subcategory,N_Scored_Runs,Mean_Economic_Reasoning,Median_Economic_Reasoning,Mean_Tool_Invocation,Median_Tool_Invocation,Mean_Risk_Communication,Median_Risk_Communication,Tool_Name_Correct_Rate,Argument_Correct_Rate,Final_Answer_Correct_Rate
+DeepSeek-V3,semi_explicit,rate,10,2.6,3.0,2.6,3.0,2.8,3.0,100.0,80.0,80.0

@@ -1,0 +1,26 @@
+{
+  "task_id": "hg_0085",
+  "model": "qwen3:1.7b",
+  "task_prompt": "What is the Black-Scholes theta for a European put option with S=110.84, K=97.74, T=0.34, r=0.0232, sigma=0.15? Report the daily theta to 4 decimal places.",
+  "started_at": "2026-11-11T08:27:45.859563+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "",
+  "total_turns": 1,
+  "elapsed_seconds": 28.566,
+  "success": true,
+  "parsed_answer": null,
+  "ground_truth": -0.0041052544496390205,
+  "mape_percent": null,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [],
+  "tool_correct": null,
+  "run_index": 0
+}

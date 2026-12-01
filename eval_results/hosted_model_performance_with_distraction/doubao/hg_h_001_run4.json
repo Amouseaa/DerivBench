@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_h_001",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "A trader wants to construct a delta-neutral hedge for ONE European call option (S=94.02, K=115.9, T=0.45, r=0.0424, sigma=0.2737). How many shares of the underlying must be held per one call option to neutralize delta? (Positive = long, negative = short.) Report the hedge ratio to 4 decimal places.",
+  "started_at": "2026-11-11T10:29:06.005166+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "name": "bs_delta",
+          "arguments": {
+            "S": 94.02,
+            "K": 115.9,
+            "T": 0.45,
+            "r": 0.0424,
+            "sigma": 0.2737,
+            "option_type": "call"
+          },
+          "result": 0.17263583022159273
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "A long European call has a positive delta of approximately 0.17264, meaning its value increases by about $0.1726 for every $1.00 increase in the underlying price. To neutralize this directional exposure, the trader must offset the option’s delta with an equivalent short position in the underlying stock. Because each share has a delta of 1, the required hedge is short 0.1726 shares per call option.\n\nANSWER: -0.1726",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "A long European call has a positive delta of approximately 0.17264, meaning its value increases by about $0.1726 for every $1.00 increase in the underlying price. To neutralize this directional exposure, the trader must offset the option’s delta with an equivalent short position in the underlying stock. Because each share has a delta of 1, the required hedge is short 0.1726 shares per call option.\n\nANSWER: -0.1726",
+  "total_turns": 2,
+  "elapsed_seconds": 17.73,
+  "success": true,
+  "parsed_answer": -0.1726,
+  "ground_truth": 0.17263583022159273,
+  "mape_percent": 199.97924519982513,
+  "category": "hedging",
+  "subcategory": "delta_hard",
+  "expected_tool": "bs_delta",
+  "used_tools": [
+    "bs_delta"
+  ],
+  "tool_correct": true,
+  "run_index": 4
+}

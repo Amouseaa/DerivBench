@@ -1,0 +1,26 @@
+{
+  "task_id": "hg_0011",
+  "model": "qwen3:1.7b",
+  "task_prompt": "A trader needs the delta of a European put option: S=116.5, K=93.31, T=0.81, r=0.0553, sigma=0.15. Give the delta to 4 decimal places.",
+  "started_at": "2026-11-10T15:43:35.725265+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "",
+  "total_turns": 1,
+  "elapsed_seconds": 18.258,
+  "success": true,
+  "parsed_answer": null,
+  "ground_truth": -0.02050258625086454,
+  "mape_percent": null,
+  "category": "hedging",
+  "subcategory": "delta",
+  "expected_tool": "bs_delta",
+  "used_tools": [],
+  "tool_correct": null,
+  "run_index": 0
+}

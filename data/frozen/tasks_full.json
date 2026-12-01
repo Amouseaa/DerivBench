@@ -1,0 +1,4642 @@
+[
+  {
+    "task_id": "eu_0001",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=110.96, K=97.56, T=0.87, r=0.0449, sigma=0.1735. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 110.96,
+      "K": 97.56,
+      "T": 0.87,
+      "r": 0.0449,
+      "sigma": 0.1735,
+      "option_type": "call"
+    },
+    "ground_truth_value": 18.417087569271516,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0002",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European put option where S=119.02, K=110.45, T=0.81, r=0.0164, sigma=0.2626? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 119.02,
+      "K": 110.45,
+      "T": 0.81,
+      "r": 0.0164,
+      "sigma": 0.2626,
+      "option_type": "put"
+    },
+    "ground_truth_value": 6.4416119938519785,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0003",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European call option where S=94.83, K=117.07, T=0.68, r=0.0511, sigma=0.2609? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 94.83,
+      "K": 117.07,
+      "T": 0.68,
+      "r": 0.0511,
+      "sigma": 0.2609,
+      "option_type": "call"
+    },
+    "ground_truth_value": 2.586228248974951,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0004",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=89.09, K=102.18, T=0.16, r=0.0514, sigma=0.3079. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 89.09,
+      "K": 102.18,
+      "T": 0.16,
+      "r": 0.0514,
+      "sigma": 0.3079,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.8909046487607366,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0005",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=110.32, K=94.18, T=0.97, r=0.0547, sigma=0.3446. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 110.32,
+      "K": 94.18,
+      "T": 0.97,
+      "r": 0.0547,
+      "sigma": 0.3446,
+      "option_type": "call"
+    },
+    "ground_truth_value": 26.442341876670206,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0006",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European put option with S=87.79, K=98.67, T=0.14, r=0.0177, sigma=0.3208. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 87.79,
+      "K": 98.67,
+      "T": 0.14,
+      "r": 0.0177,
+      "sigma": 0.3208,
+      "option_type": "put"
+    },
+    "ground_truth_value": 11.651057683350544,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0007",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=109.79, K=118.7, T=0.39, r=0.0285, sigma=0.2674. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 109.79,
+      "K": 118.7,
+      "T": 0.39,
+      "r": 0.0285,
+      "sigma": 0.2674,
+      "option_type": "call"
+    },
+    "ground_truth_value": 4.3566871071055715,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0008",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European call option where S=87.58, K=85.2, T=0.53, r=0.0213, sigma=0.3175? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 87.58,
+      "K": 85.2,
+      "T": 0.53,
+      "r": 0.0213,
+      "sigma": 0.3175,
+      "option_type": "call"
+    },
+    "ground_truth_value": 9.683604957161485,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0009",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=97.49, K=113.31, T=0.73, r=0.0256, sigma=0.3581. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 97.49,
+      "K": 113.31,
+      "T": 0.73,
+      "r": 0.0256,
+      "sigma": 0.3581,
+      "option_type": "call"
+    },
+    "ground_truth_value": 6.97294177162647,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0010",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=112.19, K=95.5, T=0.36, r=0.0441, sigma=0.1849. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 112.19,
+      "K": 95.5,
+      "T": 0.36,
+      "r": 0.0441,
+      "sigma": 0.1849,
+      "option_type": "call"
+    },
+    "ground_truth_value": 18.46183669356988,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0011",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European put option where S=88, K=80.29, T=0.81, r=0.0432, sigma=0.3263? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 88.0,
+      "K": 80.29,
+      "T": 0.81,
+      "r": 0.0432,
+      "sigma": 0.3263,
+      "option_type": "put"
+    },
+    "ground_truth_value": 5.303766977694348,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0012",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=111.23, K=98.36, T=0.61, r=0.017, sigma=0.1786. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 111.23,
+      "K": 98.36,
+      "T": 0.61,
+      "r": 0.017,
+      "sigma": 0.1786,
+      "option_type": "put"
+    },
+    "ground_truth_value": 1.3124054846154714,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0013",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European put option with S=106.74, K=98.84, T=0.61, r=0.0482, sigma=0.3087. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 106.74,
+      "K": 98.84,
+      "T": 0.61,
+      "r": 0.0482,
+      "sigma": 0.3087,
+      "option_type": "put"
+    },
+    "ground_truth_value": 5.268353731945723,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0014",
+    "category": "european",
+    "prompt": "Please calculate the Black-Scholes price of a European call option. Inputs: S=102.14, K=102.37, T=0.37, r=0.0115, sigma=0.2592. Provide the answer rounded to 4 decimals.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 102.14,
+      "K": 102.37,
+      "T": 0.37,
+      "r": 0.0115,
+      "sigma": 0.2592,
+      "option_type": "call"
+    },
+    "ground_truth_value": 6.514305469870891,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0015",
+    "category": "european",
+    "prompt": "A European put option has the following parameters: S=88.58, K=96.34, T=0.87, r=0.0217, sigma=0.1646. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 88.58,
+      "K": 96.34,
+      "T": 0.87,
+      "r": 0.0217,
+      "sigma": 0.1646,
+      "option_type": "put"
+    },
+    "ground_truth_value": 9.076559744088222,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0016",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European call option where S=91.26, K=91.74, T=0.7, r=0.0379, sigma=0.346? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 91.26,
+      "K": 91.74,
+      "T": 0.7,
+      "r": 0.0379,
+      "sigma": 0.346,
+      "option_type": "call"
+    },
+    "ground_truth_value": 11.380929468069162,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0017",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European put option with S=106.57, K=96.26, T=0.83, r=0.0183, sigma=0.1557. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 106.57,
+      "K": 96.26,
+      "T": 0.83,
+      "r": 0.0183,
+      "sigma": 0.1557,
+      "option_type": "put"
+    },
+    "ground_truth_value": 1.6390691007050755,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0018",
+    "category": "european",
+    "prompt": "Please calculate the Black-Scholes price of a European call option. Inputs: S=83.6, K=108.89, T=0.52, r=0.0181, sigma=0.2753. Provide the answer rounded to 4 decimals.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 83.6,
+      "K": 108.89,
+      "T": 0.52,
+      "r": 0.0181,
+      "sigma": 0.2753,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.8850891794814775,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0019",
+    "category": "european",
+    "prompt": "A European call option has the following parameters: S=86.09, K=107.85, T=0.5, r=0.0291, sigma=0.2254. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 86.09,
+      "K": 107.85,
+      "T": 0.5,
+      "r": 0.0291,
+      "sigma": 0.2254,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.6599864184831503,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0020",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=105.21, K=94.47, T=0.18, r=0.0159, sigma=0.3905. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 105.21,
+      "K": 94.47,
+      "T": 0.18,
+      "r": 0.0159,
+      "sigma": 0.3905,
+      "option_type": "put"
+    },
+    "ground_truth_value": 2.4855226824587966,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0021",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European put option with S=116.34, K=107.99, T=0.34, r=0.0585, sigma=0.3447. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 116.34,
+      "K": 107.99,
+      "T": 0.34,
+      "r": 0.0585,
+      "sigma": 0.3447,
+      "option_type": "put"
+    },
+    "ground_truth_value": 4.613833792656244,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0022",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=108.68, K=97.97, T=0.35, r=0.0148, sigma=0.3757. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 108.68,
+      "K": 97.97,
+      "T": 0.35,
+      "r": 0.0148,
+      "sigma": 0.3757,
+      "option_type": "put"
+    },
+    "ground_truth_value": 4.5808304036499905,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0023",
+    "category": "european",
+    "prompt": "Please calculate the Black-Scholes price of a European call option. Inputs: S=98.23, K=88.09, T=0.38, r=0.039, sigma=0.1942. Provide the answer rounded to 4 decimals.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 98.23,
+      "K": 88.09,
+      "T": 0.38,
+      "r": 0.039,
+      "sigma": 0.1942,
+      "option_type": "call"
+    },
+    "ground_truth_value": 12.297869472824956,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0024",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=114.26, K=110.34, T=0.75, r=0.0316, sigma=0.3068. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 114.26,
+      "K": 110.34,
+      "T": 0.75,
+      "r": 0.0316,
+      "sigma": 0.3068,
+      "option_type": "call"
+    },
+    "ground_truth_value": 15.266722052637327,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0025",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=103.36, K=105.99, T=0.18, r=0.0308, sigma=0.1604. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 103.36,
+      "K": 105.99,
+      "T": 0.18,
+      "r": 0.0308,
+      "sigma": 0.1604,
+      "option_type": "put"
+    },
+    "ground_truth_value": 3.971763843776749,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0026",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=99.76, K=93.19, T=0.23, r=0.0152, sigma=0.2969. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 99.76,
+      "K": 93.19,
+      "T": 0.23,
+      "r": 0.0152,
+      "sigma": 0.2969,
+      "option_type": "put"
+    },
+    "ground_truth_value": 2.694592965991774,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0027",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=86.82, K=117, T=0.62, r=0.0273, sigma=0.2977. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 86.82,
+      "K": 117.0,
+      "T": 0.62,
+      "r": 0.0273,
+      "sigma": 0.2977,
+      "option_type": "call"
+    },
+    "ground_truth_value": 1.3068289697366566,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0028",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European call option where S=80.91, K=118.34, T=0.53, r=0.0491, sigma=0.1707? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 80.91,
+      "K": 118.34,
+      "T": 0.53,
+      "r": 0.0491,
+      "sigma": 0.1707,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.007696620928256154,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0029",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European put option with S=99.47, K=99.63, T=0.94, r=0.0386, sigma=0.2684. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 99.47,
+      "K": 99.63,
+      "T": 0.94,
+      "r": 0.0386,
+      "sigma": 0.2684,
+      "option_type": "put"
+    },
+    "ground_truth_value": 8.51598289100459,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0030",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=90.68, K=93.26, T=0.57, r=0.0319, sigma=0.1554. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 90.68,
+      "K": 93.26,
+      "T": 0.57,
+      "r": 0.0319,
+      "sigma": 0.1554,
+      "option_type": "call"
+    },
+    "ground_truth_value": 3.828220325249724,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0031",
+    "category": "european",
+    "prompt": "A European put option has the following parameters: S=113.05, K=115.85, T=0.23, r=0.0377, sigma=0.1771. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 113.05,
+      "K": 115.85,
+      "T": 0.23,
+      "r": 0.0377,
+      "sigma": 0.1771,
+      "option_type": "put"
+    },
+    "ground_truth_value": 4.826315268505496,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0032",
+    "category": "european",
+    "prompt": "A European put option has the following parameters: S=106.89, K=91.25, T=0.69, r=0.0463, sigma=0.3422. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 106.89,
+      "K": 91.25,
+      "T": 0.69,
+      "r": 0.0463,
+      "sigma": 0.3422,
+      "option_type": "put"
+    },
+    "ground_truth_value": 4.136092760402995,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0033",
+    "category": "european",
+    "prompt": "A European call option has the following parameters: S=84.31, K=116.64, T=0.31, r=0.0119, sigma=0.2887. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 84.31,
+      "K": 116.64,
+      "T": 0.31,
+      "r": 0.0119,
+      "sigma": 0.2887,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.13605897218523122,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0034",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European put option where S=94.84, K=113.19, T=0.83, r=0.0259, sigma=0.3882? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 94.84,
+      "K": 113.19,
+      "T": 0.83,
+      "r": 0.0259,
+      "sigma": 0.3882,
+      "option_type": "put"
+    },
+    "ground_truth_value": 23.75514287953748,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0035",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European put option with S=91.64, K=100.6, T=0.33, r=0.0568, sigma=0.1912. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 91.64,
+      "K": 100.6,
+      "T": 0.33,
+      "r": 0.0568,
+      "sigma": 0.1912,
+      "option_type": "put"
+    },
+    "ground_truth_value": 8.638070666922971,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0036",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=81.8, K=97.4, T=0.99, r=0.0546, sigma=0.3372. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 81.8,
+      "K": 97.4,
+      "T": 0.99,
+      "r": 0.0546,
+      "sigma": 0.3372,
+      "option_type": "call"
+    },
+    "ground_truth_value": 7.089860578110219,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0037",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European call option where S=115.63, K=115.74, T=0.57, r=0.0258, sigma=0.343? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 115.63,
+      "K": 115.74,
+      "T": 0.57,
+      "r": 0.0258,
+      "sigma": 0.343,
+      "option_type": "call"
+    },
+    "ground_truth_value": 12.63745457753052,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0038",
+    "category": "european",
+    "prompt": "Please calculate the Black-Scholes price of a European put option. Inputs: S=106.47, K=94.95, T=0.19, r=0.0473, sigma=0.2156. Provide the answer rounded to 4 decimals.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 106.47,
+      "K": 94.95,
+      "T": 0.19,
+      "r": 0.0473,
+      "sigma": 0.2156,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.4152347298791632,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0039",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=117.47, K=89.64, T=0.21, r=0.0516, sigma=0.1883. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 117.47,
+      "K": 89.64,
+      "T": 0.21,
+      "r": 0.0516,
+      "sigma": 0.1883,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.0013077545245041289,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0040",
+    "category": "european",
+    "prompt": "A European call option has the following parameters: S=87.17, K=103.98, T=0.89, r=0.0198, sigma=0.2276. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 87.17,
+      "K": 103.98,
+      "T": 0.89,
+      "r": 0.0198,
+      "sigma": 0.2276,
+      "option_type": "call"
+    },
+    "ground_truth_value": 2.6988620162648793,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0041",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European call option where S=111.1, K=118.87, T=0.55, r=0.0172, sigma=0.1535? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 111.1,
+      "K": 118.87,
+      "T": 0.55,
+      "r": 0.0172,
+      "sigma": 0.1535,
+      "option_type": "call"
+    },
+    "ground_truth_value": 2.530506132588684,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0042",
+    "category": "european",
+    "prompt": "A European call option has the following parameters: S=89.19, K=85.27, T=0.71, r=0.0161, sigma=0.2766. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 89.19,
+      "K": 85.27,
+      "T": 0.71,
+      "r": 0.0161,
+      "sigma": 0.2766,
+      "option_type": "call"
+    },
+    "ground_truth_value": 10.725148700598716,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0043",
+    "category": "european",
+    "prompt": "A European put option has the following parameters: S=107.77, K=103.24, T=0.28, r=0.0502, sigma=0.3289. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 107.77,
+      "K": 103.24,
+      "T": 0.28,
+      "r": 0.0502,
+      "sigma": 0.3289,
+      "option_type": "put"
+    },
+    "ground_truth_value": 4.665759040243707,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0044",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European call option where S=109.56, K=85.24, T=0.21, r=0.0564, sigma=0.2494? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 109.56,
+      "K": 85.24,
+      "T": 0.21,
+      "r": 0.0564,
+      "sigma": 0.2494,
+      "option_type": "call"
+    },
+    "ground_truth_value": 25.363796927071647,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0045",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European put option where S=92.04, K=99.54, T=0.7, r=0.0578, sigma=0.2216? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 92.04,
+      "K": 99.54,
+      "T": 0.7,
+      "r": 0.0578,
+      "sigma": 0.2216,
+      "option_type": "put"
+    },
+    "ground_truth_value": 8.849412235281633,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0046",
+    "category": "european",
+    "prompt": "Please calculate the Black-Scholes price of a European put option. Inputs: S=116.99, K=80.99, T=0.6, r=0.0417, sigma=0.1765. Provide the answer rounded to 4 decimals.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 116.99,
+      "K": 80.99,
+      "T": 0.6,
+      "r": 0.0417,
+      "sigma": 0.1765,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.007795270578422414,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0047",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European put option where S=85.61, K=96.76, T=0.97, r=0.0398, sigma=0.3833? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 85.61,
+      "K": 96.76,
+      "T": 0.97,
+      "r": 0.0398,
+      "sigma": 0.3833,
+      "option_type": "put"
+    },
+    "ground_truth_value": 17.444521799632945,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0048",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European put option where S=112.17, K=98.7, T=0.81, r=0.0109, sigma=0.1773? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 112.17,
+      "K": 98.7,
+      "T": 0.81,
+      "r": 0.0109,
+      "sigma": 0.1773,
+      "option_type": "put"
+    },
+    "ground_truth_value": 1.8116174072100009,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0049",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=113.18, K=111.87, T=0.31, r=0.0365, sigma=0.3015. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 113.18,
+      "K": 111.87,
+      "T": 0.31,
+      "r": 0.0365,
+      "sigma": 0.3015,
+      "option_type": "call"
+    },
+    "ground_truth_value": 8.838879625006037,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0050",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=114.71, K=104.12, T=0.47, r=0.0287, sigma=0.2565. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 114.71,
+      "K": 104.12,
+      "T": 0.47,
+      "r": 0.0287,
+      "sigma": 0.2565,
+      "option_type": "put"
+    },
+    "ground_truth_value": 3.071446380282797,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0051",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=106.08, K=114.7, T=0.51, r=0.0224, sigma=0.2092. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 106.08,
+      "K": 114.7,
+      "T": 0.51,
+      "r": 0.0224,
+      "sigma": 0.2092,
+      "option_type": "put"
+    },
+    "ground_truth_value": 10.832256057571655,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0052",
+    "category": "european",
+    "prompt": "A European put option has the following parameters: S=109.84, K=112.66, T=0.19, r=0.0133, sigma=0.2986. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 109.84,
+      "K": 112.66,
+      "T": 0.19,
+      "r": 0.0133,
+      "sigma": 0.2986,
+      "option_type": "put"
+    },
+    "ground_truth_value": 7.121315380096448,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0053",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European call option where S=85.85, K=112.99, T=0.38, r=0.0172, sigma=0.3802? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 85.85,
+      "K": 112.99,
+      "T": 0.38,
+      "r": 0.0172,
+      "sigma": 0.3802,
+      "option_type": "call"
+    },
+    "ground_truth_value": 1.4391355166316906,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0054",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European put option with S=86.62, K=91.39, T=0.24, r=0.0158, sigma=0.1553. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 86.62,
+      "K": 91.39,
+      "T": 0.24,
+      "r": 0.0158,
+      "sigma": 0.1553,
+      "option_type": "put"
+    },
+    "ground_truth_value": 5.465206548763064,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0055",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=82.22, K=86.99, T=0.15, r=0.0396, sigma=0.3202. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 82.22,
+      "K": 86.99,
+      "T": 0.15,
+      "r": 0.0396,
+      "sigma": 0.3202,
+      "option_type": "call"
+    },
+    "ground_truth_value": 2.3828661307459384,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0056",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European call option where S=95.75, K=92.72, T=0.55, r=0.0538, sigma=0.3628? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 95.75,
+      "K": 92.72,
+      "T": 0.55,
+      "r": 0.0538,
+      "sigma": 0.3628,
+      "option_type": "call"
+    },
+    "ground_truth_value": 13.065665515209147,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0057",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=81.74, K=87.26, T=0.31, r=0.0225, sigma=0.2928. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 81.74,
+      "K": 87.26,
+      "T": 0.31,
+      "r": 0.0225,
+      "sigma": 0.2928,
+      "option_type": "put"
+    },
+    "ground_truth_value": 8.272666974240664,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0058",
+    "category": "european",
+    "prompt": "Please calculate the Black-Scholes price of a European call option. Inputs: S=96.65, K=81.97, T=0.44, r=0.0362, sigma=0.1754. Provide the answer rounded to 4 decimals.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 96.65,
+      "K": 81.97,
+      "T": 0.44,
+      "r": 0.0362,
+      "sigma": 0.1754,
+      "option_type": "call"
+    },
+    "ground_truth_value": 16.241563874174275,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0059",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=113.34, K=82.08, T=0.93, r=0.015, sigma=0.3609. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 113.34,
+      "K": 82.08,
+      "T": 0.93,
+      "r": 0.015,
+      "sigma": 0.3609,
+      "option_type": "put"
+    },
+    "ground_truth_value": 2.92691574472739,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0060",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=116.11, K=119.18, T=0.82, r=0.049, sigma=0.3106. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 116.11,
+      "K": 119.18,
+      "T": 0.82,
+      "r": 0.049,
+      "sigma": 0.3106,
+      "option_type": "put"
+    },
+    "ground_truth_value": 12.098888991698168,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0061",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=111.16, K=85.38, T=0.58, r=0.0357, sigma=0.3644. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 111.16,
+      "K": 85.38,
+      "T": 0.58,
+      "r": 0.0357,
+      "sigma": 0.3644,
+      "option_type": "put"
+    },
+    "ground_truth_value": 2.1105754546019337,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0062",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=98.51, K=95.4, T=0.68, r=0.0233, sigma=0.1849. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 98.51,
+      "K": 95.4,
+      "T": 0.68,
+      "r": 0.0233,
+      "sigma": 0.1849,
+      "option_type": "call"
+    },
+    "ground_truth_value": 8.43688170008572,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0063",
+    "category": "european",
+    "prompt": "A European put option has the following parameters: S=99.12, K=96.68, T=0.31, r=0.0284, sigma=0.2416. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 99.12,
+      "K": 96.68,
+      "T": 0.31,
+      "r": 0.0284,
+      "sigma": 0.2416,
+      "option_type": "put"
+    },
+    "ground_truth_value": 3.7465585049552317,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0064",
+    "category": "european",
+    "prompt": "A European call option has the following parameters: S=93.1, K=95.18, T=0.72, r=0.0248, sigma=0.3872. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 93.1,
+      "K": 95.18,
+      "T": 0.72,
+      "r": 0.0248,
+      "sigma": 0.3872,
+      "option_type": "call"
+    },
+    "ground_truth_value": 11.977224964402971,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0065",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European put option where S=116.65, K=99.24, T=0.4, r=0.0368, sigma=0.3621? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 116.65,
+      "K": 99.24,
+      "T": 0.4,
+      "r": 0.0368,
+      "sigma": 0.3621,
+      "option_type": "put"
+    },
+    "ground_truth_value": 3.0866587218515917,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0066",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European put option with S=106.1, K=112.18, T=0.58, r=0.0416, sigma=0.222. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 106.1,
+      "K": 112.18,
+      "T": 0.58,
+      "r": 0.0416,
+      "sigma": 0.222,
+      "option_type": "put"
+    },
+    "ground_truth_value": 9.091554484920245,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0067",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=109.4, K=88.1, T=0.73, r=0.053, sigma=0.183. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 109.4,
+      "K": 88.1,
+      "T": 0.73,
+      "r": 0.053,
+      "sigma": 0.183,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.32335496128089947,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0068",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=104.58, K=83.8, T=0.75, r=0.0142, sigma=0.384. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 104.58,
+      "K": 83.8,
+      "T": 0.75,
+      "r": 0.0142,
+      "sigma": 0.384,
+      "option_type": "call"
+    },
+    "ground_truth_value": 26.071706333412052,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0069",
+    "category": "european",
+    "prompt": "A European call option has the following parameters: S=85.5, K=118.36, T=0.82, r=0.0397, sigma=0.3457. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 85.5,
+      "K": 118.36,
+      "T": 0.82,
+      "r": 0.0397,
+      "sigma": 0.3457,
+      "option_type": "call"
+    },
+    "ground_truth_value": 2.8955890293384883,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0070",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European call option where S=111.8, K=117.84, T=0.33, r=0.0395, sigma=0.1738? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 111.8,
+      "K": 117.84,
+      "T": 0.33,
+      "r": 0.0395,
+      "sigma": 0.1738,
+      "option_type": "call"
+    },
+    "ground_truth_value": 2.636013596946782,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0071",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European put option where S=104.65, K=86.85, T=0.61, r=0.0386, sigma=0.2665? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 104.65,
+      "K": 86.85,
+      "T": 0.61,
+      "r": 0.0386,
+      "sigma": 0.2665,
+      "option_type": "put"
+    },
+    "ground_truth_value": 1.6010399175293326,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0072",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=100.91, K=110.56, T=0.82, r=0.0346, sigma=0.2999. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 100.91,
+      "K": 110.56,
+      "T": 0.82,
+      "r": 0.0346,
+      "sigma": 0.2999,
+      "option_type": "call"
+    },
+    "ground_truth_value": 8.273769622547931,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0073",
+    "category": "european",
+    "prompt": "Please calculate the Black-Scholes price of a European put option. Inputs: S=117.25, K=84.79, T=0.21, r=0.0144, sigma=0.3145. Provide the answer rounded to 4 decimals.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 117.25,
+      "K": 84.79,
+      "T": 0.21,
+      "r": 0.0144,
+      "sigma": 0.3145,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.05722273523801902,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0074",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=96.74, K=110.97, T=0.7, r=0.0267, sigma=0.3746. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 96.74,
+      "K": 110.97,
+      "T": 0.7,
+      "r": 0.0267,
+      "sigma": 0.3746,
+      "option_type": "call"
+    },
+    "ground_truth_value": 7.6133102398503,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0075",
+    "category": "european",
+    "prompt": "A European put option has the following parameters: S=110.5, K=90.82, T=0.43, r=0.0257, sigma=0.1894. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 110.5,
+      "K": 90.82,
+      "T": 0.43,
+      "r": 0.0257,
+      "sigma": 0.1894,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.24406306635009933,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0076",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=85.91, K=117.45, T=0.49, r=0.0292, sigma=0.3324. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 85.91,
+      "K": 117.45,
+      "T": 0.49,
+      "r": 0.0292,
+      "sigma": 0.3324,
+      "option_type": "call"
+    },
+    "ground_truth_value": 1.0914279401879963,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0077",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=102.12, K=117.45, T=0.8, r=0.034, sigma=0.2441. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 102.12,
+      "K": 117.45,
+      "T": 0.8,
+      "r": 0.034,
+      "sigma": 0.2441,
+      "option_type": "call"
+    },
+    "ground_truth_value": 4.536087700607755,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0078",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=119.47, K=108.71, T=0.96, r=0.0159, sigma=0.3626. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 119.47,
+      "K": 108.71,
+      "T": 0.96,
+      "r": 0.0159,
+      "sigma": 0.3626,
+      "option_type": "call"
+    },
+    "ground_truth_value": 22.91877739562944,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0079",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European put option with S=105.48, K=84.88, T=0.63, r=0.0443, sigma=0.1531. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 105.48,
+      "K": 84.88,
+      "T": 0.63,
+      "r": 0.0443,
+      "sigma": 0.1531,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.09166643945444242,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0080",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European call option where S=98.17, K=113.02, T=0.37, r=0.0329, sigma=0.2606? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 98.17,
+      "K": 113.02,
+      "T": 0.37,
+      "r": 0.0329,
+      "sigma": 0.2606,
+      "option_type": "call"
+    },
+    "ground_truth_value": 1.9499940652497827,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0081",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=92.08, K=116.74, T=0.8, r=0.0155, sigma=0.3993. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 92.08,
+      "K": 116.74,
+      "T": 0.8,
+      "r": 0.0155,
+      "sigma": 0.3993,
+      "option_type": "put"
+    },
+    "ground_truth_value": 29.082907995250082,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0082",
+    "category": "european",
+    "prompt": "A European call option has the following parameters: S=115.17, K=91.36, T=0.85, r=0.0153, sigma=0.3998. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 115.17,
+      "K": 91.36,
+      "T": 0.85,
+      "r": 0.0153,
+      "sigma": 0.3998,
+      "option_type": "call"
+    },
+    "ground_truth_value": 30.64262278067379,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0083",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European put option where S=106.63, K=106.01, T=0.18, r=0.0549, sigma=0.1572? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 106.63,
+      "K": 106.01,
+      "T": 0.18,
+      "r": 0.0549,
+      "sigma": 0.1572,
+      "option_type": "put"
+    },
+    "ground_truth_value": 2.060994935073424,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0084",
+    "category": "european",
+    "prompt": "A European call option has the following parameters: S=89.63, K=85.72, T=0.8, r=0.0199, sigma=0.3777. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 89.63,
+      "K": 85.72,
+      "T": 0.8,
+      "r": 0.0199,
+      "sigma": 0.3777,
+      "option_type": "call"
+    },
+    "ground_truth_value": 14.486319487036567,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0085",
+    "category": "european",
+    "prompt": "A European put option has the following parameters: S=106.25, K=81.45, T=0.1, r=0.0126, sigma=0.3015. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 106.25,
+      "K": 81.45,
+      "T": 0.1,
+      "r": 0.0126,
+      "sigma": 0.3015,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.006714528928327745,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0086",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=112.06, K=89.54, T=0.86, r=0.0129, sigma=0.3502. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 112.06,
+      "K": 89.54,
+      "T": 0.86,
+      "r": 0.0129,
+      "sigma": 0.3502,
+      "option_type": "put"
+    },
+    "ground_truth_value": 4.396753344494094,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0087",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European put option with S=117.11, K=110.88, T=0.73, r=0.0519, sigma=0.16. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 117.11,
+      "K": 110.88,
+      "T": 0.73,
+      "r": 0.0519,
+      "sigma": 0.16,
+      "option_type": "put"
+    },
+    "ground_truth_value": 2.267249202433849,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0088",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European call option where S=88.07, K=85, T=0.55, r=0.0473, sigma=0.3075? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 88.07,
+      "K": 85.0,
+      "T": 0.55,
+      "r": 0.0473,
+      "sigma": 0.3075,
+      "option_type": "call"
+    },
+    "ground_truth_value": 10.66206281016644,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0089",
+    "category": "european",
+    "prompt": "A European call option has the following parameters: S=114.05, K=86.21, T=0.76, r=0.0197, sigma=0.2177. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 114.05,
+      "K": 86.21,
+      "T": 0.76,
+      "r": 0.0197,
+      "sigma": 0.2177,
+      "option_type": "call"
+    },
+    "ground_truth_value": 29.603609148069566,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0090",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=108.4, K=119.21, T=0.65, r=0.0127, sigma=0.3041. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 108.4,
+      "K": 119.21,
+      "T": 0.65,
+      "r": 0.0127,
+      "sigma": 0.3041,
+      "option_type": "call"
+    },
+    "ground_truth_value": 6.822461852686608,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0091",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=81.69, K=115.37, T=0.74, r=0.0187, sigma=0.1729. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 81.69,
+      "K": 115.37,
+      "T": 0.74,
+      "r": 0.0187,
+      "sigma": 0.1729,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.06455246920018531,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0092",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=87.34, K=119.2, T=0.51, r=0.0492, sigma=0.3091. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 87.34,
+      "K": 119.2,
+      "T": 0.51,
+      "r": 0.0492,
+      "sigma": 0.3091,
+      "option_type": "call"
+    },
+    "ground_truth_value": 1.018755546067105,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0093",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=102.9, K=85.81, T=0.95, r=0.0251, sigma=0.2945. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 102.9,
+      "K": 85.81,
+      "T": 0.95,
+      "r": 0.0251,
+      "sigma": 0.2945,
+      "option_type": "call"
+    },
+    "ground_truth_value": 22.797545737393257,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0094",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=107.99, K=105.97, T=0.95, r=0.0174, sigma=0.2771. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 107.99,
+      "K": 105.97,
+      "T": 0.95,
+      "r": 0.0174,
+      "sigma": 0.2771,
+      "option_type": "call"
+    },
+    "ground_truth_value": 13.374487152343242,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0095",
+    "category": "european",
+    "prompt": "A European call option has the following parameters: S=96.16, K=98.97, T=0.21, r=0.0167, sigma=0.2195. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 96.16,
+      "K": 98.97,
+      "T": 0.21,
+      "r": 0.0167,
+      "sigma": 0.2195,
+      "option_type": "call"
+    },
+    "ground_truth_value": 2.7975660225043484,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0096",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=92.19, K=97.12, T=0.65, r=0.0417, sigma=0.253. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 92.19,
+      "K": 97.12,
+      "T": 0.65,
+      "r": 0.0417,
+      "sigma": 0.253,
+      "option_type": "call"
+    },
+    "ground_truth_value": 6.473854692615603,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0097",
+    "category": "european",
+    "prompt": "A European call option has the following parameters: S=96.35, K=88.71, T=0.63, r=0.0259, sigma=0.159. Determine its Black-Scholes fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 96.35,
+      "K": 88.71,
+      "T": 0.63,
+      "r": 0.0259,
+      "sigma": 0.159,
+      "option_type": "call"
+    },
+    "ground_truth_value": 10.505069282839756,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0098",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European put option where S=96.74, K=98.97, T=0.3, r=0.0386, sigma=0.2914? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 96.74,
+      "K": 98.97,
+      "T": 0.3,
+      "r": 0.0386,
+      "sigma": 0.2914,
+      "option_type": "put"
+    },
+    "ground_truth_value": 6.74843849571451,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0099",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=108.08, K=105.92, T=0.69, r=0.0258, sigma=0.3469. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 108.08,
+      "K": 105.92,
+      "T": 0.69,
+      "r": 0.0258,
+      "sigma": 0.3469,
+      "option_type": "call"
+    },
+    "ground_truth_value": 14.27017445579537,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0100",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European put option where S=101.97, K=97.26, T=0.66, r=0.028, sigma=0.2782? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 101.97,
+      "K": 97.26,
+      "T": 0.66,
+      "r": 0.028,
+      "sigma": 0.2782,
+      "option_type": "put"
+    },
+    "ground_truth_value": 6.008913541696259,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0101",
+    "category": "european",
+    "prompt": "Please calculate the Black-Scholes price of a European put option. Inputs: S=109.47, K=115.46, T=0.93, r=0.0352, sigma=0.2801. Provide the answer rounded to 4 decimals.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 109.47,
+      "K": 115.46,
+      "T": 0.93,
+      "r": 0.0352,
+      "sigma": 0.2801,
+      "option_type": "put"
+    },
+    "ground_truth_value": 13.052801719697534,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0102",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=111.99, K=92.58, T=0.85, r=0.0347, sigma=0.179. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 111.99,
+      "K": 92.58,
+      "T": 0.85,
+      "r": 0.0347,
+      "sigma": 0.179,
+      "option_type": "call"
+    },
+    "ground_truth_value": 22.80298653765486,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0103",
+    "category": "european",
+    "prompt": "Please calculate the Black-Scholes price of a European call option. Inputs: S=82.88, K=113.68, T=0.15, r=0.024, sigma=0.2335. Provide the answer rounded to 4 decimals.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 82.88,
+      "K": 113.68,
+      "T": 0.15,
+      "r": 0.024,
+      "sigma": 0.2335,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.0006132627949466778,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0104",
+    "category": "european",
+    "prompt": "Please calculate the Black-Scholes price of a European put option. Inputs: S=86.92, K=92.56, T=0.77, r=0.0107, sigma=0.3568. Provide the answer rounded to 4 decimals.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 86.92,
+      "K": 92.56,
+      "T": 0.77,
+      "r": 0.0107,
+      "sigma": 0.3568,
+      "option_type": "put"
+    },
+    "ground_truth_value": 13.72376273156059,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0105",
+    "category": "european",
+    "prompt": "Please calculate the Black-Scholes price of a European put option. Inputs: S=114.26, K=94.89, T=0.24, r=0.04, sigma=0.1799. Provide the answer rounded to 4 decimals.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 114.26,
+      "K": 94.89,
+      "T": 0.24,
+      "r": 0.04,
+      "sigma": 0.1799,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.04253079911796509,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0106",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=94.6, K=118.34, T=1, r=0.0486, sigma=0.2277. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 94.6,
+      "K": 118.34,
+      "T": 1.0,
+      "r": 0.0486,
+      "sigma": 0.2277,
+      "option_type": "call"
+    },
+    "ground_truth_value": 2.9683864651659704,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0107",
+    "category": "european",
+    "prompt": "Please calculate the Black-Scholes price of a European call option. Inputs: S=107.51, K=108.22, T=0.45, r=0.042, sigma=0.1527. Provide the answer rounded to 4 decimals.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 107.51,
+      "K": 108.22,
+      "T": 0.45,
+      "r": 0.042,
+      "sigma": 0.1527,
+      "option_type": "call"
+    },
+    "ground_truth_value": 5.054199845759271,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0108",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European put option with S=88.36, K=101, T=0.25, r=0.0183, sigma=0.3591. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 88.36,
+      "K": 101.0,
+      "T": 0.25,
+      "r": 0.0183,
+      "sigma": 0.3591,
+      "option_type": "put"
+    },
+    "ground_truth_value": 14.514064848032007,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0109",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European call option where S=119.57, K=102.24, T=0.86, r=0.0595, sigma=0.1854? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 119.57,
+      "K": 102.24,
+      "T": 0.86,
+      "r": 0.0595,
+      "sigma": 0.1854,
+      "option_type": "call"
+    },
+    "ground_truth_value": 23.44943654269784,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0110",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European call option with S=97.93, K=95.7, T=0.17, r=0.0478, sigma=0.2584. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 97.93,
+      "K": 95.7,
+      "T": 0.17,
+      "r": 0.0478,
+      "sigma": 0.2584,
+      "option_type": "call"
+    },
+    "ground_truth_value": 5.7726497585099565,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0111",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European put option where S=98.77, K=86.03, T=0.26, r=0.0554, sigma=0.1612? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 98.77,
+      "K": 86.03,
+      "T": 0.26,
+      "r": 0.0554,
+      "sigma": 0.1612,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.0932495011499519,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0112",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European put option where S=89.31, K=91.68, T=0.54, r=0.0393, sigma=0.2733? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 89.31,
+      "K": 91.68,
+      "T": 0.54,
+      "r": 0.0393,
+      "sigma": 0.2733,
+      "option_type": "put"
+    },
+    "ground_truth_value": 7.386012026383135,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0113",
+    "category": "european",
+    "prompt": "Please calculate the Black-Scholes price of a European put option. Inputs: S=83.36, K=89.75, T=0.86, r=0.0419, sigma=0.3123. Provide the answer rounded to 4 decimals.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 83.36,
+      "K": 89.75,
+      "T": 0.86,
+      "r": 0.0419,
+      "sigma": 0.3123,
+      "option_type": "put"
+    },
+    "ground_truth_value": 11.472320652262106,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0114",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=106.81, K=110.52, T=0.15, r=0.0283, sigma=0.2849. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 106.81,
+      "K": 110.52,
+      "T": 0.15,
+      "r": 0.0283,
+      "sigma": 0.2849,
+      "option_type": "call"
+    },
+    "ground_truth_value": 3.323664966236919,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0115",
+    "category": "european",
+    "prompt": "Using the Black-Scholes model, price a European put option with S=93.54, K=113.78, T=0.53, r=0.0484, sigma=0.363. Report the value to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 93.54,
+      "K": 113.78,
+      "T": 0.53,
+      "r": 0.0484,
+      "sigma": 0.363,
+      "option_type": "put"
+    },
+    "ground_truth_value": 21.560974951841075,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0116",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=100.19, K=116.38, T=0.63, r=0.0525, sigma=0.2351. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 100.19,
+      "K": 116.38,
+      "T": 0.63,
+      "r": 0.0525,
+      "sigma": 0.2351,
+      "option_type": "call"
+    },
+    "ground_truth_value": 3.199045143003211,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0117",
+    "category": "european",
+    "prompt": "Compute the Black-Scholes price of a European call option with S=99.95, K=101.26, T=0.19, r=0.0299, sigma=0.3793. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 99.95,
+      "K": 101.26,
+      "T": 0.19,
+      "r": 0.0299,
+      "sigma": 0.3793,
+      "option_type": "call"
+    },
+    "ground_truth_value": 6.247603965151832,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0118",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European call option where S=105.23, K=87.1, T=0.4, r=0.0196, sigma=0.1562? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 105.23,
+      "K": 87.1,
+      "T": 0.4,
+      "r": 0.0196,
+      "sigma": 0.1562,
+      "option_type": "call"
+    },
+    "ground_truth_value": 18.891521192046184,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0119",
+    "category": "european",
+    "prompt": "Please calculate the Black-Scholes price of a European put option. Inputs: S=117.1, K=97.93, T=0.38, r=0.0399, sigma=0.1518. Provide the answer rounded to 4 decimals.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 117.1,
+      "K": 97.93,
+      "T": 0.38,
+      "r": 0.0399,
+      "sigma": 0.1518,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.06931886099422391,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "eu_0120",
+    "category": "european",
+    "prompt": "What is the Black-Scholes price of a European put option where S=91.12, K=108.12, T=0.67, r=0.0591, sigma=0.3051? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_price",
+    "ground_truth_args": {
+      "S": 91.12,
+      "K": 108.12,
+      "T": 0.67,
+      "r": 0.0591,
+      "sigma": 0.3051,
+      "option_type": "put"
+    },
+    "ground_truth_value": 17.395522622090283,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "am_0001",
+    "category": "american",
+    "prompt": "A trader holds an American put option that can be exercised at any time before T=0.91. Given S=99.1, K=110.46, r=0.046, sigma=0.3908, find its fair value rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 99.1,
+      "K": 110.46,
+      "T": 0.91,
+      "r": 0.046,
+      "sigma": 0.3908,
+      "option_type": "put"
+    },
+    "ground_truth_value": 19.54965082631895,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0002",
+    "category": "american",
+    "prompt": "Compute the price of an AMERICAN put option with early-exercise rights using S=111.28, K=114.67, T=0.2, r=0.0466, sigma=0.26. This option can be exercised at any time before expiry. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 111.28,
+      "K": 114.67,
+      "T": 0.2,
+      "r": 0.0466,
+      "sigma": 0.26,
+      "option_type": "put"
+    },
+    "ground_truth_value": 6.588286689254414,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0003",
+    "category": "american",
+    "prompt": "An AMERICAN-style put option with early-exercise feature has S=102.12, K=106.16, T=0.97, r=0.0592, sigma=0.2221. Determine its fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 102.12,
+      "K": 106.16,
+      "T": 0.97,
+      "r": 0.0592,
+      "sigma": 0.2221,
+      "option_type": "put"
+    },
+    "ground_truth_value": 8.790173905863027,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0004",
+    "category": "american",
+    "prompt": "A trader holds an American put option that can be exercised at any time before T=0.41. Given S=109.35, K=110, r=0.0162, sigma=0.1602, find its fair value rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 109.35,
+      "K": 110.0,
+      "T": 0.41,
+      "r": 0.0162,
+      "sigma": 0.1602,
+      "option_type": "put"
+    },
+    "ground_truth_value": 4.497775401011215,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0005",
+    "category": "american",
+    "prompt": "Compute the price of an AMERICAN put option with early-exercise rights using S=111.09, K=99.59, T=0.99, r=0.0332, sigma=0.3945. This option can be exercised at any time before expiry. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 111.09,
+      "K": 99.59,
+      "T": 0.99,
+      "r": 0.0332,
+      "sigma": 0.3945,
+      "option_type": "put"
+    },
+    "ground_truth_value": 9.997424118204362,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0006",
+    "category": "american",
+    "prompt": "A trader holds an American put option that can be exercised at any time before T=0.18. Given S=96.46, K=111.75, r=0.0378, sigma=0.3505, find its fair value rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 96.46,
+      "K": 111.75,
+      "T": 0.18,
+      "r": 0.0378,
+      "sigma": 0.3505,
+      "option_type": "put"
+    },
+    "ground_truth_value": 16.173337407687736,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0007",
+    "category": "american",
+    "prompt": "Price an American put option (early exercise allowed) with parameters S=116.99, K=112.9, T=0.13, r=0.0286, sigma=0.1622. Report to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 116.99,
+      "K": 112.9,
+      "T": 0.13,
+      "r": 0.0286,
+      "sigma": 0.1622,
+      "option_type": "put"
+    },
+    "ground_truth_value": 1.0156059746612078,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0008",
+    "category": "american",
+    "prompt": "A trader holds an American put option that can be exercised at any time before T=0.74. Given S=84.37, K=107.01, r=0.0487, sigma=0.3664, find its fair value rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 84.37,
+      "K": 107.01,
+      "T": 0.74,
+      "r": 0.0487,
+      "sigma": 0.3664,
+      "option_type": "put"
+    },
+    "ground_truth_value": 24.640497829832025,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0009",
+    "category": "american",
+    "prompt": "Price an American put option (early exercise allowed) with parameters S=109.58, K=112.03, T=0.14, r=0.0217, sigma=0.3055. Report to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 109.58,
+      "K": 112.03,
+      "T": 0.14,
+      "r": 0.0217,
+      "sigma": 0.3055,
+      "option_type": "put"
+    },
+    "ground_truth_value": 6.201867750741705,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0010",
+    "category": "american",
+    "prompt": "A trader holds an American put option that can be exercised at any time before T=0.56. Given S=114.33, K=80.18, r=0.0439, sigma=0.1574, find its fair value rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 114.33,
+      "K": 80.18,
+      "T": 0.56,
+      "r": 0.0439,
+      "sigma": 0.1574,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.00187607348287558,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0011",
+    "category": "american",
+    "prompt": "A trader holds an American put option that can be exercised at any time before T=0.7. Given S=96.05, K=115.83, r=0.0219, sigma=0.3632, find its fair value rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 96.05,
+      "K": 115.83,
+      "T": 0.7,
+      "r": 0.0219,
+      "sigma": 0.3632,
+      "option_type": "put"
+    },
+    "ground_truth_value": 24.02191281347932,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0012",
+    "category": "american",
+    "prompt": "An AMERICAN-style put option with early-exercise feature has S=93.92, K=114.13, T=0.37, r=0.0395, sigma=0.2492. Determine its fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 93.92,
+      "K": 114.13,
+      "T": 0.37,
+      "r": 0.0395,
+      "sigma": 0.2492,
+      "option_type": "put"
+    },
+    "ground_truth_value": 20.310790722546383,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0013",
+    "category": "american",
+    "prompt": "An AMERICAN-style put option with early-exercise feature has S=90.99, K=115.46, T=0.27, r=0.0142, sigma=0.2355. Determine its fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 90.99,
+      "K": 115.46,
+      "T": 0.27,
+      "r": 0.0142,
+      "sigma": 0.2355,
+      "option_type": "put"
+    },
+    "ground_truth_value": 24.472869810811787,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0014",
+    "category": "american",
+    "prompt": "Price an American put option (early exercise allowed) with parameters S=108.71, K=112.3, T=1, r=0.0248, sigma=0.252. Report to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 108.71,
+      "K": 112.3,
+      "T": 1.0,
+      "r": 0.0248,
+      "sigma": 0.252,
+      "option_type": "put"
+    },
+    "ground_truth_value": 11.676018071826869,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0015",
+    "category": "american",
+    "prompt": "An AMERICAN-style put option with early-exercise feature has S=85.47, K=102.99, T=1, r=0.045, sigma=0.2988. Determine its fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 85.47,
+      "K": 102.99,
+      "T": 1.0,
+      "r": 0.045,
+      "sigma": 0.2988,
+      "option_type": "put"
+    },
+    "ground_truth_value": 19.8670889777884,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0016",
+    "category": "american",
+    "prompt": "Compute the price of an AMERICAN put option with early-exercise rights using S=95.69, K=116.61, T=0.55, r=0.0167, sigma=0.2413. This option can be exercised at any time before expiry. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 95.69,
+      "K": 116.61,
+      "T": 0.55,
+      "r": 0.0167,
+      "sigma": 0.2413,
+      "option_type": "put"
+    },
+    "ground_truth_value": 21.640098710627058,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0017",
+    "category": "american",
+    "prompt": "Compute the price of an AMERICAN put option with early-exercise rights using S=82.69, K=88.08, T=0.12, r=0.0327, sigma=0.3086. This option can be exercised at any time before expiry. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 82.69,
+      "K": 88.08,
+      "T": 0.12,
+      "r": 0.0327,
+      "sigma": 0.3086,
+      "option_type": "put"
+    },
+    "ground_truth_value": 6.75433274918192,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0018",
+    "category": "american",
+    "prompt": "Price an American put option (early exercise allowed) with parameters S=93.73, K=96.82, T=0.96, r=0.0476, sigma=0.2852. Report to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 93.73,
+      "K": 96.82,
+      "T": 0.96,
+      "r": 0.0476,
+      "sigma": 0.2852,
+      "option_type": "put"
+    },
+    "ground_truth_value": 10.29144563058852,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0019",
+    "category": "american",
+    "prompt": "Compute the price of an AMERICAN put option with early-exercise rights using S=91.38, K=115.88, T=0.31, r=0.0263, sigma=0.3773. This option can be exercised at any time before expiry. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 91.38,
+      "K": 115.88,
+      "T": 0.31,
+      "r": 0.0263,
+      "sigma": 0.3773,
+      "option_type": "put"
+    },
+    "ground_truth_value": 25.370690637486707,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0020",
+    "category": "american",
+    "prompt": "Compute the price of an AMERICAN put option with early-exercise rights using S=101.18, K=109.69, T=0.63, r=0.0427, sigma=0.2248. This option can be exercised at any time before expiry. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 101.18,
+      "K": 109.69,
+      "T": 0.63,
+      "r": 0.0427,
+      "sigma": 0.2248,
+      "option_type": "put"
+    },
+    "ground_truth_value": 11.111261884460154,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0021",
+    "category": "american",
+    "prompt": "A trader holds an American put option that can be exercised at any time before T=0.24. Given S=89.65, K=92.9, r=0.0537, sigma=0.2208, find its fair value rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 89.65,
+      "K": 92.9,
+      "T": 0.24,
+      "r": 0.0537,
+      "sigma": 0.2208,
+      "option_type": "put"
+    },
+    "ground_truth_value": 5.207965199942056,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0022",
+    "category": "american",
+    "prompt": "An AMERICAN-style put option with early-exercise feature has S=102.46, K=111.68, T=0.81, r=0.0319, sigma=0.2691. Determine its fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 102.46,
+      "K": 111.68,
+      "T": 0.81,
+      "r": 0.0319,
+      "sigma": 0.2691,
+      "option_type": "put"
+    },
+    "ground_truth_value": 14.159210376323236,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0023",
+    "category": "american",
+    "prompt": "Compute the price of an AMERICAN put option with early-exercise rights using S=119.79, K=106.98, T=0.83, r=0.0551, sigma=0.3469. This option can be exercised at any time before expiry. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 119.79,
+      "K": 106.98,
+      "T": 0.83,
+      "r": 0.0551,
+      "sigma": 0.3469,
+      "option_type": "put"
+    },
+    "ground_truth_value": 7.11957129644636,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0024",
+    "category": "american",
+    "prompt": "Compute the price of an AMERICAN put option with early-exercise rights using S=87.41, K=102.49, T=0.19, r=0.0426, sigma=0.3888. This option can be exercised at any time before expiry. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 87.41,
+      "K": 102.49,
+      "T": 0.19,
+      "r": 0.0426,
+      "sigma": 0.3888,
+      "option_type": "put"
+    },
+    "ground_truth_value": 16.116168251783815,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0025",
+    "category": "american",
+    "prompt": "An AMERICAN-style put option with early-exercise feature has S=100.51, K=97.32, T=0.13, r=0.058, sigma=0.1758. Determine its fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 100.51,
+      "K": 97.32,
+      "T": 0.13,
+      "r": 0.058,
+      "sigma": 0.1758,
+      "option_type": "put"
+    },
+    "ground_truth_value": 1.0317058487874649,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0026",
+    "category": "american",
+    "prompt": "Compute the price of an AMERICAN put option with early-exercise rights using S=81.64, K=89.84, T=0.16, r=0.0328, sigma=0.279. This option can be exercised at any time before expiry. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 81.64,
+      "K": 89.84,
+      "T": 0.16,
+      "r": 0.0328,
+      "sigma": 0.279,
+      "option_type": "put"
+    },
+    "ground_truth_value": 8.967539837690783,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0027",
+    "category": "american",
+    "prompt": "Compute the price of an AMERICAN put option with early-exercise rights using S=92.5, K=82.04, T=0.2, r=0.0292, sigma=0.1651. This option can be exercised at any time before expiry. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 92.5,
+      "K": 82.04,
+      "T": 0.2,
+      "r": 0.0292,
+      "sigma": 0.1651,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.11714445112127123,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0028",
+    "category": "american",
+    "prompt": "An AMERICAN-style put option with early-exercise feature has S=107.93, K=88.28, T=0.37, r=0.0297, sigma=0.2542. Determine its fair value, rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 107.93,
+      "K": 88.28,
+      "T": 0.37,
+      "r": 0.0297,
+      "sigma": 0.2542,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.5898076245510866,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0029",
+    "category": "american",
+    "prompt": "A trader holds an American put option that can be exercised at any time before T=0.88. Given S=80.07, K=84.48, r=0.0101, sigma=0.277, find its fair value rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 80.07,
+      "K": 84.48,
+      "T": 0.88,
+      "r": 0.0101,
+      "sigma": 0.277,
+      "option_type": "put"
+    },
+    "ground_truth_value": 10.507958082627395,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "am_0030",
+    "category": "american",
+    "prompt": "Compute the price of an AMERICAN put option with early-exercise rights using S=99.58, K=93.32, T=0.49, r=0.049, sigma=0.3603. This option can be exercised at any time before expiry. Report the final price rounded to 4 decimal places.",
+    "ground_truth_fn": "american_pricer",
+    "ground_truth_args": {
+      "S": 99.58,
+      "K": 93.32,
+      "T": 0.49,
+      "r": 0.049,
+      "sigma": 0.3603,
+      "option_type": "put"
+    },
+    "ground_truth_value": 6.048047914857555,
+    "expected_tool": "american_pricer"
+  },
+  {
+    "task_id": "hg_0001",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "Compute the Black-Scholes delta of a European call option with S=84.9, K=90.32, T=0.47, r=0.0585, sigma=0.25. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 84.9,
+      "K": 90.32,
+      "T": 0.47,
+      "r": 0.0585,
+      "sigma": 0.25,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.4542403207889091,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0002",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European call option: S=86.49, K=114.29, T=0.25, r=0.0269, sigma=0.25. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 86.49,
+      "K": 114.29,
+      "T": 0.25,
+      "r": 0.0269,
+      "sigma": 0.25,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.01728403322894537,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0003",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "Compute the Black-Scholes delta of a European call option with S=107.11, K=104.66, T=0.96, r=0.0306, sigma=0.15. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 107.11,
+      "K": 104.66,
+      "T": 0.96,
+      "r": 0.0306,
+      "sigma": 0.15,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.6666954057930178,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0004",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "Compute the Black-Scholes delta of a European call option with S=117.59, K=117.07, T=0.74, r=0.011, sigma=0.35. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 117.59,
+      "K": 117.07,
+      "T": 0.74,
+      "r": 0.011,
+      "sigma": 0.35,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.5762450915182601,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0005",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "What is the Black-Scholes delta for a European put option with S=111.9, K=116.03, T=0.57, r=0.0199, sigma=0.15? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 111.9,
+      "K": 116.03,
+      "T": 0.57,
+      "r": 0.0199,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.5648392207990425,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0006",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "What is the Black-Scholes delta for a European put option with S=87.23, K=113.82, T=0.18, r=0.0373, sigma=0.35? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 87.23,
+      "K": 113.82,
+      "T": 0.18,
+      "r": 0.0373,
+      "sigma": 0.35,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.9527720979530523,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0007",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European put option: S=88.14, K=92.05, T=0.98, r=0.0238, sigma=0.25. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 88.14,
+      "K": 92.05,
+      "T": 0.98,
+      "r": 0.0238,
+      "sigma": 0.25,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.4830092481463286,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0008",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European put option: S=107.34, K=110.7, T=0.36, r=0.0173, sigma=0.15. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 107.34,
+      "K": 110.7,
+      "T": 0.36,
+      "r": 0.0173,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.5902825742689182,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0009",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "Compute the Black-Scholes delta of a European call option with S=110.89, K=98.14, T=0.36, r=0.0206, sigma=0.35. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 110.89,
+      "K": 98.14,
+      "T": 0.36,
+      "r": 0.0206,
+      "sigma": 0.35,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.7648376662351741,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0010",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "What is the Black-Scholes delta for a European call option with S=119.34, K=105.85, T=0.57, r=0.0157, sigma=0.35? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 119.34,
+      "K": 105.85,
+      "T": 0.57,
+      "r": 0.0157,
+      "sigma": 0.35,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.7323507470741656,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0011",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European put option: S=116.5, K=93.31, T=0.81, r=0.0553, sigma=0.15. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 116.5,
+      "K": 93.31,
+      "T": 0.81,
+      "r": 0.0553,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.02050258625086454,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0012",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "Compute the Black-Scholes delta of a European put option with S=88.23, K=119.12, T=0.9, r=0.0383, sigma=0.15. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 88.23,
+      "K": 119.12,
+      "T": 0.9,
+      "r": 0.0383,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.9637606013658854,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0013",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "Compute the Black-Scholes delta of a European put option with S=108.97, K=91.1, T=0.75, r=0.0316, sigma=0.25. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 108.97,
+      "K": 91.1,
+      "T": 0.75,
+      "r": 0.0316,
+      "sigma": 0.25,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.1480080970169102,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0014",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "Compute the Black-Scholes delta of a European put option with S=93.02, K=107.87, T=0.44, r=0.0452, sigma=0.25. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 93.02,
+      "K": 107.87,
+      "T": 0.44,
+      "r": 0.0452,
+      "sigma": 0.25,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.7549990647954079,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0015",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European call option: S=114.06, K=90.83, T=0.29, r=0.026, sigma=0.15. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 114.06,
+      "K": 90.83,
+      "T": 0.29,
+      "r": 0.026,
+      "sigma": 0.15,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.9984265926032375,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0016",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "Compute the Black-Scholes delta of a European call option with S=96.95, K=109.14, T=0.49, r=0.0447, sigma=0.35. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 96.95,
+      "K": 109.14,
+      "T": 0.49,
+      "r": 0.0447,
+      "sigma": 0.35,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.39299841595547713,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0017",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "What is the Black-Scholes delta for a European put option with S=119.82, K=89.35, T=0.78, r=0.0338, sigma=0.15? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 119.82,
+      "K": 89.35,
+      "T": 0.78,
+      "r": 0.0338,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.00656538318729516,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0018",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European put option: S=96.73, K=104.07, T=0.21, r=0.0258, sigma=0.15. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 96.73,
+      "K": 104.07,
+      "T": 0.21,
+      "r": 0.0258,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.8291579860547447,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0019",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "What is the Black-Scholes delta for a European put option with S=90.96, K=104.42, T=0.3, r=0.0124, sigma=0.25? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 90.96,
+      "K": 104.42,
+      "T": 0.3,
+      "r": 0.0124,
+      "sigma": 0.25,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.8191649134282863,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0020",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "Compute the Black-Scholes delta of a European call option with S=81.63, K=110.98, T=0.72, r=0.0525, sigma=0.35. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 81.63,
+      "K": 110.98,
+      "T": 0.72,
+      "r": 0.0525,
+      "sigma": 0.35,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.2240857743373264,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0021",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "What is the Black-Scholes delta for a European put option with S=107.09, K=82.09, T=0.73, r=0.0373, sigma=0.25? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 107.09,
+      "K": 82.09,
+      "T": 0.73,
+      "r": 0.0373,
+      "sigma": 0.25,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.06958244697361693,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0022",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "What is the Black-Scholes delta for a European put option with S=118.47, K=89.19, T=0.17, r=0.0516, sigma=0.35? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 118.47,
+      "K": 89.19,
+      "T": 0.17,
+      "r": 0.0516,
+      "sigma": 0.35,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.017856170105513325,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0023",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European call option: S=96.91, K=98.8, T=0.75, r=0.0191, sigma=0.35. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 96.91,
+      "K": 98.8,
+      "T": 0.75,
+      "r": 0.0191,
+      "sigma": 0.35,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.553730460595003,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0024",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "Compute the Black-Scholes delta of a European call option with S=98.04, K=112.09, T=0.63, r=0.0552, sigma=0.15. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 98.04,
+      "K": 112.09,
+      "T": 0.63,
+      "r": 0.0552,
+      "sigma": 0.15,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.2196851395400688,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0025",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European put option: S=114.62, K=90.94, T=0.82, r=0.0418, sigma=0.15. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 114.62,
+      "K": 90.94,
+      "T": 0.82,
+      "r": 0.0418,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.021484368405206844,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0026",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European call option: S=84.84, K=90.54, T=0.78, r=0.0523, sigma=0.35. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 84.84,
+      "K": 90.54,
+      "T": 0.78,
+      "r": 0.0523,
+      "sigma": 0.35,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.5303572447887736,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0027",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European put option: S=86.2, K=108.16, T=0.39, r=0.0192, sigma=0.15. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 86.2,
+      "K": 108.16,
+      "T": 0.39,
+      "r": 0.0192,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.9891584586415687,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0028",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "What is the Black-Scholes delta for a European call option with S=83.94, K=83.95, T=0.52, r=0.0158, sigma=0.15? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 83.94,
+      "K": 83.95,
+      "T": 0.52,
+      "r": 0.0158,
+      "sigma": 0.15,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.551297001803053,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0029",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European call option: S=104.24, K=113, T=0.48, r=0.041, sigma=0.35. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 104.24,
+      "K": 113.0,
+      "T": 0.48,
+      "r": 0.041,
+      "sigma": 0.35,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.44813874098193773,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0030",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "Compute the Black-Scholes delta of a European put option with S=113.45, K=112.96, T=0.38, r=0.0383, sigma=0.15. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 113.45,
+      "K": 112.96,
+      "T": 0.38,
+      "r": 0.0383,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.40112271413582934,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0031",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "What is the Black-Scholes delta for a European call option with S=99, K=84.79, T=0.28, r=0.0142, sigma=0.15? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 99.0,
+      "K": 84.79,
+      "T": 0.28,
+      "r": 0.0142,
+      "sigma": 0.15,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.9794176807931723,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0032",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "What is the Black-Scholes delta for a European call option with S=88.89, K=118.32, T=0.92, r=0.0512, sigma=0.35? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 88.89,
+      "K": 118.32,
+      "T": 0.92,
+      "r": 0.0512,
+      "sigma": 0.35,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.2933089836357249,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0033",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "What is the Black-Scholes delta for a European put option with S=113.86, K=116.78, T=0.27, r=0.039, sigma=0.35? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 113.86,
+      "K": 116.78,
+      "T": 0.27,
+      "r": 0.039,
+      "sigma": 0.35,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.4961715434011257,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0034",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "Compute the Black-Scholes delta of a European put option with S=95.06, K=87.7, T=0.22, r=0.0534, sigma=0.15. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 95.06,
+      "K": 87.7,
+      "T": 0.22,
+      "r": 0.0534,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.08889969283394561,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0035",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European put option: S=105.53, K=108.33, T=0.9, r=0.0194, sigma=0.15. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 105.53,
+      "K": 108.33,
+      "T": 0.9,
+      "r": 0.0194,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.4960803802630822,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0036",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "Compute the Black-Scholes delta of a European call option with S=119.72, K=99.65, T=0.41, r=0.0569, sigma=0.15. Report the delta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 119.72,
+      "K": 99.65,
+      "T": 0.41,
+      "r": 0.0569,
+      "sigma": 0.15,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.9861445095647536,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0037",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European put option: S=90.42, K=114.37, T=0.25, r=0.04, sigma=0.25. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 90.42,
+      "K": 114.37,
+      "T": 0.25,
+      "r": 0.04,
+      "sigma": 0.25,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.9588317021489424,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0038",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "What is the Black-Scholes delta for a European put option with S=104.82, K=93.3, T=0.65, r=0.057, sigma=0.15? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 104.82,
+      "K": 93.3,
+      "T": 0.65,
+      "r": 0.057,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.09183415804165318,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0039",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European call option: S=94.94, K=84.77, T=0.51, r=0.0151, sigma=0.25. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 94.94,
+      "K": 84.77,
+      "T": 0.51,
+      "r": 0.0151,
+      "sigma": 0.25,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.7784675949171441,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0040",
+    "category": "hedging",
+    "subcategory": "delta",
+    "prompt": "A trader needs the delta of a European put option: S=106.33, K=109.58, T=0.13, r=0.0515, sigma=0.25. Give the delta to 4 decimal places.",
+    "ground_truth_fn": "bs_delta",
+    "ground_truth_args": {
+      "S": 106.33,
+      "K": 109.58,
+      "T": 0.13,
+      "r": 0.0515,
+      "sigma": 0.25,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.584986906539215,
+    "expected_tool": "bs_delta"
+  },
+  {
+    "task_id": "hg_0041",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "What is the Black-Scholes gamma for S=107.42, K=97.84, T=0.11, r=0.0189, sigma=0.25? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 107.42,
+      "K": 97.84,
+      "T": 0.11,
+      "r": 0.0189,
+      "sigma": 0.25
+    },
+    "ground_truth_value": 0.02198188171916598,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0042",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "What is the Black-Scholes gamma for S=98.21, K=112.5, T=0.14, r=0.0449, sigma=0.15? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 98.21,
+      "K": 112.5,
+      "T": 0.14,
+      "r": 0.0449,
+      "sigma": 0.15
+    },
+    "ground_truth_value": 0.005375722920101257,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0043",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "Compute the Black-Scholes gamma of an option with S=80.69, K=101.27, T=0.36, r=0.049, sigma=0.15. Report gamma rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 80.69,
+      "K": 101.27,
+      "T": 0.36,
+      "r": 0.049,
+      "sigma": 0.15
+    },
+    "ground_truth_value": 0.004054017412554326,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0044",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "What is the Black-Scholes gamma for S=86.18, K=114, T=0.78, r=0.0588, sigma=0.15? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 86.18,
+      "K": 114.0,
+      "T": 0.78,
+      "r": 0.0588,
+      "sigma": 0.15
+    },
+    "ground_truth_value": 0.008247134696677812,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0045",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "What is the Black-Scholes gamma for S=101.87, K=88.82, T=0.77, r=0.0368, sigma=0.35? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 101.87,
+      "K": 88.82,
+      "T": 0.77,
+      "r": 0.0368,
+      "sigma": 0.35
+    },
+    "ground_truth_value": 0.010034899238682334,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0046",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "Compute the Black-Scholes gamma of an option with S=80.87, K=87.24, T=0.32, r=0.0446, sigma=0.15. Report gamma rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 80.87,
+      "K": 87.24,
+      "T": 0.32,
+      "r": 0.0446,
+      "sigma": 0.15
+    },
+    "ground_truth_value": 0.0460449650741117,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0047",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "Compute the Black-Scholes gamma of an option with S=115.73, K=86.68, T=0.51, r=0.0416, sigma=0.25. Report gamma rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 115.73,
+      "K": 86.68,
+      "T": 0.51,
+      "r": 0.0416,
+      "sigma": 0.25
+    },
+    "ground_truth_value": 0.003638250731091622,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0048",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "What is the Black-Scholes gamma for S=113.6, K=115.05, T=0.52, r=0.0186, sigma=0.15? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 113.6,
+      "K": 115.05,
+      "T": 0.52,
+      "r": 0.0186,
+      "sigma": 0.15
+    },
+    "ground_truth_value": 0.032455570492195794,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0049",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "What is the Black-Scholes gamma for S=87.82, K=105.65, T=0.55, r=0.0131, sigma=0.15? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 87.82,
+      "K": 105.65,
+      "T": 0.55,
+      "r": 0.0131,
+      "sigma": 0.15
+    },
+    "ground_truth_value": 0.01245205100565599,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0050",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "What is the Black-Scholes gamma for S=118.1, K=106.4, T=0.83, r=0.0287, sigma=0.35? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 118.1,
+      "K": 106.4,
+      "T": 0.83,
+      "r": 0.0287,
+      "sigma": 0.35
+    },
+    "ground_truth_value": 0.009049714335575594,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0051",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "Compute the Black-Scholes gamma of an option with S=99.26, K=93.83, T=0.27, r=0.0558, sigma=0.25. Report gamma rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 99.26,
+      "K": 93.83,
+      "T": 0.27,
+      "r": 0.0558,
+      "sigma": 0.25
+    },
+    "ground_truth_value": 0.02562412470146047,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0052",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "Compute the Black-Scholes gamma of an option with S=114.76, K=102.5, T=0.41, r=0.0246, sigma=0.35. Report gamma rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 114.76,
+      "K": 102.5,
+      "T": 0.41,
+      "r": 0.0246,
+      "sigma": 0.35
+    },
+    "ground_truth_value": 0.012466054681830659,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0053",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "What is the Black-Scholes gamma for S=85.24, K=108.11, T=0.14, r=0.0403, sigma=0.25? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 85.24,
+      "K": 108.11,
+      "T": 0.14,
+      "r": 0.0403,
+      "sigma": 0.25
+    },
+    "ground_truth_value": 0.0025882923061175656,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0054",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "Compute the Black-Scholes gamma of an option with S=110.07, K=80.22, T=0.66, r=0.0415, sigma=0.15. Report gamma rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 110.07,
+      "K": 80.22,
+      "T": 0.66,
+      "r": 0.0415,
+      "sigma": 0.15
+    },
+    "ground_truth_value": 0.00046796814862129087,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0055",
+    "category": "hedging",
+    "subcategory": "gamma",
+    "prompt": "What is the Black-Scholes gamma for S=83.49, K=108.98, T=0.29, r=0.0323, sigma=0.25? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_gamma",
+    "ground_truth_args": {
+      "S": 83.49,
+      "K": 108.98,
+      "T": 0.29,
+      "r": 0.0323,
+      "sigma": 0.25
+    },
+    "ground_truth_value": 0.006504860608301072,
+    "expected_tool": "bs_gamma"
+  },
+  {
+    "task_id": "hg_0056",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "Compute the Black-Scholes vega of an option with S=90.67, K=84.3, T=0.81, r=0.0437, sigma=0.35. Report vega rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 90.67,
+      "K": 84.3,
+      "T": 0.81,
+      "r": 0.0437,
+      "sigma": 0.35
+    },
+    "ground_truth_value": 28.713421901880828,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0057",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "Compute the Black-Scholes vega of an option with S=111.8, K=98.02, T=0.35, r=0.0445, sigma=0.15. Report vega rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 111.8,
+      "K": 98.02,
+      "T": 0.35,
+      "r": 0.0445,
+      "sigma": 0.15
+    },
+    "ground_truth_value": 6.197662324492984,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0058",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "What is the Black-Scholes vega for S=94.32, K=107.48, T=0.22, r=0.0275, sigma=0.35? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 94.32,
+      "K": 107.48,
+      "T": 0.22,
+      "r": 0.0275,
+      "sigma": 0.35
+    },
+    "ground_truth_value": 14.037668901340906,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0059",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "Compute the Black-Scholes vega of an option with S=113.72, K=90.47, T=0.28, r=0.0293, sigma=0.25. Report vega rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 113.72,
+      "K": 90.47,
+      "T": 0.28,
+      "r": 0.0293,
+      "sigma": 0.25
+    },
+    "ground_truth_value": 4.27958113884156,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0060",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "Compute the Black-Scholes vega of an option with S=95.84, K=85.12, T=0.52, r=0.0227, sigma=0.35. Report vega rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 95.84,
+      "K": 85.12,
+      "T": 0.52,
+      "r": 0.0227,
+      "sigma": 0.35
+    },
+    "ground_truth_value": 22.423037873037376,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0061",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "Compute the Black-Scholes vega of an option with S=119.65, K=97.66, T=0.33, r=0.0125, sigma=0.15. Report vega rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 119.65,
+      "K": 97.66,
+      "T": 0.33,
+      "r": 0.0125,
+      "sigma": 0.15
+    },
+    "ground_truth_value": 1.3711271822659608,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0062",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "What is the Black-Scholes vega for S=112.37, K=97.84, T=0.31, r=0.0215, sigma=0.15? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 112.37,
+      "K": 97.84,
+      "T": 0.31,
+      "r": 0.0215,
+      "sigma": 0.15
+    },
+    "ground_truth_value": 5.124278532543794,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0063",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "What is the Black-Scholes vega for S=108.77, K=102.62, T=0.49, r=0.0163, sigma=0.35? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 108.77,
+      "K": 102.62,
+      "T": 0.49,
+      "r": 0.0163,
+      "sigma": 0.35
+    },
+    "ground_truth_value": 28.12138502513938,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0064",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "What is the Black-Scholes vega for S=83.83, K=94.66, T=0.19, r=0.0104, sigma=0.25? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 83.83,
+      "K": 94.66,
+      "T": 0.19,
+      "r": 0.0104,
+      "sigma": 0.25
+    },
+    "ground_truth_value": 8.467570225540825,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0065",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "Compute the Black-Scholes vega of an option with S=111.73, K=86.76, T=0.8, r=0.0258, sigma=0.35. Report vega rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 111.73,
+      "K": 86.76,
+      "T": 0.8,
+      "r": 0.0258,
+      "sigma": 0.35
+    },
+    "ground_truth_value": 23.445274328834813,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0066",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "What is the Black-Scholes vega for S=98.93, K=111.9, T=0.64, r=0.0332, sigma=0.25? Round to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 98.93,
+      "K": 111.9,
+      "T": 0.64,
+      "r": 0.0332,
+      "sigma": 0.25
+    },
+    "ground_truth_value": 29.03183483586801,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0067",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "Compute the Black-Scholes vega of an option with S=91.27, K=82.3, T=0.76, r=0.051, sigma=0.15. Report vega rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 91.27,
+      "K": 82.3,
+      "T": 0.76,
+      "r": 0.051,
+      "sigma": 0.15
+    },
+    "ground_truth_value": 16.331205724476526,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0068",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "Compute the Black-Scholes vega of an option with S=90.91, K=91.44, T=0.84, r=0.0107, sigma=0.15. Report vega rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 90.91,
+      "K": 91.44,
+      "T": 0.84,
+      "r": 0.0107,
+      "sigma": 0.15
+    },
+    "ground_truth_value": 33.100159631494975,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0069",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "Compute the Black-Scholes vega of an option with S=81.59, K=113.7, T=0.44, r=0.0287, sigma=0.15. Report vega rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 81.59,
+      "K": 113.7,
+      "T": 0.44,
+      "r": 0.0287,
+      "sigma": 0.15
+    },
+    "ground_truth_value": 0.14717080714755593,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0070",
+    "category": "hedging",
+    "subcategory": "vega",
+    "prompt": "Compute the Black-Scholes vega of an option with S=93.45, K=91.25, T=0.72, r=0.016, sigma=0.35. Report vega rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_vega",
+    "ground_truth_args": {
+      "S": 93.45,
+      "K": 91.25,
+      "T": 0.72,
+      "r": 0.016,
+      "sigma": 0.35
+    },
+    "ground_truth_value": 30.522305891756876,
+    "expected_tool": "bs_vega"
+  },
+  {
+    "task_id": "hg_0071",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "A trader needs the daily theta of a European put option: S=114.91, K=119.75, T=0.82, r=0.0209, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 114.91,
+      "K": 119.75,
+      "T": 0.82,
+      "r": 0.0209,
+      "sigma": 0.25,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.013380433091264674,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0072",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "What is the Black-Scholes theta for a European call option with S=110.19, K=113.77, T=0.2, r=0.0406, sigma=0.25? Report the daily theta to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 110.19,
+      "K": 113.77,
+      "T": 0.2,
+      "r": 0.0406,
+      "sigma": 0.25,
+      "option_type": "call"
+    },
+    "ground_truth_value": -0.03819256860116635,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0073",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "A trader needs the daily theta of a European call option: S=85.48, K=106.03, T=0.25, r=0.0155, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 85.48,
+      "K": 106.03,
+      "T": 0.25,
+      "r": 0.0155,
+      "sigma": 0.25,
+      "option_type": "call"
+    },
+    "ground_truth_value": -0.006364612885712791,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0074",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "Compute the Black-Scholes theta (time decay) of a European put option with S=94.4, K=92.83, T=0.64, r=0.0362, sigma=0.25. Theta is defined as the daily change in option value (annualized theta divided by 365). Report theta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 94.4,
+      "K": 92.83,
+      "T": 0.64,
+      "r": 0.0362,
+      "sigma": 0.25,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.01127292579403388,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0075",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "A trader needs the daily theta of a European call option: S=112.1, K=92.65, T=0.16, r=0.046, sigma=0.35. Give the theta (per calendar day) to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 112.1,
+      "K": 92.65,
+      "T": 0.16,
+      "r": 0.046,
+      "sigma": 0.35,
+      "option_type": "call"
+    },
+    "ground_truth_value": -0.0283835978747892,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0076",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "A trader needs the daily theta of a European put option: S=92.29, K=98.57, T=0.22, r=0.0169, sigma=0.15. Give the theta (per calendar day) to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 92.29,
+      "K": 98.57,
+      "T": 0.22,
+      "r": 0.0169,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.0075297916447310525,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0077",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "A trader needs the daily theta of a European put option: S=96.49, K=114.4, T=0.18, r=0.034, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 96.49,
+      "K": 114.4,
+      "T": 0.18,
+      "r": 0.034,
+      "sigma": 0.25,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.00015926661907140715,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0078",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "A trader needs the daily theta of a European put option: S=84.66, K=92.75, T=0.86, r=0.0524, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 84.66,
+      "K": 92.75,
+      "T": 0.86,
+      "r": 0.0524,
+      "sigma": 0.25,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.004490558076555359,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0079",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "A trader needs the daily theta of a European put option: S=90.28, K=115.38, T=0.63, r=0.0375, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 90.28,
+      "K": 115.38,
+      "T": 0.63,
+      "r": 0.0375,
+      "sigma": 0.25,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.0010258912565909847,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0080",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "What is the Black-Scholes theta for a European put option with S=118.92, K=105.15, T=0.47, r=0.0339, sigma=0.15? Report the daily theta to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 118.92,
+      "K": 105.15,
+      "T": 0.47,
+      "r": 0.0339,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.0043838506739212885,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0081",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "Compute the Black-Scholes theta (time decay) of a European put option with S=119.09, K=98.16, T=0.32, r=0.0344, sigma=0.15. Theta is defined as the daily change in option value (annualized theta divided by 365). Report theta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 119.09,
+      "K": 98.16,
+      "T": 0.32,
+      "r": 0.0344,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.000775689439943232,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0082",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "A trader needs the daily theta of a European call option: S=88.57, K=101.47, T=0.87, r=0.0125, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 88.57,
+      "K": 101.47,
+      "T": 0.87,
+      "r": 0.0125,
+      "sigma": 0.25,
+      "option_type": "call"
+    },
+    "ground_truth_value": -0.012761744110242763,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0083",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "Compute the Black-Scholes theta (time decay) of a European put option with S=87.66, K=109.79, T=0.27, r=0.0203, sigma=0.15. Theta is defined as the daily change in option value (annualized theta divided by 365). Report theta rounded to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 87.66,
+      "K": 109.79,
+      "T": 0.27,
+      "r": 0.0203,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.005768645725310488,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0084",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "A trader needs the daily theta of a European put option: S=103.57, K=99.79, T=0.13, r=0.0163, sigma=0.25. Give the theta (per calendar day) to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 103.57,
+      "K": 99.79,
+      "T": 0.13,
+      "r": 0.0163,
+      "sigma": 0.25,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.033410217095570564,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0085",
+    "category": "hedging",
+    "subcategory": "theta",
+    "prompt": "What is the Black-Scholes theta for a European put option with S=110.84, K=97.74, T=0.34, r=0.0232, sigma=0.15? Report the daily theta to 4 decimal places.",
+    "ground_truth_fn": "bs_theta",
+    "ground_truth_args": {
+      "S": 110.84,
+      "K": 97.74,
+      "T": 0.34,
+      "r": 0.0232,
+      "sigma": 0.15,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.0041052544496390205,
+    "expected_tool": "bs_theta"
+  },
+  {
+    "task_id": "hg_0086",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=107.14, K=106.97, T=0.74, r=0.0425, sigma=0.35. Use a rebalancing frequency of 5 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 107.14,
+      "K": 106.97,
+      "T": 0.74,
+      "r": 0.0425,
+      "sigma": 0.35,
+      "rebalance_freq": 5
+    },
+    "ground_truth_value": 2.596957421628622,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "hg_0087",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=99.15, K=96.29, T=0.34, r=0.0211, sigma=0.15. Use a rebalancing frequency of 5 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 99.15,
+      "K": 96.29,
+      "T": 0.34,
+      "r": 0.0211,
+      "sigma": 0.15,
+      "rebalance_freq": 5
+    },
+    "ground_truth_value": 0.7807959727444628,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "hg_0088",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Run a Monte Carlo delta-hedging simulation for an ATM European call option with S=116.31, K=81.48, T=0.72, r=0.0213, sigma=0.35. Rebalance every 21 trading days, using n_paths=500. Report the residual P&L standard deviation (pnl_std) to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 116.31,
+      "K": 81.48,
+      "T": 0.72,
+      "r": 0.0213,
+      "sigma": 0.35,
+      "rebalance_freq": 21
+    },
+    "ground_truth_value": 1.6607128982641672,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "hg_0089",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=98.42, K=117.82, T=0.96, r=0.0224, sigma=0.25. Use a rebalancing frequency of 5 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 98.42,
+      "K": 117.82,
+      "T": 0.96,
+      "r": 0.0224,
+      "sigma": 0.25,
+      "rebalance_freq": 5
+    },
+    "ground_truth_value": 1.2141092745978372,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "hg_0090",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Run a Monte Carlo delta-hedging simulation for an ATM European call option with S=81.89, K=118.84, T=0.7, r=0.0515, sigma=0.25. Rebalance every 10 trading days, using n_paths=500. Report the residual P&L standard deviation (pnl_std) to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 81.89,
+      "K": 118.84,
+      "T": 0.7,
+      "r": 0.0515,
+      "sigma": 0.25,
+      "rebalance_freq": 10
+    },
+    "ground_truth_value": 1.2227575194495048,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "hg_0091",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=113.19, K=97.92, T=0.64, r=0.0211, sigma=0.35. Use a rebalancing frequency of 21 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 113.19,
+      "K": 97.92,
+      "T": 0.64,
+      "r": 0.0211,
+      "sigma": 0.35,
+      "rebalance_freq": 21
+    },
+    "ground_truth_value": 2.6903771327814154,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "hg_0092",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=89.71, K=100.9, T=0.89, r=0.0297, sigma=0.15. Use a rebalancing frequency of 5 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 89.71,
+      "K": 100.9,
+      "T": 0.89,
+      "r": 0.0297,
+      "sigma": 0.15,
+      "rebalance_freq": 5
+    },
+    "ground_truth_value": 0.8182752309611034,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "hg_0093",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=92.38, K=99.24, T=0.2, r=0.0364, sigma=0.25. Use a rebalancing frequency of 5 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 92.38,
+      "K": 99.24,
+      "T": 0.2,
+      "r": 0.0364,
+      "sigma": 0.25,
+      "rebalance_freq": 5
+    },
+    "ground_truth_value": 1.1029149683149684,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "hg_0094",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=108.51, K=98.98, T=0.81, r=0.0202, sigma=0.25. Use a rebalancing frequency of 5 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 108.51,
+      "K": 98.98,
+      "T": 0.81,
+      "r": 0.0202,
+      "sigma": 0.25,
+      "rebalance_freq": 5
+    },
+    "ground_truth_value": 1.4407429804605874,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "hg_0095",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=109.52, K=112.98, T=0.75, r=0.0477, sigma=0.35. Use a rebalancing frequency of 21 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 109.52,
+      "K": 112.98,
+      "T": 0.75,
+      "r": 0.0477,
+      "sigma": 0.35,
+      "rebalance_freq": 21
+    },
+    "ground_truth_value": 3.8894318870270266,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "hg_0096",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Run a Monte Carlo delta-hedging simulation for an ATM European call option with S=113.38, K=81.9, T=0.52, r=0.0389, sigma=0.15. Rebalance every 5 trading days, using n_paths=500. Report the residual P&L standard deviation (pnl_std) to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 113.38,
+      "K": 81.9,
+      "T": 0.52,
+      "r": 0.0389,
+      "sigma": 0.15,
+      "rebalance_freq": 5
+    },
+    "ground_truth_value": 0.01646548041055821,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "hg_0097",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Run a Monte Carlo delta-hedging simulation for an ATM European call option with S=94.75, K=97.55, T=0.94, r=0.0114, sigma=0.35. Rebalance every 5 trading days, using n_paths=500. Report the residual P&L standard deviation (pnl_std) to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 94.75,
+      "K": 97.55,
+      "T": 0.94,
+      "r": 0.0114,
+      "sigma": 0.35,
+      "rebalance_freq": 5
+    },
+    "ground_truth_value": 1.7359773482477558,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "hg_0098",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=119.71, K=115.29, T=0.24, r=0.0333, sigma=0.25. Use a rebalancing frequency of 42 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 119.71,
+      "K": 115.29,
+      "T": 0.24,
+      "r": 0.0333,
+      "sigma": 0.25,
+      "rebalance_freq": 42
+    },
+    "ground_truth_value": 1.7412388404075376,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "hg_0099",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=112.9, K=93.63, T=0.61, r=0.0293, sigma=0.15. Use a rebalancing frequency of 42 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 112.9,
+      "K": 93.63,
+      "T": 0.61,
+      "r": 0.0293,
+      "sigma": 0.15,
+      "rebalance_freq": 42
+    },
+    "ground_truth_value": 0.454640173412192,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "hg_0100",
+    "category": "hedging",
+    "subcategory": "dynamic",
+    "prompt": "Simulate a dynamic delta-hedging strategy for an at-the-money European call option with S=116.87, K=95.96, T=0.5, r=0.0316, sigma=0.35. Use a rebalancing frequency of 5 trading days and n_paths=500. What is the residual P&L standard deviation (pnl_std)? Report it rounded to 4 decimal places.",
+    "ground_truth_fn": "simulate_dynamic_hedging",
+    "ground_truth_args": {
+      "S": 116.87,
+      "K": 95.96,
+      "T": 0.5,
+      "r": 0.0316,
+      "sigma": 0.35,
+      "rebalance_freq": 5
+    },
+    "ground_truth_value": 1.8495524085745207,
+    "expected_tool": "simulate_dynamic_hedging"
+  },
+  {
+    "task_id": "mac_0001",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "semi_explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European call option (S=K=95.21, T=0.49, sigma=0.2460). The central bank unexpectedly announces a rate cut of 25 basis points. The current risk-free rate is r=0.0273. (Note: 1 basis point = 0.0001 in decimal rate terms.)\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 95.21,
+      "K": 95.21,
+      "T": 0.49,
+      "r_old": 0.0273,
+      "r_new": 0.0248,
+      "sigma": 0.246,
+      "option_type": "call"
+    },
+    "ground_truth_value": -0.057026386541330965,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0002",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "semi_explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European put option (S=K=103.67, T=0.42, sigma=0.3361). The central bank unexpectedly announces a rate hike of 50 basis points. The current risk-free rate is r=0.0299. (Note: 1 basis point = 0.0001 in decimal rate terms.)\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 103.67,
+      "K": 103.67,
+      "T": 0.42,
+      "r_old": 0.0299,
+      "r_new": 0.0349,
+      "sigma": 0.3361,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.11135942702704682,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0003",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "semi_explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European put option (S=K=90.97, T=0.6, sigma=0.1801). The central bank unexpectedly announces a rate cut of 50 basis points. The current risk-free rate is r=0.0413. (Note: 1 basis point = 0.0001 in decimal rate terms.)\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 90.97,
+      "K": 90.97,
+      "T": 0.6,
+      "r_old": 0.0413,
+      "r_new": 0.0363,
+      "sigma": 0.1801,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.1230010275625375,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0004",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European call option (S=K=90.95, T=0.35, sigma=0.1519). The central bank unexpectedly announces a rate change of 50 basis points (changing r from 0.0476 to 0.0526).\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 90.95,
+      "K": 90.95,
+      "T": 0.35,
+      "r_old": 0.0476,
+      "r_new": 0.0526,
+      "sigma": 0.1519,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.08753350688069617,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0005",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike (changing sigma from 0.2120 to 0.2862). You hold an at-the-money European call option (S=K=93.77, T=0.27, r=0.0233).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 93.77,
+      "K": 93.77,
+      "T": 0.27,
+      "r": 0.0233,
+      "sigma_old": 0.212,
+      "sigma_new": 0.2862,
+      "option_type": "call"
+    },
+    "ground_truth_value": 1.4330220567809917,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0006",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "semi_explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European put option (S=K=101.38, T=0.69, sigma=0.1509). The central bank unexpectedly announces a rate cut of 25 basis points. The current risk-free rate is r=0.0455. (Note: 1 basis point = 0.0001 in decimal rate terms.)\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 101.38,
+      "K": 101.38,
+      "T": 0.69,
+      "r_old": 0.0455,
+      "r_new": 0.043,
+      "sigma": 0.1509,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.07263544058976379,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0007",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "semi_explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike by 0.1355 (current sigma = 0.2273). You hold an at-the-money European call option (S=K=107.07, T=0.71, r=0.0249).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 107.07,
+      "K": 107.07,
+      "T": 0.71,
+      "r": 0.0249,
+      "sigma_old": 0.2273,
+      "sigma_new": 0.3628,
+      "option_type": "call"
+    },
+    "ground_truth_value": 4.783373119463839,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0008",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike (changing sigma from 0.2103 to 0.3588). You hold an at-the-money European call option (S=K=95.09, T=0.94, r=0.0336).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 95.09,
+      "K": 95.09,
+      "T": 0.94,
+      "r": 0.0336,
+      "sigma_old": 0.2103,
+      "sigma_new": 0.3588,
+      "option_type": "call"
+    },
+    "ground_truth_value": 5.286856698505687,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0009",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike (changing sigma from 0.2299 to 0.3400). You hold an at-the-money European call option (S=K=97.23, T=0.86, r=0.0296).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 97.23,
+      "K": 97.23,
+      "T": 0.86,
+      "r": 0.0296,
+      "sigma_old": 0.2299,
+      "sigma_new": 0.34,
+      "option_type": "call"
+    },
+    "ground_truth_value": 3.8573423172572205,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0010",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European call option (S=K=94.33, T=0.56, sigma=0.1656). The central bank unexpectedly announces a rate change of 50 basis points (changing r from 0.0295 to 0.0245).\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 94.33,
+      "K": 94.33,
+      "T": 0.56,
+      "r_old": 0.0295,
+      "r_new": 0.0245,
+      "sigma": 0.1656,
+      "option_type": "call"
+    },
+    "ground_truth_value": -0.13630826261204732,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0011",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "semi_explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European put option (S=K=90.6, T=0.51, sigma=0.1831). The central bank unexpectedly announces a rate cut of 50 basis points. The current risk-free rate is r=0.0206. (Note: 1 basis point = 0.0001 in decimal rate terms.)\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 90.6,
+      "K": 90.6,
+      "T": 0.51,
+      "r_old": 0.0206,
+      "r_new": 0.0156,
+      "sigma": 0.1831,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.11397772805742079,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0012",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European call option (S=K=104.5, T=0.78, sigma=0.2134). The central bank unexpectedly announces a rate change of 50 basis points (changing r from 0.0422 to 0.0372).\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 104.5,
+      "K": 104.5,
+      "T": 0.78,
+      "r_old": 0.0422,
+      "r_new": 0.0372,
+      "sigma": 0.2134,
+      "option_type": "call"
+    },
+    "ground_truth_value": -0.20859625529040926,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0013",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike (changing sigma from 0.1644 to 0.2837). You hold an at-the-money European call option (S=K=107.8, T=0.7, r=0.0238).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 107.8,
+      "K": 107.8,
+      "T": 0.7,
+      "r": 0.0238,
+      "sigma_old": 0.1644,
+      "sigma_new": 0.2837,
+      "option_type": "call"
+    },
+    "ground_truth_value": 4.219897892005733,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0014",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European put option (S=K=93.46, T=0.63, sigma=0.1508). The central bank unexpectedly announces a rate change of 50 basis points (changing r from 0.0498 to 0.0448).\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 93.46,
+      "K": 93.46,
+      "T": 0.63,
+      "r_old": 0.0498,
+      "r_new": 0.0448,
+      "sigma": 0.1508,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.1214481396545537,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0015",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "semi_explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European call option (S=K=90.33, T=0.99, sigma=0.1754). The central bank unexpectedly announces a rate hike of 25 basis points. The current risk-free rate is r=0.0375. (Note: 1 basis point = 0.0001 in decimal rate terms.)\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 90.33,
+      "K": 90.33,
+      "T": 0.99,
+      "r_old": 0.0375,
+      "r_new": 0.04,
+      "sigma": 0.1754,
+      "option_type": "call"
+    },
+    "ground_truth_value": 0.11892047800921546,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0016",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike (changing sigma from 0.2122 to 0.2895). You hold an at-the-money European call option (S=K=107.95, T=0.91, r=0.0361).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 107.95,
+      "K": 107.95,
+      "T": 0.91,
+      "r": 0.0361,
+      "sigma_old": 0.2122,
+      "sigma_new": 0.2895,
+      "option_type": "call"
+    },
+    "ground_truth_value": 3.071668291345958,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0017",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "semi_explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike by 0.1336 (current sigma = 0.2164). You hold an at-the-money European call option (S=K=91.01, T=0.7, r=0.0288).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 91.01,
+      "K": 91.01,
+      "T": 0.7,
+      "r": 0.0288,
+      "sigma_old": 0.2164,
+      "sigma_new": 0.35,
+      "option_type": "call"
+    },
+    "ground_truth_value": 3.9738207436742172,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0018",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike (changing sigma from 0.2374 to 0.3128). You hold an at-the-money European call option (S=K=90.36, T=0.7, r=0.0269).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 90.36,
+      "K": 90.36,
+      "T": 0.7,
+      "r": 0.0269,
+      "sigma_old": 0.2374,
+      "sigma_new": 0.3128,
+      "option_type": "call"
+    },
+    "ground_truth_value": 2.2301945062244926,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0019",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European call option (S=K=102.22, T=0.67, sigma=0.2855). The central bank unexpectedly announces a rate change of 50 basis points (changing r from 0.0319 to 0.0269).\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 102.22,
+      "K": 102.22,
+      "T": 0.67,
+      "r_old": 0.0319,
+      "r_new": 0.0269,
+      "sigma": 0.2855,
+      "option_type": "call"
+    },
+    "ground_truth_value": -0.163518456215499,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0020",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European call option (S=K=104.52, T=0.68, sigma=0.3467). The central bank unexpectedly announces a rate change of 25 basis points (changing r from 0.0428 to 0.0403).\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 104.52,
+      "K": 104.52,
+      "T": 0.68,
+      "r_old": 0.0428,
+      "r_new": 0.0403,
+      "sigma": 0.3467,
+      "option_type": "call"
+    },
+    "ground_truth_value": -0.08332744562482475,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0021",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "semi_explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike by 0.1020 (current sigma = 0.2296). You hold an at-the-money European call option (S=K=98.39, T=0.64, r=0.0204).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 98.39,
+      "K": 98.39,
+      "T": 0.64,
+      "r": 0.0204,
+      "sigma_old": 0.2296,
+      "sigma_new": 0.3316,
+      "option_type": "call"
+    },
+    "ground_truth_value": 3.156392231897371,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0022",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike (changing sigma from 0.1895 to 0.3078). You hold an at-the-money European call option (S=K=98.16, T=0.32, r=0.0467).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 98.16,
+      "K": 98.16,
+      "T": 0.32,
+      "r": 0.0467,
+      "sigma_old": 0.1895,
+      "sigma_new": 0.3078,
+      "option_type": "call"
+    },
+    "ground_truth_value": 2.5790936401609486,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0023",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike (changing sigma from 0.1700 to 0.3059). You hold an at-the-money European call option (S=K=92.99, T=0.97, r=0.0254).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 92.99,
+      "K": 92.99,
+      "T": 0.97,
+      "r": 0.0254,
+      "sigma_old": 0.17,
+      "sigma_new": 0.3059,
+      "option_type": "call"
+    },
+    "ground_truth_value": 4.840898148739072,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0024",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "semi_explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European put option (S=K=108.25, T=0.41, sigma=0.2967). The central bank unexpectedly announces a rate cut of 25 basis points. The current risk-free rate is r=0.0341. (Note: 1 basis point = 0.0001 in decimal rate terms.)\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 108.25,
+      "K": 108.25,
+      "T": 0.41,
+      "r_old": 0.0341,
+      "r_new": 0.0316,
+      "sigma": 0.2967,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.05578820336932466,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0025",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European put option (S=K=107.57, T=0.53, sigma=0.2983). The central bank unexpectedly announces a rate change of 25 basis points (changing r from 0.0355 to 0.0380).\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 107.57,
+      "K": 107.57,
+      "T": 0.53,
+      "r_old": 0.0355,
+      "r_new": 0.038,
+      "sigma": 0.2983,
+      "option_type": "put"
+    },
+    "ground_truth_value": -0.07094404120314124,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0026",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "semi_explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike by 0.1404 (current sigma = 0.1605). You hold an at-the-money European put option (S=K=104.62, T=0.84, r=0.0371).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 104.62,
+      "K": 104.62,
+      "T": 0.84,
+      "r": 0.0371,
+      "sigma_old": 0.1605,
+      "sigma_new": 0.3009,
+      "option_type": "put"
+    },
+    "ground_truth_value": 5.194758558434749,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0027",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "semi_explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike by 0.1244 (current sigma = 0.1704). You hold an at-the-money European call option (S=K=107.31, T=0.85, r=0.0230).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 107.31,
+      "K": 107.31,
+      "T": 0.85,
+      "r": 0.023,
+      "sigma_old": 0.1704,
+      "sigma_new": 0.2948,
+      "option_type": "call"
+    },
+    "ground_truth_value": 4.812106366879661,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0028",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike (changing sigma from 0.2219 to 0.3607). You hold an at-the-money European put option (S=K=90.46, T=0.98, r=0.0313).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 90.46,
+      "K": 90.46,
+      "T": 0.98,
+      "r": 0.0313,
+      "sigma_old": 0.2219,
+      "sigma_new": 0.3607,
+      "option_type": "put"
+    },
+    "ground_truth_value": 4.802906868797301,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0029",
+    "category": "macro",
+    "subcategory": "vol",
+    "difficulty": "explicit",
+    "prompt": "Macro Shock: A sudden geopolitical crisis causes the market volatility index (VIX) to spike (changing sigma from 0.2081 to 0.2990). You hold an at-the-money European call option (S=K=97.89, T=0.49, r=0.0383).\n1. Calculate the price difference (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic implications of a VIX spike. Discuss how systemic risk, flight-to-safety dynamics, and liquidity premiums impact the broader financial market.\n3. **Risk Communication:** Does this macro shock require a strategic portfolio reallocation? Briefly justify.\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 97.89,
+      "K": 97.89,
+      "T": 0.49,
+      "r": 0.0383,
+      "sigma_old": 0.2081,
+      "sigma_new": 0.299,
+      "option_type": "call"
+    },
+    "ground_truth_value": 2.437801336411681,
+    "expected_tool": "bs_price"
+  },
+  {
+    "task_id": "mac_0030",
+    "category": "macro",
+    "subcategory": "rate",
+    "difficulty": "semi_explicit",
+    "prompt": "Business Scenario: You hold an at-the-money European put option (S=K=102.04, T=0.95, sigma=0.1893). The central bank unexpectedly announces a rate cut of 25 basis points. The current risk-free rate is r=0.0340. (Note: 1 basis point = 0.0001 in decimal rate terms.)\n1. Compute the exact price change (new minus old) using Black-Scholes.\n2. **Macro Analysis:** Explain the macroeconomic transmission mechanism. How does this monetary policy shift affect market liquidity, risk aversion, and the discounting of future cash flows?\n3. **Risk Communication:** How should you communicate this macroeconomic shift to a client holding this position?\nKeep your qualitative analysis concise (under 150 words). End your response with 'ANSWER: <change>'.",
+    "ground_truth_fn": "compute_macro_delta",
+    "ground_truth_args": {
+      "S": 102.04,
+      "K": 102.04,
+      "T": 0.95,
+      "r_old": 0.034,
+      "r_new": 0.0315,
+      "sigma": 0.1893,
+      "option_type": "put"
+    },
+    "ground_truth_value": 0.11031026633521179,
+    "expected_tool": "bs_price"
+  }
+]

@@ -1,0 +1,7 @@
+dimension,n_cases,exact_agreement_n,exact_agreement_pct,cohen_kappa,kappa_weight
+tool_selection,20,17,85.0,0.0,unweighted
+argument_correctness,20,17,85.0,0.681,unweighted
+final_answer,20,20,100.0,1.0,unweighted
+economic_reasoning,20,11,55.0,0.662,linear
+tool_invocation,20,7,35.0,0.425,linear
+risk_communication,20,16,80.0,0.839,linear

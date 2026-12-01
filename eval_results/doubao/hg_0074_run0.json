@@ -1,0 +1,46 @@
+{
+  "task_id": "hg_0074",
+  "model": "doubao-seed-2-1-lite-260915",
+  "task_prompt": "Compute the Black-Scholes theta (time decay) of a European put option with S=94.4, K=92.83, T=0.64, r=0.0362, sigma=0.25. Theta is defined as the daily change in option value (annualized theta divided by 365). Report theta rounded to 4 decimal places.",
+  "started_at": "2026-11-11T08:07:46.907320+00:00",
+  "turns": [
+    {
+      "turn": 0,
+      "assistant_text": "I'll use the Black-Scholes theta calculator with the provided parameters. The function returns the daily theta directly (per calendar day), which matches the requested definition.\n",
+      "tool_calls": [
+        {
+          "name": "bs_theta",
+          "arguments": {
+            "S": 94.4,
+            "K": 92.83,
+            "T": 0.64,
+            "r": 0.0362,
+            "sigma": 0.25,
+            "option_type": "put"
+          },
+          "result": -0.01127292579403388
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "assistant_text": "The Black-Scholes theta for this European put option is computed as the daily time decay. The option is slightly out-of-the-money (spot 94.4 vs. strike 92.83), with about 7.7 months to expiry. The negative theta indicates the option loses roughly $0.0113 per day in time value as it approaches expiry, all else equal. This decay reflects the diminishing probability that the underlying will fall below the strike before expiration — a standard convexity effect of option time value eroding as the time-to-expiry shrinks. In a low-volatility, stable-rate environment, such modest daily decay is typical for a slightly OTM put; if implied volatility were to rise, the positive vega offset would partially mask this bleed, but on a standalone basis the holder pays ~1.13 cents per day for the right to sell at 92.83.\n\nANSWER: -0.0113",
+      "tool_calls": []
+    }
+  ],
+  "final_answer": "The Black-Scholes theta for this European put option is computed as the daily time decay. The option is slightly out-of-the-money (spot 94.4 vs. strike 92.83), with about 7.7 months to expiry. The negative theta indicates the option loses roughly $0.0113 per day in time value as it approaches expiry, all else equal. This decay reflects the diminishing probability that the underlying will fall below the strike before expiration — a standard convexity effect of option time value eroding as the time-to-expiry shrinks. In a low-volatility, stable-rate environment, such modest daily decay is typical for a slightly OTM put; if implied volatility were to rise, the positive vega offset would partially mask this bleed, but on a standalone basis the holder pays ~1.13 cents per day for the right to sell at 92.83.\n\nANSWER: -0.0113",
+  "total_turns": 2,
+  "elapsed_seconds": 12.203,
+  "success": true,
+  "parsed_answer": -0.0113,
+  "ground_truth": -0.01127292579403388,
+  "mape_percent": 0.24017017818433786,
+  "category": "hedging",
+  "subcategory": "theta",
+  "expected_tool": "bs_theta",
+  "used_tools": [
+    "bs_theta"
+  ],
+  "tool_correct": true,
+  "run_index": 0
+}
