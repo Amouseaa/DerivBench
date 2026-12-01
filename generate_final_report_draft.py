@@ -387,7 +387,7 @@ body(doc, "The judge-versus-mechanical comparison shows strong consistency for t
 
 h3(doc, "3.1.6 Failure-Case Analysis")
 body(doc, "Fifteen high-error interaction logs were manually inspected across task categories, following the full chain from task prompt, selected tool, arguments, tool output to final answer. Three failure modes emerged.")
-bullet(doc, "Type and format hallucination (Llama-3.2-3B): numeric parameters passed as strings (e.g., S = '105.48'), or entire parameters replaced by zero. In am_0010, the agent called american_pricer with S='114', K='80', T='0', r='0', sigma='0' after a prompt containing S=114.33, K=80.18, r=0.0439, sigma=0.1574, dropping time, rate and volatility entirely. After tool errors it assumed the argument order was wrong and emitted raw JSON instead of retrying with corrected types.")
+bullet(doc, "Type and format hallucination (Llama-3.2-3B): numeric parameters passed as strings (e.g., S = '105.48'), or entire parameters replaced by zero. In am_0010, the agent called american_pricer with S='114', K='80', T='0', r='0', sigma='0' after a prompt containing S=114.33, K=80.18, r=0.0439, sigma=0.1574, dropping time, rate and volatility entirely. After tool errors it assumed the argument order was wrong and emitted raw JSON instead of retrying with corrected types. In am_0021 all three runs passed T, r and sigma as '0' and returned 0.0 against a ground truth of 5.2080; in eu_0079 run 2 the agent announced it would convert the arguments to numbers and still reported 8.4933 against 0.0917. Thirteen of the 90 Llama Macro runs answered exactly zero.")
 bullet(doc, "Tool substitution and mathematical hallucination (Doubao-2.1-lite): in hg_0088 (Vega calculation), the agent mistakenly called bs_gamma and then fabricated an algebraic relationship, Vega = S^2 * sigma * sqrt(T) * Gamma, computing 2.1484 and reporting it as the final answer instead of retrying with bs_vega. The fabricated formula is not a Black-Scholes identity.")
 bullet(doc, "Arithmetic scaling errors (Doubao-2.1-lite): in hg_0100, the agent correctly used finite differences (bs_price at sigma +/- 0.001) but scaled the final answer by 100x, failing the final arithmetic step.")
 bullet(doc, "Stochastic unit-conversion error (DeepSeek-V3, mac_0002): 2 of 5 runs converted a 50 bp rate hike as 500 bp (r_new = 0.0799 instead of 0.0349), producing identical wrong answers of -1.0665 against a ground truth of -0.1114; the same task's other three runs were correct. This is the audited worst-case behind the 857.7% stability figure of Section 3.1.2.")
@@ -400,12 +400,11 @@ h2(doc, "3.2 Limitation & Future Work")
 bullet(doc, "Judge validation scope: the GLM judge was assessed against only 20 human-adjudicated pilot cases; tool invocation reached 60% exact agreement and is not fully validated, so it is anchored to mechanical checks.")
 bullet(doc, "Distractor pairing: the hard distractor suite lacks base_task_id, so robustness is assessed by suite-level category comparison rather than exact task-pair matching; a paired design is straightforward future work.")
 bullet(doc, "Macro separation power: the 30-task Macro suite consists of ATM European options with a single rate or volatility shock, so its difficulty range is limited. It separates Qwen/Llama from the hosted pair but cannot separate the two near-ceiling models by mean scores. The analyses of Section 3.1.3 therefore separate them on run-stability and deployment dimensions rather than Macro mean ability; a wider shock-task bank (moneyness, multi-shock, non-European structures) would raise separation power further.")
-bullet(doc, "Stability statistics: the stability analysis rests on k = 5 runs; tail-error rates such as 2-in-5 have wide confidence intervals, and the 857.7% case is a single audited task (2 runs). More repetitions would tighten these estimates.")
+bullet(doc, "Stability statistics: the stability analysis rests on k = 5 runs; tail-error rates such as 2-in-5 have wide confidence intervals, and the 857.7% case is a single audited task (2 runs).")
 bullet(doc, "Model-ladder confounding: model size, family, quantisation and runtime environment vary together, so differences cannot be attributed to parameter count or local deployment alone.")
 bullet(doc, "Single hardware environment: local-model latency reflects one 8 GB laptop under sequential execution and is not directly comparable to hosted API latency.")
-bullet(doc, "Dynamic-hedging ground truth: the 15 dynamic Hedging tasks use seeded-simulator references rather than analytical ground truth; a larger dynamic share with noise-controlled references is future work.")
+bullet(doc, "Dynamic-hedging ground truth and future work: the 15 dynamic Hedging tasks use seeded-simulator references rather than analytical ground truth. Future work: a larger noise-controlled dynamic share, additional distractor types, a second human rating round to raise tool-invocation reliability, judge prompt and version documentation, token accounting for cost claims, and expansion of the Macro task bank beyond ATM European shocks.")
 bullet(doc, "Statistical testing: DeepSeek/Doubao aggregate differences of a few tenths of a point are not tested for significance; repeated-run confidence intervals would be required before such claims.")
-bullet(doc, "Future extensions: additional distractor types, a second human rating round to raise tool-invocation reliability, judge prompt and version documentation, and expansion of the Macro task bank beyond ATM European shocks.")
 
 # ---------------- 4. Conclusion ----------------
 h1(doc, "4. Conclusion")
@@ -418,7 +417,7 @@ h1(doc, "5. Project Planning")
 body(doc, "The following table summarises the executed project timeline (September-December 2026).")
 make_table(
     doc,
-    ["Activity", "Sep 26", "Oct 26", "Nov 26", "Dec 26"],
+    ["Activity", "Sep 26", "Oct 26", "Nov 26", "Dec 17"],
     [
         ["Literature review and proposal", "X", "", "", ""],
         ["Environment setup and frozen data snapshot", "X", "", "", ""],
@@ -437,7 +436,7 @@ make_table(
     caption="Table 9: Executed project timeline (Gantt summary).",
 )
 body(doc, "Development progress by month:")
-bullet(doc, "September 2026: literature review completed; project proposal drafted and finalised; Python/Ollama evaluation environment set up; S&P 500 data snapshot frozen and characterised (14,242 trading days, 1970-2026).")
+bullet(doc, "September 2026: literature review completed; project proposal drafted and finalised; Python/Ollama evaluation environment set up; S&P 500 data snapshot frozen and characterised (14,243 closes, 1970-2026).")
 bullet(doc, "October 2026: financial toolkit implemented and unit-tested; 280-task suite generated; agent harness finalised after a 10-task pilot; full four-model evaluation executed (1,400 planned runs per hosted model, 840 per local model, 4,480 planned runs in total); scoring script and visualisations produced; first weekly progress report; scoring rules revised and all logs rescored; k=3 sensitivity check and 15-case failure analysis completed following supervisor review.")
 bullet(doc, "November 2026: hard distractor suite generated (45 tasks, 5 distractor families) and evaluated on both hosted models; Macro rubric developed through three blind-rating rounds to the frozen v3; GLM judge calibrated on 20 human-adjudicated cases and run over the full Macro corpus; existing Macro logs mechanically rescored; paired hosted comparison produced; Streamlit demo built; results and discussion drafts written; second progress package assembled.")
 bullet(doc, "December 2026: final report writing, code packaging with API keys removed, presentation slides and demonstration preparation.")

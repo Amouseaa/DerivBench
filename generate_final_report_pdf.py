@@ -305,7 +305,7 @@ story += [body("The qualitative and mechanical results separate the models consi
 
 story += [h3("3.1.6 Failure-Case Analysis")]
 story += [body("Fifteen high-error interaction logs were manually inspected across task categories, following the full chain from task prompt, selected tool, arguments, tool output to final answer. Three failure modes emerged.")]
-story += [bullet("<b>Type and format hallucination (Llama-3.2-3B)</b>: numeric parameters passed as strings (e.g., S = '105.48'), or entire parameters replaced by zero. In am_0010, the agent called american_pricer with S='114', K='80', T='0', r='0', sigma='0' after a prompt containing S=114.33, K=80.18, r=0.0439, sigma=0.1574, dropping time, rate and volatility entirely. After tool errors it assumed the argument order was wrong and emitted raw JSON instead of retrying with corrected types.")]
+story += [bullet("<b>Type and format hallucination (Llama-3.2-3B)</b>: numeric parameters passed as strings (e.g., S = '105.48'), or entire parameters replaced by zero. In am_0010, the agent called american_pricer with S='114', K='80', T='0', r='0', sigma='0' after a prompt containing S=114.33, K=80.18, r=0.0439, sigma=0.1574, dropping time, rate and volatility entirely. After tool errors it assumed the argument order was wrong and emitted raw JSON instead of retrying with corrected types. In am_0021 all three runs passed T, r and sigma as '0' and returned 0.0 against a ground truth of 5.2080; in eu_0079 run 2 the agent announced it would convert the arguments to numbers and still reported 8.4933 against 0.0917. Thirteen of the 90 Llama Macro runs answered exactly zero.")]
 story += [bullet("<b>Stochastic unit-conversion error (DeepSeek-V3, mac_0002)</b>: 2 of 5 runs converted a 50 bp rate hike as 500 bp (r_new = 0.0799 instead of 0.0349), producing identical wrong answers of -1.0665 against a ground truth of -0.1114; the same task's other three runs were correct. This is the audited worst-case behind the 857.7% stability figure of Section 3.1.2.")]
 story += [bullet("<b>Tool substitution and mathematical hallucination (Doubao-2.1-lite)</b>: in hg_0088 (Vega calculation), the agent mistakenly called bs_gamma and then fabricated an algebraic relationship, Vega = S^2 * sigma * sqrt(T) * Gamma, computing 2.1484 and reporting it as the final answer instead of retrying with bs_vega. In hg_0100, the agent correctly used finite differences (bs_price at sigma +/- 0.001) but scaled the final answer by 100x.")]
 story += [body("The common implication is that models understand the semantic intent of a task but lack instruction-following precision for strict type adherence and multi-step arithmetic. The ten-case summary table and three complete traces are reproduced in Appendix B.")]
@@ -317,10 +317,9 @@ story += [h2("3.2 Limitation & Future Work")]
 story += [bullet("<b>Judge validation scope</b>: the GLM judge was assessed against only 20 human-adjudicated pilot cases; tool invocation reached 60% exact agreement and is anchored to mechanical checks.")]
 story += [bullet("<b>Distractor pairing</b>: the hard distractor suite lacks base_task_id, so robustness is assessed by suite-level category comparison rather than exact task-pair matching; a paired design and compound (multi-distractor) tasks are straightforward future work with the hosted APIs.")]
 story += [bullet("<b>Macro separation power</b>: the 30-task Macro suite consists of ATM European options with a single rate or volatility shock, so its difficulty range is limited. It separates Qwen/Llama from the hosted pair but cannot separate the two near-ceiling models by mean scores. The analyses of Section 3.1.3 therefore separate them on run-stability and deployment dimensions rather than Macro mean ability; a wider shock-task bank (moneyness, multi-shock, non-European structures) would raise separation power further.")]
-story += [bullet("<b>Stability statistics</b>: the stability analysis rests on k = 5 runs; tail-error rates such as 2-in-5 have wide confidence intervals, and the 857.7% case is a single audited task (2 runs). More repetitions would tighten these estimates.")]
+story += [bullet("<b>Stability statistics</b>: the stability analysis rests on k = 5 runs; tail-error rates such as 2-in-5 have wide confidence intervals, and the 857.7% case is a single audited task (2 runs).")]
 story += [bullet("<b>Model-ladder confounding</b>: model size, family, quantisation and runtime environment vary together, so differences cannot be attributed to parameter count or local deployment alone.")]
-story += [bullet("<b>Dynamic-hedging ground truth</b>: the 15 dynamic Hedging tasks use seeded-simulator references rather than analytical ground truth; a larger dynamic share with noise-controlled references is future work.")]
-story += [bullet("<b>Future extensions</b>: compound distractor tasks, a second rating round to raise tool-invocation reliability, token accounting for cost claims, and a documented judge prompt.")]
+story += [bullet("<b>Dynamic-hedging ground truth and future work</b>: the 15 dynamic Hedging tasks use seeded-simulator references rather than analytical ground truth. Future work: a larger noise-controlled dynamic share, compound distractor tasks, a second rating round to raise tool-invocation reliability, token accounting for cost claims, and a documented judge prompt.")]
 story += [PageBreak()]
 
 # ---------------- 4. Conclusion ----------------
@@ -331,7 +330,7 @@ story += [body("All code, frozen logs, scoring scripts and the Streamlit demo ar
 
 # ---------------- 5. Project Planning ----------------
 story += [h1("5. Project Planning")]
-story += table(["Activity", "Sep 26", "Oct 26", "Nov 26", "Dec 26"], [
+story += table(["Activity", "Sep 26", "Oct 26", "Nov 26", "Dec 17"], [
     ["Literature review and proposal", "X", "", "", ""],
     ["Environment setup and frozen data snapshot", "X", "", "", ""],
     ["Toolkit development and unit tests", "", "X", "", ""],
@@ -345,7 +344,7 @@ story += table(["Activity", "Sep 26", "Oct 26", "Nov 26", "Dec 26"], [
     ["Final report writing and code packaging", "", "", "X", "X"],
 ], caption="Table 9: Executed project timeline (Gantt summary).")
 story += [body("Development progress by month:")]
-story += [bullet("September 2026: literature review completed; project proposal drafted and finalised; evaluation environment set up; S&amp;P 500 data snapshot frozen and characterised (14,242 trading days, 1970-2026).")]
+story += [bullet("September 2026: literature review completed; project proposal drafted and finalised; evaluation environment set up; S&amp;P 500 data snapshot frozen and characterised (14,243 closes, 1970-2026).")]
 story += [bullet("October 2026: financial toolkit implemented and unit-tested; 280-task suite generated; agent harness finalised after a 10-task pilot; full four-model evaluation executed (1,400 planned runs per hosted model, 840 per local model, 4,480 planned runs in total); scoring rules revised and all logs rescored; k=3 sensitivity check and 15-case failure analysis completed following supervisor review.")]
 story += [bullet("November 2026: hard distractor suite generated (45 tasks, 5 distractor families) and evaluated; Macro rubric developed through three blind-rating rounds to the frozen v3; GLM judge calibrated and run over the full Macro corpus; paired hosted comparison produced; zero-cost separation analyses (repetition stability, tolerance tightening, call-behaviour fingerprints) computed from frozen logs, with a manual audit of the DeepSeek Macro inconsistency cases; Streamlit demo built; results and discussion drafts written.")]
 story += [bullet("December 2026: final report writing, code packaging with API keys removed, presentation slides and demonstration preparation.")]
